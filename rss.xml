@@ -1,0 +1,1725 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Silver Fox Inn</title><description>Silver Fox Inn</description><link>https://monchilin.github.io</link><language>zh-CN</language><item><title>后黄金时代：空掉的收藏夹</title><link>https://monchilin.github.io/posts/post-golden-age</link><guid isPermaLink="false">431d8046-837b-80ab-a380-ffad361b418b</guid><description>从删掉一批攒了十几年的老收藏夹写起，回顾 2008 年接触互联网、2015 年学前端和 Vue.js、2018 年参加工作，到 2022 年底 ChatGPT 出现之后，上网方式和做网页体验的变化。</description><pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;本文由我本人编写并通过 Gemini4 Carbon 润色后发出.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;前一段时间整理浏览器，我把很多老收藏夹都删掉了。&lt;/p&gt;
+&lt;p&gt;那些收藏夹攒了好多年，分类叫「工具」「参考」「好玩的网站」，每个里面都塞着几十上百个网址。删之前随手点开几个，有的早就打不开了，有的还活着，界面还停在很多年前的样子。对着收藏夹看了一会儿，大半我都叫不出名字，也想不起当初为什么存，更说不出以后什么时候还会再点开。&lt;/p&gt;
+&lt;p&gt;干脆全删了。说实话有点可惜，可真留着，又觉得没什么意义。&lt;/p&gt;
+&lt;p&gt;删完才意识到，这些网址刚好横跨了我上网到写代码的十几年。2008 年开始接触互联网，2015 年学前端、接触 Vue.js，2018 年参加工作，一直到 2022 年底 OpenAI 放出 ChatGPT。前面那十几年，上网总觉得网上还有不少未知的东西。到了这几年，一切好像都变得平庸了。&lt;/p&gt;
+&lt;p&gt;2008 年刚上网那会儿，互联网庞大且神秘，没有算法直接把内容推到眼前。想找点好玩的网站或者顺手的小工具，得自己到处翻。逛论坛时顺着帖子里的链接点去没见过的网站，或者从个人博客侧边栏的友情链接跳到另一处。后来知乎火起来，我常看上面的整理帖，像「有哪些相见恨晚的网站」「有哪些鲜为人知但好用的工具」，几十上百个网址列成一串，先收藏下来，回头一个个打开看。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8122-930b-e76ae0665708.wAnbKa9h.webp&quot; alt=&quot;2008 年 1 月 1 日的 hao123 首页（Wayback Machine 存档）&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;2008 年 1 月 1 日的 hao123 首页（Wayback Machine 存档）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;现在让我报出当年存过哪些具体网址，其实都记不起来了。记住的只是那种不知道点开会看到什么的感觉。里面可能是谁随手写的小工具，也可能是一个排版简陋、但把某类冷门资料整理得很细的小站，或者一个普通人维护了好几年的个人主页。东西散在各个角落，没人帮你打包好，你得自己找，翻到了就会觉得挖到宝了。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8124-af71-d2d241785552.BCU0xdbQ.webp&quot; alt=&quot;2008 年 8 月的阮一峰网络日志归档页&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;2008 年 8 月的阮一峰网络日志归档页&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;2015 年我开始学前端，也是那一年接触到 Vue.js。那会儿 Vue 才出到 1.0 上下，用的人远没有后来那么多，外面大多还在写 jQuery，社区里讨论得热闹的也是 Angular 和 React。碰到 Vue 这样一份中文文档清楚、引个脚本就能跑起来的框架，本身就像在网上翻到个好东西。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-81ea-aa82-da13ccde5110.DRwPs8uc.webp&quot; alt=&quot;Vue.js 1.0 官方中文文档「起步」页&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;Vue.js 1.0 官方中文文档「起步」页&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;学了前端之后，再看以前逛过的网站，感觉不太一样了。以前只是用别人做好的网站，后来懂了 HTML、CSS 和 JavaScript，习惯了右键打开检查工具看源码，才知道那些网站和交互都是人一行行写出来的。收藏夹也就是那几年攒得最多。平时逛的地方从综合论坛和知乎推荐帖，慢慢挪到技术博客、GitHub 和各种前端导航站，碰到讲得透彻的文章、顺手的开源组件库或者有意思的 CSS 效果，都会存下来。那会儿总觉得每天都有人在网上放自己折腾出来的新玩意，看都看不过来。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-81ce-8741-e565029a97a1.DG1qnMcJ.webp&quot; alt=&quot;Lea Verou 维护的 CSS 贝塞尔曲线工具站 cubic-bezier.com&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;Lea Verou 维护的 CSS 贝塞尔曲线工具站 &lt;a href=&quot;http://cubic-bezier.com/&quot;&gt;cubic-bezier.com&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;2018 年我参加工作，开始靠写前端谋生。找网站、攒书签从爱好变成了日常。写业务遇到莫名其妙的报错，就去搜索引擎换着关键词翻，翻到不知谁几年前写的踩坑记录，或者顺着 GitHub Issues 看别人怎么一步步把原因找出来。书签栏里存着查图标和配色的网站，还有测正则、格式化数据的在线小工具，文件夹套着文件夹，越积越厚。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-81c4-9dee-fb242b86d1bc.DsakQJ_j.webp&quot; alt=&quot;在线正则可视化工具站 regexper.com&quot; width=&quot;1280&quot; height=&quot;470&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;在线正则可视化工具站 &lt;a href=&quot;http://regexper.com/&quot;&gt;regexper.com&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;回头看，2018 到 2022 这几年，外面的互联网其实已经在变窄了。手机 App 把越来越多内容圈在各自里面，网页端搜不到，知乎的推荐帖里也混进了越来越多的软广和搬运。不过在浏览器里，在开发者这个圈子里，自己到处搜和攒的习惯还在。只要愿意顺着链接翻，隔三岔五还是能撞见有意思的独立网站或者开源小项目。&lt;/p&gt;
+&lt;p&gt;身在其中的时候，谁也不会把那段日子叫「黄金时代」。只觉得互联网本来就该这样，大，东西杂，总有没逛到的角落。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;2022 年底，OpenAI 发布了 ChatGPT。往后这几年大模型发展很快，我自己用的也很多，写代码和查资料省掉了很多力气。只是过了一阵子，一切好像都变得平庸了。&lt;/p&gt;
+&lt;p&gt;很多习惯就是这几年一点点没掉的，最先消失的是主动检索信息的能力。现在遇到问题，第一反应就是打开对话框问，很少再去浏览器换着关键词搜，更不会去翻知乎和论坛里的整合推荐。对话框给的答案很快，条理清楚，绝大多数时候也够用。可因为太直接了，顺路逛到别的东西的情况几乎没了。以前查一个问题点进陌生博客，顺手从侧边栏又发现两个有意思的网站，现在这个场景已经没了。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8144-9f7e-ef0004e03762.CMZ8sg_W.webp&quot; alt=&quot;ChatGPT 3.5 对话界面（Wikimedia Commons）&quot; width=&quot;1280&quot; height=&quot;768&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;ChatGPT 3.5 对话界面（Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;很多以前当成宝贝的在线小工具站，现在跟 AI 说两句，或者让它顺手写段脚本就能替掉。想查点冷门信息，也不用再去翻谁维护了好几年的专题站。就算偶尔想自己搜点东西，排在前面的也经常是 AI 批量生成的文章和工具页，格式工整，语气客气，看两行就知道不是人写的。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8158-90eb-f1821680db0e.s9uFA-Qm.webp&quot; alt=&quot;老牌正则工具站 regexr.com 的维护下线公告&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;老牌正则工具站 &lt;a href=&quot;http://regexr.com/&quot;&gt;regexr.com&lt;/a&gt; 的维护下线公告&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;干了这些年前端，对网页本身也有类似的感觉。往对话框里输几句话，现在就能生成一个像模像样的网页，数量比过去多了不知道多少倍，可点开十个有八个长得差不多。以前在网上看到排版舒服、交互讲究的网页，我会多点几下，甚至打开控制台看看是怎么写的，觉得做它的人挺花心思。门槛降下来之后，网页多得看不过来，却很少再有什么让人觉得稀奇。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8190-8f7a-e5a6a01e475f.VuvICAbP.webp&quot; alt=&quot;对话式生成网页工具 bolt.new 首页&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;对话式生成网页工具 &lt;a href=&quot;http://bolt.new/&quot;&gt;bolt.new&lt;/a&gt; 首页&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;前阵子删掉那些老收藏夹时，其实还是有点舍不得。删掉的是一段旧的上网方式，那会儿网上还有很多未知的东西，没人替你把答案整理好，得自己顺着论坛、知乎和各种链接去翻。&lt;/p&gt;
+&lt;p&gt;删完之后我没再建新文件夹，收藏夹大概再也不会满起来了。&lt;/p&gt;</content:encoded><category>Website</category><category>Coding</category></item><item><title>前端渲染的二十年：从 Ajax 到局部预渲染</title><link>https://monchilin.github.io/posts/twenty-years-of-ssr</link><guid isPermaLink="false">424d8046-837b-8022-a909-e8f6bc87deea</guid><description>从 2005 年前后 Ajax 兴起写到 2025 年，记录 Web 服务端渲染这二十年的演变。</description><pubDate>Mon, 01 Dec 2025 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;2023 年 10 月 Next.js 14 发布时，Next.js Conf 上，Sam Selikoff 的演讲幻灯片展示过一段 Server Actions 的示意代码：&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-8042-b719-fdf19accfabc.DZGwfBzO.webp&quot; alt=&quot;&quot; width=&quot;2192&quot; height=&quot;1032&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;&amp;lt;button&amp;gt;&lt;/code&gt; 上直接绑定异步函数，函数体里写 &lt;code&gt;INSERT INTO&lt;/code&gt;。早年的 &lt;code&gt;.php&lt;/code&gt; 也常把 SQL 语句和 HTML 标签混写在一起。这段代码传开后，网上不少人开玩笑说前端转了一圈又写回了 PHP。&lt;/p&gt;
+&lt;h2 id=&quot;2012-年twitter-为什么放弃了纯前端渲染&quot;&gt;2012 年，Twitter 为什么放弃了纯前端渲染？&lt;/h2&gt;
+&lt;p&gt;2004 到 2005 年先后上线的 Gmail 和 Google Maps 用 Ajax 绕开了整页刷新，网页只加载一次，后续交互靠 JavaScript。到 2010 年前后，Backbone 和 AngularJS 基于这个思路发展出了单页应用（SPA）。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-80fb-a2e9-e7dc832f310c.DgiY3jnf.webp&quot; alt=&quot;&quot; width=&quot;2192&quot; height=&quot;1012&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;2010 年 9 月上线的新版 &lt;code&gt;twitter.com&lt;/code&gt; 全站切到了客户端渲染（CSR），推文网址里都有 &lt;code&gt;#!&lt;/code&gt;，比如 &lt;code&gt;https://twitter.com/#!/jack/status/20&lt;/code&gt;。当时 HTML5 的 &lt;code&gt;pushState&lt;/code&gt; 还没普及，前端路由只能靠 &lt;code&gt;#&lt;/code&gt; 避免整页刷新，后面的 &lt;code&gt;!&lt;/code&gt; 则是给搜索引擎抓取用的。&lt;/p&gt;
+&lt;p&gt;站内跳转不用刷整页了，但第一次打开推文变得很慢。浏览器拿到一个空 HTML，得先下载并解析几百 KB 的 JavaScript、初始化前端框架，再发请求获取推文 JSON，最后才把内容渲染出来。&lt;/p&gt;
+&lt;p&gt;碰上老旧浏览器或低配电脑，打开一条推文往往要对着加载图标等好几秒。&lt;/p&gt;
+&lt;p&gt;2012 年 5 月，Twitter 工程师 Dan Webb 发了一篇技术博客，宣布把首屏改回服务端渲染。服务端直接返回带正文的 HTML，浏览器先渲染出来，JavaScript 在后台异步加载。网址里的 &lt;code&gt;#!&lt;/code&gt; 也跟着删掉，改回标准路径，后来再用 &lt;code&gt;pushState&lt;/code&gt; 处理站内跳转。改完后，首屏耗时降到了原来的五分之一。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://web.archive.org/web/20120531001925/https://blog.twitter.com/2012/improving-performance-on-twittercom&quot;&gt;Twitter 工程博客：Improving performance on twitter.com（Web Archive 存档）&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;不过首屏归后端模板、后续交互归前端 JavaScript，两套渲染逻辑分属不同技术栈。只要页面上还要动态生成界面，改一个字段前后端都得动。&lt;/p&gt;
+&lt;h2 id=&quot;从同构到-nextjs统一前后端的代价&quot;&gt;从同构到 Next.js：统一前后端的代价&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-8063-81cf-c67e78b6bd07.bROqrTnE.webp&quot; alt=&quot;&quot; width=&quot;1376&quot; height=&quot;768&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;2013 年，Airbnb 开源了基于 Node.js 和 Backbone 的 Rendr，同年 11 月在工程博客里把前后端共用 JavaScript 的做法推广为「同构（Isomorphic JavaScript）」。同年开源的 React 用虚拟 DOM 描述界面，不依赖浏览器的 &lt;code&gt;document&lt;/code&gt;，在 Node.js 里就能把组件树直接渲染成 HTML 字符串，也就是后来常用的 &lt;code&gt;renderToString()&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://medium.com/airbnb-engineering/isomorphic-javascript-the-future-of-web-apps-10882b7a2ebc&quot;&gt;Airbnb 工程博客：Isomorphic JavaScript: The Future of Web Apps&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;2016 年发布的 Next.js 和 Nuxt.js 把服务端渲染、路由和客户端交互整合进同一个框架，前后端终于能共用组件代码。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;renderToString()&lt;/code&gt; 在服务端是单线程同步执行，渲染一棵大组件树动辄卡住几十毫秒，这段时间这个 Node.js 进程&lt;strong&gt;处理不了&lt;/strong&gt;其他请求。&lt;/p&gt;
+&lt;p&gt;服务端生成的只是静态 HTML，不包含点击事件。浏览器拿到页面后，还得下载客户端脚本，把组件树重跑一遍，顺着已有 DOM 把事件绑定上去。React 16 把这一步单独拆成了 &lt;code&gt;hydrate()&lt;/code&gt;，中文一般叫水合（Hydration）。&lt;/p&gt;
+&lt;p&gt;水合时，浏览器没法只靠 HTML 还原出原始数据。早期 Next.js（Pages Router）的做法是把数据一起放进页面里，右键看网页源码，除了生成的 HTML，底部还会附带一份序列化好的 JSON：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;div id=&amp;quot;__next&amp;quot;&amp;gt;
+  &amp;lt;h1&amp;gt;SSR 的二十年&amp;lt;/h1&amp;gt;
+  &amp;lt;button&amp;gt;收藏 (42)&amp;lt;/button&amp;gt;
+&amp;lt;/div&amp;gt;
+&amp;lt;script id=&amp;quot;__NEXT_DATA__&amp;quot; type=&amp;quot;application/json&amp;quot;&amp;gt;
+  {&amp;quot;props&amp;quot;:{&amp;quot;pageProps&amp;quot;:{&amp;quot;title&amp;quot;:&amp;quot;SSR 的二十年&amp;quot;,&amp;quot;count&amp;quot;:42}}}
+&amp;lt;/script&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;同一份数据发了两遍。碰上长列表或者富文本页，光底部的 JSON 就能让 HTML 体积翻倍。&lt;/p&gt;
+&lt;p&gt;HTML 渲染出来后，如果脚本还没下载执行完，按钮就在眼前却点不动。Chrome 团队在 2019 年把这段「看得见、点不动」的空窗期叫做恐怖谷（Uncanny Valley）。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://web.archive.org/web/20190206191613/https://developers.google.com/web/updates/2019/02/rendering-on-the-web&quot;&gt;Google Developers：Rendering on the Web（2019 年 Web Archive 存档）&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;2017 年 10 月，Netflix 改造桌面端未登录首页时，服务端照旧用 React 生成 HTML，把客户端 React 和相关依赖全删了，简单交互改用原生 JavaScript。砍掉这 200 KB 以上的脚本和水合过程后，首页的可交互时间（TTI）缩短了一半以上。但这种做法只对几乎没状态的页面管用，换到复杂业务页，客户端框架根本删不掉。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9&quot;&gt;Addy Osmani：A Netflix Web Performance Case Study&lt;/a&gt; / &lt;a href=&quot;https://jakearchibald.com/2017/netflix-and-react/&quot;&gt;Jake Archibald：Netflix functions without client-side React&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;react-18-的流式渲染与选择性水合&quot;&gt;React 18 的流式渲染与选择性水合&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-804e-b14a-d4970bc03584.CL5_n9gr.webp&quot; alt=&quot;&quot; width=&quot;2511&quot; height=&quot;581&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;早期同构 SSR 的整套流程是耦合的。服务端要等最慢的接口返回、把整棵组件树渲染完才发 HTML。浏览器也要等全站脚本下完、从头到尾水合一遍，页面才能交互。&lt;/p&gt;
+&lt;p&gt;比如文章正文查库只要 20 毫秒，底下的评论区要 800 毫秒。按老做法，服务端要么干等 800 毫秒让用户盯着白屏，要么放弃评论区的服务端渲染，改回在浏览器发请求获取数据。&lt;/p&gt;
+&lt;p&gt;2021 年 6 月，Dan Abramov 在 React 18 工作组里提出了基于 &lt;code&gt;&amp;lt;Suspense&amp;gt;&lt;/code&gt; 的新 SSR 架构。次年 3 月 React 18 发布，正式带来服务端的 &lt;code&gt;renderToPipeableStream()&lt;/code&gt; 和客户端的 &lt;code&gt;hydrateRoot()&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/reactwg/react-18/discussions/37&quot;&gt;React 18 Working Group #37：New Suspense SSR Architecture in React 18&lt;/a&gt; / &lt;a href=&quot;https://react.dev/blog/2022/03/29/react-v18&quot;&gt;React 官方博客：React v18.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;把慢的评论区数据包进 &lt;code&gt;&amp;lt;Suspense fallback={&amp;lt;p&amp;gt;评论加载中...&amp;lt;/p&amp;gt;}&amp;gt;&lt;/code&gt; 后，服务端不用再等评论接口，直接先把导航、正文和占位符流式发给浏览器。评论查完后，React 再沿同一条 HTTP 连接追加隐藏 HTML 和一小段内联 &lt;code&gt;&amp;lt;script&amp;gt;&lt;/code&gt;，把页面上的占位符就地换掉，甚至不用等 React 主脚本加载完。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;renderToPipeableStream()&lt;/code&gt; 遇到慢数据挂起或分块输出时，会把控制权交回 Node.js 事件循环，不再像 &lt;code&gt;renderToString()&lt;/code&gt; 直接阻塞主线程。&lt;/p&gt;
+&lt;p&gt;到了浏览器端，选择性水合可以按区块分别进行。搭配 &lt;code&gt;React.lazy&lt;/code&gt; 做代码分割后，哪怕评论区的脚本还没下完，正文和导航也能先水合响应。如果评论区正在水合，用户却点了脚本已经就绪的侧边栏，React 会在点击事件的捕获阶段优先把侧边栏同步水合完，响应这次点击，再继续处理其余区块。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-80ec-ac12-fc620d7a3988.CUUZ5FNu.webp&quot; alt=&quot;&quot; width=&quot;500&quot; height=&quot;823&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;流式渲染和选择性水合缩短了白屏和恐怖谷，但总工作量其实没降。文章正文、页脚和 Markdown 解析库这些渲染完就不再变化的内容，照样要打进客户端脚本里，下载、解析再水合一遍，依赖的数据也照样得传给浏览器。&lt;/p&gt;
+&lt;h2 id=&quot;孤岛架构可恢复性与-rsc&quot;&gt;孤岛架构、可恢复性与 RSC&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-8035-a39e-e3d7b85ab8e7.CRMOSC4b.webp&quot; alt=&quot;&quot; width=&quot;1600&quot; height=&quot;1355&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;要让这些工作量真正减少，只能少发客户端脚本，或者干脆跳过启动时的水合。&lt;/p&gt;
+&lt;p&gt;2019 年，Etsy 前端架构师 Katie Sylor-Miller 提出「Component Islands」，次年 8 月 Preact 作者 Jason Miller 写了《Islands Architecture》把这套思路整理成文。2021 年 6 月 Astro 公开测试，直接按孤岛模式设计，组件默认只输出纯 HTML，下发给浏览器的 JS 是 0 KB。只有轮播图、搜索框这类需要交互的局部，才手动加上 &lt;code&gt;client:load&lt;/code&gt; 或 &lt;code&gt;client:visible&lt;/code&gt;。标了 &lt;code&gt;client:visible&lt;/code&gt; 的组件，用户没滚到视口里之前，连脚本都不会下载。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://jasonformat.com/islands-architecture/&quot;&gt;Jason Miller：Islands Architecture&lt;/a&gt; / &lt;a href=&quot;https://astro.build/blog/introducing-astro&quot;&gt;Astro 官方博客：Introducing Astro&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;这套按需局部水合后来也进了传统大框架。Angular 在 v19 推出增量水合（Incremental Hydration）预览，2025 年的 v20 正式稳定。模板里写上 &lt;code&gt;@defer (hydrate on viewport)&lt;/code&gt; 或 &lt;code&gt;@defer (hydrate on interaction)&lt;/code&gt;，就能指定某一块滚进视口或被点击时再下载脚本并水合，触发前先展示服务端 HTML，提前发生的点击会由 Event Replay 记录下来，等水合完成后重放。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://blog.angular.dev/announcing-angular-v20-b5c9c06cf301&quot;&gt;Angular 官方博客：Announcing Angular v20&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Angular 作者 Miško Hevery 后来做的 Qwik 提出了「可恢复性（Resumability）」。服务端渲染时既然已经确定了组件状态和事件绑定，Qwik 干脆跳过浏览器端的水合过程，直接把状态和事件入口序列化进 HTML 属性里。页面打开时几乎不跑业务脚本，等用户点击按钮，再按需加载对应的事件处理函数并执行。不过这套机制要靠专门的编译器拆分闭包，对代码写法和状态序列化限制很多，生态迁移成本高。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.builder.io/blog/resumability-vs-hydration&quot;&gt;Builder.io：Resumability vs Hydration&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;React 团队则把同一棵组件树拆到了服务端和浏览器两端。2020 年 12 月他们公布 React Server Components（RSC），2023 年 5 月 Next.js 13.4 把基于它的 App Router 标为稳定版并默认所有组件运行在服务端，2024 年 12 月 React 19 也把 RSC 纳入稳定版。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://react.dev/blog/2020/12/21/data-fetching-with-react-server-components&quot;&gt;React 官方博客：Introducing Zero-Bundle-Size React Server Components&lt;/a&gt; / &lt;a href=&quot;https://nextjs.org/blog/next-13-4&quot;&gt;Next.js 13.4 发布博客&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;在 RSC 模型里，一个页面可以拆成两层来写：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// Article.tsx（服务端组件）
+import { marked } from &amp;#39;marked&amp;#39;;
+import { db } from &amp;#39;./db&amp;#39;;
+import { Bookmark } from &amp;#39;./Bookmark&amp;#39;;
+
+export default async function Article({ slug }: { slug: string }) {
+  const post = await db.posts.findUnique({ where: { slug } });
+  const html = await marked.parse(post.markdown);
+
+  return (
+    &amp;lt;article&amp;gt;
+      &amp;lt;h1&amp;gt;{post.title}&amp;lt;/h1&amp;gt;
+      &amp;lt;div dangerouslySetInnerHTML={{ __html: html }} /&amp;gt;
+      &amp;lt;Bookmark slug={slug} /&amp;gt;
+    &amp;lt;/article&amp;gt;
+  );
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;Article&lt;/code&gt; 只在服务端运行，查库代码和 &lt;code&gt;marked&lt;/code&gt; 解析库不会打进客户端脚本，只有顶部标了 &lt;code&gt;&amp;#39;use client&amp;#39;&lt;/code&gt; 的 &lt;code&gt;Bookmark&lt;/code&gt; 按钮才会下发代码并在浏览器水合。数据库查出的冗余字段也不用全传给浏览器，传一个 &lt;code&gt;slug&lt;/code&gt; 给按钮就够了。&lt;/p&gt;
+&lt;p&gt;不过双份数据在首屏并没有彻底消失。右键看 Next.js App Router 网页的源码，文章标题和正文照样会出现两遍，一遍在常规 HTML 标签里用于首屏渲染，另一遍放在底部的 &lt;code&gt;&amp;lt;script&amp;gt;self.__next_f.push(...)&amp;lt;/script&amp;gt;&lt;/code&gt; 里。那是序列化的组件树（RSC Payload），React 靠它在浏览器里恢复客户端组件、维持页面状态。等用户在站内点开下一篇文章时，Next.js 才不再发 HTML，只请求这份 Payload 来局部更新界面。&lt;/p&gt;
+&lt;h2 id=&quot;组件级的动静拆分server-islands-与-ppr&quot;&gt;组件级的动静拆分：Server Islands 与 PPR&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-80db-8774-fe7304283ee9.gz8iemAf.webp&quot; alt=&quot;&quot; width=&quot;1536&quot; height=&quot;507&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;一张网页里只要夹着一个跟登录用户有关的动态小块，比如右上角头像或购物车数量，整张网页就没法作为静态 HTML 放进 CDN 缓存。每次请求都得回源动态渲染，首字节时间（TTFB）立刻慢下来。&lt;/p&gt;
+&lt;p&gt;过去的框架大多按整张网页做划分，要么整页静态预渲染（SSG），要么整页走动态 SSR。2024 年之后，各家陆续把「静态」和「动态」的边界细化到了组件级。&lt;/p&gt;
+&lt;p&gt;2024 年 12 月，Astro 5.0 把 Server Islands 带入稳定版，思路和前面的客户端孤岛一致。页面主体照旧静态生成、交给 CDN 缓存，需要按用户动态渲染的组件加上 &lt;code&gt;server:defer&lt;/code&gt; 和占位符：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;Avatar server:defer&amp;gt;
+  &amp;lt;DefaultAvatar slot=&amp;quot;fallback&amp;quot; /&amp;gt;
+&amp;lt;/Avatar&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href=&quot;https://astro.build/blog/astro-5&quot;&gt;Astro 官方博客：Astro 5.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;浏览器先从 CDN 拿到静态页和占位头像，附带的一小段脚本再去发一次独立的 HTTP 请求，拿到服务端动态生成的 &lt;code&gt;&amp;lt;Avatar&amp;gt;&lt;/code&gt; HTML 片段，替换掉占位符。拆成独立请求的好处很实在，不需要专门的流式网关，任何普通 CDN 都能直接缓存整张静态页。&lt;/p&gt;
+&lt;p&gt;React 和 Next.js 走的是单连接流式路线，叫局部预渲染（Partial Prerendering，简称 PPR）。2023 年 10 月 Next.js 14 先提出这个概念，2025 年 10 月 React 19.2 在 React DOM 底层正式推出 &lt;code&gt;prerender()&lt;/code&gt; 和 &lt;code&gt;resume()&lt;/code&gt;。构建期调用 &lt;code&gt;prerender()&lt;/code&gt; 预先生成静态外壳，并把遇到动态数据而挂起的 &lt;code&gt;&amp;lt;Suspense&amp;gt;&lt;/code&gt; 状态保存为 &lt;code&gt;postponed&lt;/code&gt;。请求进来时，CDN 先返回静态外壳，服务端同时基于 &lt;code&gt;postponed&lt;/code&gt; 调用 &lt;code&gt;resume()&lt;/code&gt;，在同一条 HTTP 响应流里把动态区块继续渲染完并追加发送。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://react.dev/blog/2025/10/01/react-19-2&quot;&gt;React 官方博客：React 19.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;同月发布的 Next.js 16 将这套机制整合成 Cache Components 模型，用显式的 &lt;code&gt;&amp;#39;use cache&amp;#39;&lt;/code&gt; 指令取代 App Router 早期容易踩坑的隐式缓存。组件默认按请求动态执行，想放进静态外壳或缓存的部分加上 &lt;code&gt;&amp;#39;use cache&amp;#39;&lt;/code&gt;，动态部分包在 &lt;code&gt;&amp;lt;Suspense&amp;gt;&lt;/code&gt; 里。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://nextjs.org/blog/next-16&quot;&gt;Next.js 16 发布博客&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;server-actions-与-2025-年的分化&quot;&gt;Server Actions 与 2025 年的分化&lt;/h2&gt;
+&lt;p&gt;2023 年 10 月 Next.js 14 稳定了 Server Actions，2024 年 12 月的 React 19 把这套 &lt;code&gt;&amp;#39;use server&amp;#39;&lt;/code&gt; 机制定名为 Server Functions，绑定在表单 &lt;code&gt;action&lt;/code&gt;、&lt;code&gt;formAction&lt;/code&gt; 或 Transition 上时仍叫 Server Actions。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://react.dev/blog/2024/12/05/react-19&quot;&gt;React 官方博客：React v19&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;回到开头那段 &lt;code&gt;Bookmark&lt;/code&gt; 代码，构建时编译器会把带 &lt;code&gt;&amp;#39;use server&amp;#39;&lt;/code&gt; 的函数提取成一个服务端接口，发给浏览器的只是一段引用。点下按钮后，浏览器后台发一次 POST 请求，服务端执行完 SQL，再把受影响的服务端组件重新渲染一遍，在同一次响应里把新的 RSC Payload 返给浏览器做局部更新。页面不会整页重刷，滚动位置和输入框里的内容都留着。如果写在 &lt;code&gt;&amp;lt;form&amp;gt;&lt;/code&gt; 里，客户端脚本没下完之前也能先按原生表单提交。&lt;/p&gt;
+&lt;p&gt;不过把网络调用和组件写在一起，底层会多出不少复杂度。编译器更重了，&lt;code&gt;&amp;#39;use client&amp;#39;&lt;/code&gt; 和 &lt;code&gt;&amp;#39;use server&amp;#39;&lt;/code&gt; 之间有一堆边界规则要记，组件级缓存和跨端序列化出了问题也比普通接口难排查。&lt;/p&gt;
+&lt;p&gt;到 2025 年，社区在这件事上走出了不同方向。Next.js 继续在编译器和组件级缓存上做深度整合。2025 年 9 月发布 v1 候选版的 TanStack Start 则保守一些，基于 Vite 默认走经典 SSR，配显式服务端函数和强类型路由，RSC 留到后续 1.x 再按需开启。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://tanstack.com/blog/announcing-tanstack-start-v1&quot;&gt;TanStack 博客：TanStack Start v1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;如今前端渲染已经没有一套通吃的写法了。内容站可以用 Astro 尽量少发脚本实现毫秒级首屏，常规业务用经典 SSR 或 SPA，需要细粒度缓存和局部更新的项目再接入 RSC 和 PPR。二十年下来，能按场景挑到合适的方案，大概比争出谁取代谁更实在。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>一些提升前端体验的方案</title><link>https://monchilin.github.io/posts/obscure-frontend-optimization-tips</link><guid isPermaLink="false">193d8046-837b-8096-b483-c2d0d5dc8398</guid><description>提升前端体验的小众方法收集</description><pubDate>Thu, 11 Sep 2025 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;网页更新提醒&quot;&gt;网页更新提醒&lt;/h2&gt;
+&lt;p&gt;做后台系统或工具类网页经常碰到这种情况，刚修完 bug 发了版，用户那边运行的还是老代码，因为用户标签页可能一直没刷新。&lt;/p&gt;
+&lt;p&gt;相较于App, 网页检测更新其实不用加接口。打包工具每次构建都会给 &lt;code&gt;index.html&lt;/code&gt; 里的入口 &lt;code&gt;&amp;lt;script&amp;gt;&lt;/code&gt; 换上新 hash，前端监听一下 &lt;code&gt;visibilitychange&lt;/code&gt;，等用户从别的标签页切回来时重新拉一遍 &lt;code&gt;index.html&lt;/code&gt;，对比脚本名有没有变就行，比挂个定时器一直轮询省事得多。唯一要注意的是别把 &lt;code&gt;index.html&lt;/code&gt; 缓存死了，服务端和 CDN 得给它配上 &lt;code&gt;Cache-Control: no-cache&lt;/code&gt;。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;let current = &amp;#39;&amp;#39;
+
+const getScripts = async () =&amp;gt; {
+  const html = await fetch(&amp;#39;/&amp;#39;, { cache: &amp;#39;no-store&amp;#39; }).then((r) =&amp;gt; r.text())
+  return [...html.matchAll(/&amp;lt;script[^&amp;gt;]+src=[&amp;quot;&amp;#39;]([^&amp;quot;&amp;#39;]+)[&amp;quot;&amp;#39;]/gi)]
+    .map((m) =&amp;gt; m[1])
+    .join(&amp;#39;,&amp;#39;)
+}
+
+getScripts().then((s) =&amp;gt; { current = s })
+
+document.addEventListener(&amp;#39;visibilitychange&amp;#39;, async () =&amp;gt; {
+  if (document.visibilityState !== &amp;#39;visible&amp;#39; || !current) return
+  if ((await getScripts()) !== current) {
+    // 弹提示，或者记个标记等下次切路由时整页跳转
+  }
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;检测到新版不能直接 &lt;code&gt;location.reload()&lt;/code&gt;，因为如果用户正在填表单，会直接 &lt;code&gt;reload&lt;/code&gt;会把没保存的内容全清空。更好的办法是在角落弹个不挡操作的提示，让用户自己点刷新。&lt;/p&gt;
+&lt;p&gt;纯浏览或者查数据的页面甚至可以不弹窗，只在内存里记个标记，等用户下一次点菜单跳转时，在路由守卫里拦下来改成整页跳转，跳过去顺便就把新版加载出来了。&lt;/p&gt;
+&lt;h2 id=&quot;延迟展示-loading&quot;&gt;延迟展示 Loading&lt;/h2&gt;
+&lt;p&gt;很多页面发请求之前习惯立刻把 &lt;code&gt;loading&lt;/code&gt; 置为 &lt;code&gt;true&lt;/code&gt;，如果接口五六十毫秒就返回了，转圈图标或者骨架屏在屏幕上闪一下就没了，视觉上反而显得页面一顿一顿的。&lt;/p&gt;
+&lt;p&gt;更好一点的做法是给 Loading 加个延迟，比如请求超过 150~200ms 还没回来再显示。这样大部分快接口直接出结果，用户根本看不到转圈。&lt;/p&gt;
+&lt;p&gt;不过光加延迟还不够。假如延迟设了 200ms，接口刚好在第 210ms 返回，Loading 出来晃了 10ms 又消失，照样会闪。所以通常还要配一个最小停留时长，只要 Loading 已经显示出来了，哪怕接口紧接着回来，也让它至少待够 300~500ms 再收起。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;async function withSmartLoading(task, setLoading, delay = 200, minShow = 400) {
+  let shownAt = 0
+  const timer = setTimeout(() =&amp;gt; {
+    shownAt = Date.now()
+    setLoading(true)
+  }, delay)
+
+  try {
+    return await task()
+  } finally {
+    clearTimeout(timer)
+    if (shownAt) {
+      const rest = minShow - (Date.now() - shownAt)
+      if (rest &amp;gt; 0) await new Promise((r) =&amp;gt; setTimeout(r, rest))
+      setLoading(false)
+    }
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;如果数据本身已经回来了，等满 &lt;code&gt;minShow&lt;/code&gt; 会稍微拖慢几十到几百毫秒的渲染时机，所以这套做法更适合列表筛选、页面切换这类不差这半秒的场景。像表单提交按钮防重复点击，按钮的 &lt;code&gt;disabled&lt;/code&gt; 状态还是要立刻锁上，只把转圈动画延迟出来就行。&lt;/p&gt;
+&lt;h2 id=&quot;安全三角safe-triangle&quot;&gt;安全三角（Safe Triangle）&lt;/h2&gt;
+&lt;p&gt;多级导航菜单或者右键级联菜单里经常遇到一件很烦的事，鼠标停在某条一级菜单上，右边展开了子菜单，你顺手往斜下方去点里面的选项，中途稍微蹭到下面另一条一级菜单，整个子菜单瞬间就切走了。非得先把鼠标横着挪进去再往下走才行。&lt;/p&gt;
+&lt;p&gt;很多人第一反应是给菜单切换加个 300ms 延迟，能防误触，但用户真的想顺着一级菜单往下扫的时候，又会觉得菜单慢半拍、发粘。&lt;/p&gt;
+&lt;p&gt;当年亚马逊的下拉菜单用过一个很巧的办法，叫安全三角。把鼠标上一个位置和子菜单左侧的上下两个顶点连成一个三角形，只要鼠标最新位置还落在这个三角形里，就说明用户大概率正冲着子菜单去，哪怕掠过别的一级菜单也先不切换。一旦鼠标垂直往下滑出三角形，立刻切换。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8187-bd68-fbc53cd10082.gO8lcG4E.webp&quot; alt=&quot;图源：Ben Kamens Breaking down Amazon&amp;#39;s mega dropdown（2013）&quot; width=&quot;415&quot; height=&quot;398&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;图源：Ben Kamens &lt;a href=&quot;https://bjk5.com/post/44698559168/breaking-down-amazons-mega-dropdown&quot;&gt;Breaking down Amazon&amp;#39;s mega dropdown&lt;/a&gt;（2013）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const cross = (a, b, c) =&amp;gt; (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x)
+
+function inTriangle(p, a, b, c) {
+  const d1 = cross(p, a, b)
+  const d2 = cross(p, b, c)
+  const d3 = cross(p, c, a)
+  return !((d1 &amp;lt; 0 || d2 &amp;lt; 0 || d3 &amp;lt; 0) &amp;amp;&amp;amp; (d1 &amp;gt; 0 || d2 &amp;gt; 0 || d3 &amp;gt; 0))
+}
+
+function shouldKeepSubmenu(prev, curr, submenuRect) {
+  const topLeft = { x: submenuRect.left, y: submenuRect.top }
+  const bottomLeft = { x: submenuRect.left, y: submenuRect.bottom }
+  return inTriangle(curr, prev, topLeft, bottomLeft)
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;实际用的时候还有个边界要处理一下。如果用户斜着滑到另一条一级菜单上直接停住不动了，虽然落点还在三角形里，但人家其实就是要选这一项，挂个 200~300ms 的定时器等鼠标停稳再切就行。不想自己写几何判断的话，现在常用的 Floating UI 已经内置了 &lt;code&gt;safePolygon&lt;/code&gt;，开一下就能用。&lt;/p&gt;
+&lt;h2 id=&quot;跨标签页状态同步&quot;&gt;跨标签页状态同步&lt;/h2&gt;
+&lt;p&gt;用户同时开着两三个同站标签页很常见。在 A 页点了退出登录、切了深色模式或者换了工作区，切回 B 页发现还是老状态，主题没跟着变还是小事，如果已经退出登录或切了租户，B 页继续操作很可能直接报错。&lt;/p&gt;
+&lt;p&gt;早年大家会借 &lt;code&gt;localStorage&lt;/code&gt; 配合 &lt;code&gt;storage&lt;/code&gt; 事件来做跨页通信，但它只能存字符串，写同样的值还不会触发事件。现在直接用原生的 &lt;code&gt;BroadcastChannel&lt;/code&gt; 就行，同源的标签页连上同一个频道名就能直接传对象，而且消息只推给其他标签页，当前页不会自己收到，省得防死循环。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const channel = new BroadcastChannel(&amp;#39;app-sync&amp;#39;)
+
+// 状态变更时广播出去
+function logout() {
+  clearToken()
+  channel.postMessage({ type: &amp;#39;logout&amp;#39; })
+}
+
+// 其他同源标签页实时收到
+channel.onmessage = ({ data }) =&amp;gt; {
+  if (data.type === &amp;#39;logout&amp;#39;) location.href = &amp;#39;/login&amp;#39;
+  if (data.type === &amp;#39;theme&amp;#39;) applyTheme(data.value)
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;主流浏览器早就都支持了，Safari 从 15.4 起也能直接用。不过 &lt;code&gt;BroadcastChannel&lt;/code&gt; 只管当前正开着的标签页，不会持久化历史消息，之后新开的页面还是得照旧从本地存储或接口读初始状态。如果是在局部组件里临时建的频道，组件销毁时记得调一下 &lt;code&gt;channel.close()&lt;/code&gt;。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-801d-ac09-fd752c423f3b.B-FOt7cM.webp&quot; alt=&quot;&quot; width=&quot;1286&quot; height=&quot;1119&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;防止滚动条让页面横跳&quot;&gt;防止滚动条让页面横跳&lt;/h2&gt;
+&lt;p&gt;在 Windows 上做居中布局经常会看到一个很影响观感的现象。从一页短内容切到长内容，或者打开弹窗给页面加上 &lt;code&gt;overflow: hidden&lt;/code&gt; 锁滚动时，右侧那条十几像素宽的经典滚动条一出现或一消失，整个页面的内容会跟着左右猛跳一下。Mac 上默认用悬浮滚动条不占宽度，很多用 Mac 开发的同学平时根本注意不到。&lt;/p&gt;
+&lt;p&gt;以前为了治这个抖动，要么把 &lt;code&gt;overflow-y: scroll&lt;/code&gt; 写死让右侧永远挂着一条灰槽，要么开弹窗时用 JS 算 &lt;code&gt;window.innerWidth - document.documentElement.clientWidth&lt;/code&gt; 再给 &lt;code&gt;body&lt;/code&gt; 补一段 &lt;code&gt;padding-right&lt;/code&gt;。现在一行 CSS 就能解决，直接给滚动容器加上 &lt;code&gt;scrollbar-gutter: stable&lt;/code&gt;。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;html {
+  scrollbar-gutter: stable;
+}
+
+/* 如果页面严格要求视觉居中，可以两边对称预留 */
+.container {
+  overflow-y: auto;
+  scrollbar-gutter: stable both-edges;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;加上 &lt;code&gt;stable&lt;/code&gt; 之后，只要容器的 &lt;code&gt;overflow&lt;/code&gt; 是 &lt;code&gt;auto&lt;/code&gt;、&lt;code&gt;scroll&lt;/code&gt; 或 &lt;code&gt;hidden&lt;/code&gt;，在经典滚动条环境下都会提前把槽位留出来，开关弹窗和内容长短变化时页面就不会再晃。悬浮滚动条环境下它不会额外占空间，所以对 Mac 用户也没副作用。&lt;/p&gt;
+&lt;p&gt;Chrome 和 Firefox 早几年就支持了，Safari 从 18.2 起也已经补齐。不过如果项目里用了自带锁滚动逻辑的弹窗组件库，不少库默认还是会用 JS 往 &lt;code&gt;body&lt;/code&gt; 上补 &lt;code&gt;padding-right&lt;/code&gt;，和 &lt;code&gt;scrollbar-gutter: stable&lt;/code&gt; 叠在一起反而会往左多挤出一条空白，用之前留意把组件库自带的补偿关掉或者二选一。&lt;/p&gt;
+&lt;h2 id=&quot;点击前预加载&quot;&gt;点击前预加载&lt;/h2&gt;
+&lt;p&gt;点一个站内链接，通常要等松开鼠标触发 &lt;code&gt;click&lt;/code&gt;，页面才开始切路由、下新页面的 JS，组件挂上去再发接口拉数据。这一串跑下来，用户少不了盯着骨架屏等一会儿。其实在 &lt;code&gt;click&lt;/code&gt; 真正触发之前有两段现成的时间差，鼠标移到链接上停顿准备点时一般有两三百毫秒，就算不悬停直接点，从 &lt;code&gt;pointerdown&lt;/code&gt; 按下到松开也有 60~150ms。趁这点空当把下一页提前拉好，点进去很多时候连 Loading 都看不到。&lt;/p&gt;
+&lt;p&gt;以前不少人会用 &lt;code&gt;IntersectionObserver&lt;/code&gt; 做视口预加载，链接一滚进屏幕就把目标页全拉下来。链接少的文档站这么干挺顺手，可换成商品列表或后台表格，一屏几十条链接同时发请求太费流量，而且光下完 JS 不拉接口，跳过去照样得等数据。更克制的办法是按交互意图触发，鼠标悬停五六十毫秒再拉，过滤掉随手扫过的情况，按下 &lt;code&gt;pointerdown&lt;/code&gt; 时直接抢跑，移动端也能生效。以 Vue Router 4 为例，不用去改业务里一堆 &lt;code&gt;&amp;lt;router-link&amp;gt;&lt;/code&gt;，在 &lt;code&gt;document&lt;/code&gt; 上挂一层事件委托就行。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const loaded = new WeakSet()
+
+function preload(router, path) {
+  if (navigator.connection?.saveData) return
+  const resolved = router.resolve(path)
+  for (const record of resolved.matched) {
+    Object.values(record.components || {}).forEach((comp) =&amp;gt; {
+      if (typeof comp === &amp;#39;function&amp;#39; &amp;amp;&amp;amp; !loaded.has(comp)) {
+        loaded.add(comp)
+        comp().catch(() =&amp;gt; loaded.delete(comp))
+      }
+    })
+    record.meta?.preload?.(resolved)
+  }
+}
+
+let timer
+const getPath = (e) =&amp;gt; {
+  const a = e.target?.closest?.(&amp;#39;a[href]&amp;#39;)
+  if (!a || a.origin !== location.origin || a.target) return null
+  return a.pathname + a.search
+}
+
+document.addEventListener(&amp;#39;pointerover&amp;#39;, (e) =&amp;gt; {
+  clearTimeout(timer)
+  const path = getPath(e)
+  if (path) timer = setTimeout(() =&amp;gt; preload(router, path), 65)
+})
+
+document.addEventListener(&amp;#39;pointerdown&amp;#39;, (e) =&amp;gt; {
+  const path = getPath(e)
+  if (path) preload(router, path)
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这里借 &lt;code&gt;router.resolve(path).matched&lt;/code&gt; 拿到目标路由的匹配记录，把懒加载组件函数提前调一遍，连嵌套路由的父子 chunk 也会一起下进缓存。要是路由的 &lt;code&gt;meta&lt;/code&gt; 里挂了数据预取函数，配合 TanStack Query 的 &lt;code&gt;prefetchQuery&lt;/code&gt; 这类带缓存去重的请求层，就能把接口数据也提前拉回来，悬停完再按下也不会重复发请求。开启 &lt;code&gt;saveData&lt;/code&gt; 省流量模式的用户记得跳过，真遇到「下一篇」这种几乎必点的入口，再单独给它加视口预加载就行。&lt;/p&gt;
+&lt;p&gt;不少框架和路由库其实已经把这套逻辑内置好了。像 TanStack Router 配一句 &lt;code&gt;defaultPreload: &amp;#39;intent&amp;#39;&lt;/code&gt;，悬停 50ms、聚焦或触摸时就会自动把代码和 &lt;code&gt;loader&lt;/code&gt; 数据一起拉下来。Nuxt 的 &lt;code&gt;&amp;lt;NuxtLink&amp;gt;&lt;/code&gt; 也支持改成 &lt;code&gt;prefetch-on=&amp;quot;interaction&amp;quot;&lt;/code&gt;，免得列表页一滚进视口就发一堆无用请求。至于博客、文档这类多页应用，连 JS 都不用写，往 HTML 里加一段浏览器原生的 Speculation Rules，用 &lt;code&gt;moderate&lt;/code&gt; 悬停预取、&lt;code&gt;conservative&lt;/code&gt; 按下预渲染，Chromium 系浏览器会自己管并发和内存上限，不支持的浏览器直接忽略，也没有兼容负担。&lt;/p&gt;
+&lt;h2 id=&quot;用伪元素扩大点击热区&quot;&gt;用伪元素扩大点击热区&lt;/h2&gt;
+&lt;p&gt;弹窗右上角的关闭按钮 &lt;code&gt;×&lt;/code&gt;、卡片角落的收藏或删除图标，设计稿上看着大多只有 16px 到 20px。桌面端鼠标一快就容易点偏，换到手机上更是经常戳半天点不中。苹果 HIG 建议触控热区至少做到 44×44pt，WCAG 2.2 的最低底线也有 24×24px，但为了好点直接把图标画大一圈，整个页面马上会显得笨重。&lt;/p&gt;
+&lt;p&gt;最容易想到的做法是给按钮加一圈 &lt;code&gt;padding&lt;/code&gt;，可 &lt;code&gt;padding&lt;/code&gt; 会撑大元素本身的盒模型占位，原来跟文字对齐的图标会歪掉，还得反手用负 &lt;code&gt;margin&lt;/code&gt; 把布局拉回来。如果按钮带背景色或 &lt;code&gt;hover&lt;/code&gt; 灰底，加了 &lt;code&gt;padding&lt;/code&gt; 连外观也会跟着变胖。&lt;/p&gt;
+&lt;p&gt;更省心的办法是用伪元素 &lt;code&gt;::after&lt;/code&gt; 往外铺一层透明热区。伪元素属于按钮本身的一部分，点上去一样会触发按钮的 &lt;code&gt;click&lt;/code&gt; 和 &lt;code&gt;:hover&lt;/code&gt;，而绝对定位完全脱离文档流，既不挤旁边的元素，也不改变按钮原本的视觉大小。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.icon-btn {
+  position: relative;
+}
+
+.icon-btn::after {
+  content: &amp;#39;&amp;#39;;
+  position: absolute;
+  inset: -10px;
+}
+
+/* 触屏设备可以顺手再扩一圈 */
+@media (pointer: coarse) {
+  .icon-btn::after {
+    inset: -14px;
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;用的时候有几个小细节顺手留意一下。伪元素必须挂在 &lt;code&gt;&amp;lt;button&amp;gt;&lt;/code&gt; 或 &lt;code&gt;&amp;lt;a&amp;gt;&lt;/code&gt; 这类容器上，直接写给 &lt;code&gt;&amp;lt;img&amp;gt;&lt;/code&gt; 或 &lt;code&gt;&amp;lt;svg&amp;gt;&lt;/code&gt; 不会生效。父容器如果开了 &lt;code&gt;overflow: hidden&lt;/code&gt;，伸出边界的那截热区会被直接裁掉。要是一排图标本身挨得很紧，往外扩太多还会互相重叠，后面 DOM 顺序的按钮会盖住前面按钮的边缘，按实际间距收一点，或者写成 &lt;code&gt;inset: -10px -4px&lt;/code&gt; 只往有空位的方向扩就行。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>流畅输入体验</title><link>https://monchilin.github.io/posts/smooth-web-text-input</link><guid isPermaLink="false">425d8046-837b-80f0-9223-f2727f303c53</guid><description>实现类似 VS Code 的平滑光标</description><pubDate>Fri, 11 Apr 2025 16:00:00 GMT</pubDate><content:encoded>&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/42cd8046-837b-8129-bb14-c61afc3d1155.BoZUSFFa.webp&quot; alt=&quot;&quot; width=&quot;800&quot; height=&quot;295&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;我平时都是用 IDEA 做 IDE 偶尔用 VS Code 改普通文件，某次看到朋友用到 VS Code 的平滑光标功能觉得挺有意思的就去翻了它的源码。&lt;/p&gt;
+&lt;h2 id=&quot;定位源码&quot;&gt;定位源码&lt;/h2&gt;
+&lt;p&gt;在 VS Code 设置里找到平滑光标开关，复制设置 ID &lt;code&gt;editor.cursorSmoothCaretAnimation&lt;/code&gt;。&lt;/p&gt;&lt;div class=&quot;children&quot;&gt;&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/42ed8046-837b-80ab-b5bf-e0a6de4499e0.B7fMhqnH.webp&quot; alt=&quot;&quot; width=&quot;1600&quot; height=&quot;784&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;&lt;/div&gt;
+&lt;p&gt;用 &lt;code&gt;cursorSmoothCaretAnimation&lt;/code&gt; 在 &lt;code&gt;microsoft/vscode&lt;/code&gt; 仓库搜可以看起 &lt;code&gt;viewCursors.ts&lt;/code&gt;给光标层加上了 &lt;code&gt;cursor-smooth-caret-animation&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;再搜这个类名就定位到了 &lt;code&gt;viewCursors.css&lt;/code&gt;&lt;/p&gt;&lt;div class=&quot;children&quot;&gt;&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/42ed8046-837b-805e-8b5d-fcb8184aab99.OME6qaiE.webp&quot; alt=&quot;&quot; width=&quot;1680&quot; height=&quot;984&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;&lt;/div&gt;
+&lt;p&gt;VS Code 的做法很简单，直接放弃掉浏览器原生的 cursor&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;.monaco-editor .inputarea {
+  color: transparent;
+  background-color: transparent;
+  z-index: -10;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;在 &lt;code&gt;viewCursor.ts&lt;/code&gt; 里建了一个绝对定位的 &lt;code&gt;.cursor&lt;/code&gt; 节点，每次光标换位置，JS 就重新计算 &lt;code&gt;top&lt;/code&gt; 和 &lt;code&gt;left&lt;/code&gt; ，再靠 &lt;code&gt;transition: all 80ms&lt;/code&gt; 让它产生动画效果。&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;为什么不指定 &lt;code&gt;transform&lt;/code&gt; 或者 &lt;code&gt;left&lt;/code&gt; &lt;code&gt;top&lt;/code&gt; 而是使用 &lt;code&gt;all&lt;/code&gt; ?&lt;/summary&gt;&lt;p&gt;首先 vscode 代码更新的是 left 和 top 所以不用 &lt;code&gt;transform&lt;/code&gt; &lt;/p&gt;
+&lt;p&gt;其次当光标从窄字符移动到出宽字符后光标的宽度会发生变化&lt;/p&gt;&lt;/details&gt;
+&lt;p&gt;那么实现方式就确定了 —— 只要控制原生 cursor 的位置就行了.&lt;/p&gt;
+&lt;p&gt;但是! 但是! &lt;code&gt;HTMLTextAreaElement&lt;/code&gt; 只暴露了字符下标（&lt;code&gt;selectionStart&lt;/code&gt; / &lt;code&gt;selectionEnd&lt;/code&gt; / &lt;code&gt;selectionDirection&lt;/code&gt;）并没有获取光标位置的方法. 为了实现这个功能开发者需要&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;div // 记录文本和光标的位置, 字体、字号、行高、内边距、换行规则全都要 textarea 一模一样
+	textarea // 输入框, 用 `caret-color: transparent` 隐藏默认光标
+		div // 用于渲染光标的容器, 从最外层 div 中获取光标的位置&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;实现原型&quot;&gt;实现原型&lt;/h2&gt;
+&lt;p&gt;照这个思路写出来大概就几十行代码，原型如下&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://stackblitz.com/edit/d2g4tfvr-q8gc8epn?embed=1&amp;amp;view=preview&amp;amp;hideNavigation=1&amp;amp;hidedevtools=1&amp;amp;hideExplorer=1&amp;amp;showSidebar=0&amp;amp;theme=light&quot;&gt;https://stackblitz.com/edit/d2g4tfvr-q8gc8epn?embed=1&amp;amp;view=preview&amp;amp;hideNavigation=1&amp;amp;hidedevtools=1&amp;amp;hideExplorer=1&amp;amp;showSidebar=0&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;至此已经实现了一个粗糙的版本，平滑光标的核心原理也就差不多讲完了。&lt;/p&gt;
+&lt;p&gt;再生成环境还有不少坑——比如滚屏时光标慢半拍、末尾按回车外框不长高、不会闪烁，打中文拼音和拖选文字也得单独处理。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2025年02月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2025-02</link><guid isPermaLink="false">432d8046-837b-817d-8004-c38c64e614b8</guid><description>2025 年 2 月开发随笔，记录 Vite 打包后无关 chunk hash 级联变动排查、input type=&quot;number&quot; 的默认行为边界，以及几个实用的 Chrome DevTools 技巧。</description><pubDate>Tue, 25 Feb 2025 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;vite-打包-hash-排查&quot;&gt;Vite 打包 Hash 排查&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [Vite, Rollup]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;对比两次 &lt;code&gt;vite build&lt;/code&gt; 产物，明明只动了一个很边缘的工具文件，入口 &lt;code&gt;index-xxxx.js&lt;/code&gt; 连带几个没改过的 chunk，文件名 hash 全变了。&lt;/p&gt;
+&lt;p&gt;Vite 底层用的是 Rollup，打出来的模块直接拿带 hash 的文件名互相导入：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;// index-B9a1c2.js
+import { formatPrice } from &amp;#39;./price-A1b2c3.js&amp;#39;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;改 &lt;code&gt;price.ts&lt;/code&gt; 里的一个字符，&lt;code&gt;price&lt;/code&gt; 文件名就从 &lt;code&gt;price-A1b2c3.js&lt;/code&gt; 变成 &lt;code&gt;price-D4e5f6.js&lt;/code&gt;。引用它的 &lt;code&gt;index.js&lt;/code&gt; 里 &lt;code&gt;import&lt;/code&gt; 路径跟着变，内容一变，hash 就重新算一遍。上游要是还有别的文件引了它，或者 Vite 注入的预加载表（&lt;code&gt;__vite__mapDeps&lt;/code&gt;）里记了这些文件名，hash 变动就会顺着依赖图一路往上传。&lt;/p&gt;
+&lt;p&gt;搜了下，Vite 仓库早就有对应的 Issue（&lt;a href=&quot;https://github.com/vitejs/vite/issues/6773&quot;&gt;#6773&lt;/a&gt;），一般叫级联 hash 失效（cascading hash invalidation）。也没必要为了这个换打包工具，把体积大、不太变动的公共依赖用 &lt;code&gt;build.rollupOptions.output.manualChunks&lt;/code&gt; 单独拆出来，大部分长期缓存也就保住了。&lt;/p&gt;
+&lt;h2 id=&quot;input-typenumber-的几个反直觉默认行为&quot;&gt;&lt;code&gt;&amp;lt;input type=&amp;quot;number&amp;quot;&amp;gt;&lt;/code&gt; 的几个反直觉默认行为&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [HTML, 表单]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写金额表单时，直接用 &lt;code&gt;&amp;lt;input type=&amp;quot;number&amp;quot;&amp;gt;&lt;/code&gt; 经常会碰到几个挺反直觉的默认行为：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;光标还在框里时滚鼠标滚轮想翻页，页面没动，框里的数倒是跟着加减了，没留意就直接提交错数。&lt;/li&gt;&lt;li&gt;框里照样能敲进 &lt;code&gt;e&lt;/code&gt;、&lt;code&gt;E&lt;/code&gt;、&lt;code&gt;+&lt;/code&gt;、&lt;code&gt;-&lt;/code&gt;，因为规范支持科学计数法（比如 &lt;code&gt;1e5&lt;/code&gt;），可业务表单根本用不着。&lt;/li&gt;&lt;li&gt;有些 iOS 版本下 &lt;code&gt;type=&amp;quot;number&amp;quot;&lt;/code&gt; 弹出来的键盘只有整数，连小数点都不带。&lt;/li&gt;&lt;li&gt;输手机号、验证码这类纯数字编号时，浏览器会把前面的 &lt;code&gt;0&lt;/code&gt; 抹掉，超过安全整数范围的长数字还会丢精度。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;英国政府设计系统团队 2020 年专门写过一篇&lt;a href=&quot;https://technology.blog.gov.uk/2020/02/24/why-the-gov-uk-design-system-team-changed-the-input-type-for-numbers/&quot;&gt;文章&lt;/a&gt;，解释为什么把数字输入退回成了 &lt;code&gt;type=&amp;quot;text&amp;quot;&lt;/code&gt;。现在碰到金额或验证码，我一般直接用 &lt;code&gt;type=&amp;quot;text&amp;quot;&lt;/code&gt; 配 &lt;code&gt;inputmode&lt;/code&gt; 唤起数字键盘，允许输什么自己拿校验函数控：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;!-- 金额 / 小数输入 --&amp;gt;
+&amp;lt;input type=&amp;quot;text&amp;quot; inputmode=&amp;quot;decimal&amp;quot; autocomplete=&amp;quot;off&amp;quot; /&amp;gt;
+
+&amp;lt;!-- 验证码 / 纯数字编号 --&amp;gt;
+&amp;lt;input type=&amp;quot;text&amp;quot; inputmode=&amp;quot;numeric&amp;quot; pattern=&amp;quot;[0-9]*&amp;quot; /&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;chrome-devtools-里几个平时容易忘掉的小功能&quot;&gt;Chrome DevTools 里几个平时容易忘掉的小功能&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [Chrome, 调试]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Logpoint（日志点）&lt;/strong&gt;：想看第三方库或压缩代码里某个变量的运行值，又不想改源码触发热重载，可以在 Sources 面板行号上右键选 &lt;code&gt;Add logpoint&lt;/code&gt; 写表达式，跑到这行时只往 Console 打日志，不暂停执行。&lt;/li&gt;&lt;li&gt;&lt;code&gt;&lt;strong&gt;Emulate a focused page&lt;/strong&gt;&lt;/code&gt;&lt;strong&gt;（保持页面聚焦）&lt;/strong&gt;：调下拉菜单、自动补全或日期选择器这类一失焦就收起的浮层时，鼠标一点 DevTools，元素就从 DOM 里消失了。在 Elements → Styles 里点 &lt;code&gt;:hov&lt;/code&gt;，勾选 &lt;code&gt;Emulate a focused page&lt;/code&gt;（Rendering 面板里也有），切到 DevTools 时页面依然保持聚焦态，不用再往 Console 里写 &lt;code&gt;setTimeout(() =&amp;gt; { debugger }, 3000)&lt;/code&gt; 强行暂停。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Network 本地覆写（&lt;/strong&gt;&lt;code&gt;&lt;strong&gt;Override content&lt;/strong&gt;&lt;/code&gt;&lt;strong&gt; / &lt;/strong&gt;&lt;code&gt;&lt;strong&gt;Override headers&lt;/strong&gt;&lt;/code&gt;&lt;strong&gt;）&lt;/strong&gt;：临时想测接口返回空数据、异常字段，或者改一个 CORS 响应头，又不想专门开代理工具，可以在 Network 面板右键请求选 &lt;code&gt;Override content&lt;/code&gt; 或 &lt;code&gt;Override headers&lt;/code&gt;。授权一个本地目录后直接改内容，刷新页面依然命中本地副本，验证线上静态资源的小改动也顺手。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Changes 面板&lt;/strong&gt;：在 Elements → Styles 里连续微调了一堆边距和色值，调顺眼后常忘了自己动过哪几处。按 &lt;code&gt;Cmd/Ctrl + Shift + P&lt;/code&gt; 打开命令面板输入 &lt;code&gt;Show Changes&lt;/code&gt;，就能以 diff 形式看到这次在 DevTools 里改过的所有变动，也能按文件一键复制改过的 CSS。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;节点截图（&lt;/strong&gt;&lt;code&gt;&lt;strong&gt;Capture node screenshot&lt;/strong&gt;&lt;/code&gt;&lt;strong&gt;）&lt;/strong&gt;：写文档或提 UI 问题单时，想单独截一张卡片甚至超出屏幕高度的长容器，不用手动框选。在 Elements 面板选中目标节点，右键选 &lt;code&gt;Capture node screenshot&lt;/code&gt;，会直接按节点边界原尺寸导出 PNG。&lt;/li&gt;&lt;/ul&gt;</content:encoded><category>Coding</category></item><item><title>2024年10月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2024-10</link><guid isPermaLink="false">432d8046-837b-8149-82e1-e16faa22f154</guid><description>2024 年 10 月开发随笔，记录 position: sticky 失效与 overflow: clip 的区别、移动端 100vh 与 dvh/svh 取舍、URLSearchParams 解析加号变空格，以及 Debounce 的词源。</description><pubDate>Mon, 28 Oct 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;position-sticky-失效排查改用-overflow-clip&quot;&gt;&lt;code&gt;position: sticky&lt;/code&gt; 失效排查，改用 &lt;code&gt;overflow: clip&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [CSS]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;给详情页的侧边目录加了 &lt;code&gt;position: sticky; top: 24px;&lt;/code&gt;，滚页面时目录还是跟着跑上去了。先排除了漏写 &lt;code&gt;top&lt;/code&gt; 和父容器高度不够，往外层 DOM 一路查，发现最外层壳子上写了个 &lt;code&gt;overflow-x: hidden&lt;/code&gt;（之前为了防移动端卡片撑出横向滚动条加的）。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;overflow: hidden&lt;/code&gt; 虽然不显示滚动条，但它本身还是个滚动容器，JS 照样能改它的 &lt;code&gt;scrollTop&lt;/code&gt;。CSS 规定 &lt;code&gt;sticky&lt;/code&gt; 只认最近的滚动容器，结果页面实际是在 &lt;code&gt;window&lt;/code&gt; 上滚的，吸顶自然就失效了。&lt;/p&gt;
+&lt;p&gt;只是想裁掉溢出、不需要脚本去滚它的话，换成 &lt;code&gt;overflow-x: clip&lt;/code&gt; 就不会创建滚动容器：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.page-shell {
+  overflow-x: clip;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;从 Safari 16（2022 年 9 月）起，主流浏览器就都支持 &lt;code&gt;overflow: clip&lt;/code&gt; 了。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/432d8046-837b-803b-be1b-d12e2b2c41f8.RUnsWIWs.webp&quot; alt=&quot;&quot; width=&quot;1920&quot; height=&quot;1050&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;移动端-100vh-遮住底部按钮以及直接换-100dvh-的新坑&quot;&gt;移动端 &lt;code&gt;100vh&lt;/code&gt; 遮住底部按钮，以及直接换 &lt;code&gt;100dvh&lt;/code&gt; 的新坑&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [CSS, Safari]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写移动端 H5 全屏页时图省事写了 &lt;code&gt;height: 100vh&lt;/code&gt;，桌面模拟器里没问题，但是一上 iPhone Safari 真机，底部的确认按钮直接被工具栏盖住一半。移动端浏览器算 &lt;code&gt;100vh&lt;/code&gt; 是按工具栏收起后的最大高度来的，刚进页面时工具栏还展开着，实际能看到的高度比 &lt;code&gt;100vh&lt;/code&gt; 矮了一截。&lt;/p&gt;
+&lt;p&gt;三套视口高度单位：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;code&gt;svh&lt;/code&gt;（Small Viewport Height）：地址栏和工具栏展开时的最小视口高度。&lt;/li&gt;&lt;li&gt;&lt;code&gt;lvh&lt;/code&gt;（Large Viewport Height）：工具栏完全收起时的最大视口高度，和传统 &lt;code&gt;vh&lt;/code&gt; 基本一致。&lt;/li&gt;&lt;li&gt;&lt;code&gt;dvh&lt;/code&gt;（Dynamic Viewport Height）：随工具栏展开、收起实时变化的动态高度。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;刚知道这几个单位那会儿，把 &lt;code&gt;100vh&lt;/code&gt; 全换成了 &lt;code&gt;100dvh&lt;/code&gt;，结果真机上下滑时地址栏不停伸缩，容器高度跟着实时重排，首屏背景和底部按钮都在晃。&lt;/p&gt;
+&lt;p&gt;只是想让首屏刚打开时完整露出底部按钮，用 &lt;code&gt;min-height: 100svh&lt;/code&gt; 更好。&lt;code&gt;dvh&lt;/code&gt; 更适合聊天页或者编辑器这种锁死整屏、内部独立滚动的页面。Safari 15.4、Firefox 101 和 Chrome 108 都已经支持，前面多写一行 &lt;code&gt;100vh&lt;/code&gt; 给老浏览器兜底就行：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.hero-screen {
+  min-height: 100vh;
+  min-height: 100svh;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;urlsearchparams-把-url-里的-号解析成了空格&quot;&gt;&lt;code&gt;URLSearchParams&lt;/code&gt; 把 URL 里的 &lt;code&gt;+&lt;/code&gt; 号解析成了空格&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript, Web API]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;对接一个回调链接时签名校验怎么都过不了，把前端解析出来的参数打印到日志后发现，原本 Base64 里的 &lt;code&gt;+&lt;/code&gt; 全变成空格了：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const params = new URLSearchParams(&amp;#39;?token=abc+def&amp;amp;tz=+08:00&amp;#39;)
+
+params.get(&amp;#39;token&amp;#39;) // &amp;#39;abc def&amp;#39;
+params.get(&amp;#39;tz&amp;#39;)    // &amp;#39; 08:00&amp;#39;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;URLSearchParams&lt;/code&gt; 按 HTML 表单的 &lt;code&gt;application/x-www-form-urlencoded&lt;/code&gt; 规则解析，&lt;code&gt;+&lt;/code&gt; 会被当成空格。&lt;/p&gt;
+&lt;p&gt;上游要是直接把没转义的 &lt;code&gt;+&lt;/code&gt; 拼进 query，读出来就全变空格了。&lt;code&gt;encodeURIComponent&lt;/code&gt; 不一样，它会把 &lt;code&gt;+&lt;/code&gt; 编成 &lt;code&gt;%2B&lt;/code&gt;、空格编成 &lt;code&gt;%20&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;拼链接的时候统一走 &lt;code&gt;new URLSearchParams(obj).toString()&lt;/code&gt;，或者手动拼接时给每个值调一遍 &lt;code&gt;encodeURIComponent&lt;/code&gt;，两边才能保持一致。&lt;/p&gt;
+&lt;h2 id=&quot;术语随想debounce-为什么叫防抖&quot;&gt;术语随想：&lt;code&gt;Debounce&lt;/code&gt; 为什么叫「防抖」&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [英语, 术语]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写前端天天用 &lt;code&gt;debounce&lt;/code&gt;（防抖）和 &lt;code&gt;throttle&lt;/code&gt;（节流）。&lt;code&gt;throttle&lt;/code&gt; 本身就是节流阀，字面很好理解，但 &lt;code&gt;debounce&lt;/code&gt; 里的 &lt;code&gt;bounce&lt;/code&gt; 明明是弹跳，之前一直没细想过它怎么翻成了「防抖」。&lt;/p&gt;
+&lt;p&gt;查了下词源，原来是从硬件电路借过来的词。按下机械开关的那一瞬间，里面的金属弹片不会一下子贴紧，而是在几毫秒到十几毫秒内反复弹跳，通断好几次（contact bounce）。单片机如果直接读引脚电平，按一下就会被当成连按好几次。硬件上一般靠 RC 滤波电路，或者在固件里等电平稳住几十毫秒再算有效触发，去掉这阵弹片抖动就叫 &lt;strong&gt;debounce&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;前端处理高频输入或者窗口缩放，等事件停止指定时间后再执行回调，跟滤掉开关弹片抖动其实是一回事。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2024年06月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2024-06</link><guid isPermaLink="false">432d8046-837b-81f2-a77e-c7193fe70f59</guid><description>2024 年 6 月开发随笔，记录 React Native Linking.canOpenURL 双端白名单限制、BigInt 传入 JSON.stringify 抛错的原因，以及在 React 中通过修改 key 重置子组件状态。</description><pubDate>Thu, 27 Jun 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;rn-里-linkingcanopenurl-明明装了目标-app-却返回-false&quot;&gt;RN 里 &lt;code&gt;Linking.canOpenURL&lt;/code&gt; 明明装了目标 App 却返回 &lt;code&gt;false&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React Native, Expo]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;做跳转第三方 App 的入口，先调 &lt;code&gt;Linking.canOpenURL(&amp;#39;xxx://&amp;#39;)&lt;/code&gt; 检查手机里装没装，结果真机上明明装了，返回的还是 &lt;code&gt;false&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;翻了下 &lt;a href=&quot;https://reactnative.dev/docs/linking#canopenurl&quot;&gt;React Native 文档&lt;/a&gt;才想起来，双端对这种探测都有白名单限制，没配就会直接返回 &lt;code&gt;false&lt;/code&gt;，连报错都没有。&lt;/p&gt;
+&lt;p&gt;iOS 从 iOS 9 开始要求把要探测的 scheme 写进 &lt;code&gt;Info.plist&lt;/code&gt; 的 &lt;code&gt;LSApplicationQueriesSchemes&lt;/code&gt;，防止应用把用户装了哪些 App 全扫一遍。到了 iOS 15 SDK，苹果在&lt;a href=&quot;https://developer.apple.com/documentation/uikit/uiapplication/1622952-canopenurl&quot;&gt;官方文档&lt;/a&gt;里把上限卡死在 50 条，多出来的直接忽略。Android 11（API 30）加了包可见性限制（Package Visibility），同样得在 &lt;code&gt;AndroidManifest.xml&lt;/code&gt; 的 &lt;code&gt;&amp;lt;queries&amp;gt;&lt;/code&gt; 里把要查的 scheme 或包名声明出来。&lt;/p&gt;
+&lt;p&gt;用 Expo 的话，iOS 这边直接配在 &lt;code&gt;app.config.ts&lt;/code&gt; 的 &lt;code&gt;ios.infoPlist&lt;/code&gt; 里，Android 那边靠 Config Plugin 往 &lt;code&gt;AndroidManifest.xml&lt;/code&gt; 里加 &lt;code&gt;&amp;lt;queries&amp;gt;&lt;/code&gt;：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// app.config.ts（iOS 侧）
+export default {
+  ios: {
+    infoPlist: {
+      LSApplicationQueriesSchemes: [&amp;#39;weixin&amp;#39;, &amp;#39;metamask&amp;#39;],
+    },
+  },
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-xml&quot;&gt;&amp;lt;!-- AndroidManifest.xml --&amp;gt;
+&amp;lt;queries&amp;gt;
+  &amp;lt;intent&amp;gt;
+    &amp;lt;action android:name=&amp;quot;android.intent.action.VIEW&amp;quot; /&amp;gt;
+    &amp;lt;data android:scheme=&amp;quot;weixin&amp;quot; /&amp;gt;
+  &amp;lt;/intent&amp;gt;
+&amp;lt;/queries&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;改完这两处得重新打原生包，热更新和 reload JS 都不管用。&lt;/p&gt;
+&lt;h2 id=&quot;把-bigint-传进-jsonstringify-直接抛-typeerror&quot;&gt;把 &lt;code&gt;BigInt&lt;/code&gt; 传进 &lt;code&gt;JSON.stringify&lt;/code&gt; 直接抛 &lt;code&gt;TypeError&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写缓存和日志上报时遇到个报错：&lt;code&gt;TypeError: Do not know how to serialize a BigInt&lt;/code&gt;，查下来是对象里带了个 &lt;code&gt;BigInt&lt;/code&gt; 字段，传给 &lt;code&gt;JSON.stringify&lt;/code&gt; 就直接抛错。&lt;/p&gt;
+&lt;p&gt;同样是 JSON 原生不支持的值，&lt;code&gt;undefined&lt;/code&gt; 和函数会被跳过，&lt;code&gt;NaN&lt;/code&gt; 和 &lt;code&gt;Infinity&lt;/code&gt; 会转成 &lt;code&gt;null&lt;/code&gt;，偏偏 &lt;code&gt;BigInt&lt;/code&gt; 会直接抛异常。&lt;/p&gt;
+&lt;p&gt;顺腾魔瓜找到 &lt;a href=&quot;https://github.com/tc39/proposal-bigint&quot;&gt;TC39 BigInt 提案仓库&lt;/a&gt;，这是故意这么定的。RFC 8259 的 JSON 数字不分整数和浮点，多数解析器都按 IEEE 754 双精度浮点来读。如果默认把 &lt;code&gt;BigInt&lt;/code&gt; 编成数字，超过 &lt;code&gt;Number.MAX_SAFE_INTEGER&lt;/code&gt; 的值在另一端 &lt;code&gt;JSON.parse&lt;/code&gt; 时就会丢精度。默认编成字符串，解回来又变成字符串，类型对不上。所以规范干脆不做默认转换，让调用方自己定格式。&lt;/p&gt;
+&lt;p&gt;真要序列化，传个 &lt;code&gt;replacer&lt;/code&gt; 转成字符串就行：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const text = JSON.stringify(payload, (_key, value) =&amp;gt;
+  typeof value === &amp;#39;bigint&amp;#39; ? value.toString() : value
+)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;网上不少人直接往 &lt;code&gt;BigInt.prototype&lt;/code&gt; 上加 &lt;code&gt;toJSON&lt;/code&gt;（&lt;code&gt;BigInt.prototype.toJSON = function () { return this.toString() }&lt;/code&gt;）。这种改法会影响同进程里所有第三方库，万一哪个库指望它按原生行为抛错，或者有自己的序列化约定，就容易踩坑，建议开发者自行封装函数。&lt;/p&gt;
+&lt;h2 id=&quot;react-通过-key-prop-重置子组件状态&quot;&gt;React 通过 &lt;code&gt;key&lt;/code&gt; prop 重置子组件状态&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;列表里点 A 记录打开编辑表单，改到一半没提交，直接切去点 B 记录。子组件没卸载，只是 &lt;code&gt;recordId&lt;/code&gt; 变了，输入框里还留着 A 的草稿。&lt;/p&gt;
+&lt;p&gt;以前碰到这种情况，常见的解决方案是在子组件里写个 &lt;code&gt;useEffect&lt;/code&gt; 盯 &lt;code&gt;recordId&lt;/code&gt;，把几个状态挨个处理。麻烦在于以后每次多加一个状态，都得记着回来补一行重置代码，而且切过去的时候组件还会先拿旧数据渲染一帧，等 &lt;code&gt;useEffect&lt;/code&gt; 跑完再刷一遍。&lt;/p&gt;
+&lt;p&gt;翻 &lt;a href=&quot;https://react.dev/learn/you-might-not-need-an-effect#resetting-all-state-when-a-prop-changes&quot;&gt;React 官方文档&lt;/a&gt; 才发现有更省事的写法，直接给子组件传一个跟着数据变的 &lt;code&gt;key&lt;/code&gt;，&lt;code&gt;key&lt;/code&gt; 一变 React 就会把旧实例卸载掉重新挂载：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;function RecordPage({ recordId }: { recordId: string }) {
+  return &amp;lt;RecordEditor key={recordId} recordId={recordId} /&amp;gt;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;子组件里一行重置代码都不用写，也不会闪旧状态。如果外层还有些状态想在切换时留着（比如列表滚动位置或者静态下拉选项），单独把要重置的那块表单拆出来加 &lt;code&gt;key&lt;/code&gt; 就行。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2024年02月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2024-02</link><guid isPermaLink="false">432d8046-837b-8109-8588-fb56557a60e3</guid><description>2024 年 2 月开发随笔，记录 React Native Android 端 TextInput 额外留白排查、全局正则复用触发 lastIndex 状态偏移，以及用 tabular-nums 解决数字刷新抖动。</description><pubDate>Mon, 26 Feb 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;android-上-rn-textinput-设了-padding-0-文字还是偏下&quot;&gt;Android 上 RN &lt;code&gt;&amp;lt;TextInput&amp;gt;&lt;/code&gt; 设了 &lt;code&gt;padding: 0&lt;/code&gt; 文字还是偏下&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写移动端表单时把 &lt;code&gt;&amp;lt;TextInput&amp;gt;&lt;/code&gt; 的 &lt;code&gt;padding&lt;/code&gt; 和 &lt;code&gt;paddingVertical&lt;/code&gt; 全清成了 &lt;code&gt;0&lt;/code&gt;，iOS 上文字正常居中，Android 真机上却往下偏，视觉高度也比 iOS 多出几像素。&lt;/p&gt;
+&lt;p&gt;折腾半天 &lt;code&gt;lineHeight&lt;/code&gt; 没效果，去翻 &lt;a href=&quot;https://reactnative.dev/docs/text-style-props&quot;&gt;React Native 的 Text Style Props 文档&lt;/a&gt; 才看到 Android 有个专属属性 &lt;code&gt;includeFontPadding&lt;/code&gt;。&lt;code&gt;&amp;lt;TextInput&amp;gt;&lt;/code&gt; 底层用的原生 &lt;code&gt;EditText&lt;/code&gt; 继承自 &lt;code&gt;TextView&lt;/code&gt;，默认开着这个开关，会在字形上下额外留一截空白，用来容纳部分语言的上标和变音符号。这段留白上下还不一定对称，放进定高输入框或者小按钮里就会偏离居中位置。&lt;/p&gt;
+&lt;p&gt;补上这两个 Android 属性就能对齐（普通 &lt;code&gt;&amp;lt;Text&amp;gt;&lt;/code&gt; 做胶囊标签、角标偏位也是同一个原因）：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;&amp;lt;TextInput
+  style={{
+    height: 40,
+    paddingVertical: 0,
+    includeFontPadding: false,
+    textAlignVertical: &amp;#39;center&amp;#39;,
+  }}
+/&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;带-g-标志的正则复用时同一个字符串测两次结果不同&quot;&gt;带 &lt;code&gt;g&lt;/code&gt; 标志的正则复用时，同一个字符串测两次结果不同&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;顺手把一个带 &lt;code&gt;g&lt;/code&gt; 标志的校验正则提成了模块顶层常量，结果拿同一个合法字符串连续测几次，返回值居然在 &lt;code&gt;true&lt;/code&gt; 和 &lt;code&gt;false&lt;/code&gt; 之间来回跳：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const RE = /^[a-z0-9]+$/g
+
+RE.test(&amp;#39;abc123&amp;#39;) // true
+RE.test(&amp;#39;abc123&amp;#39;) // false
+RE.test(&amp;#39;abc123&amp;#39;) // true&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;原因是带 &lt;code&gt;g&lt;/code&gt; 或 &lt;code&gt;y&lt;/code&gt; 标志的正则对象自己存着状态。第一次 &lt;code&gt;test&lt;/code&gt; 匹配完，&lt;code&gt;RE.lastIndex&lt;/code&gt; 会停在结束位置 &lt;code&gt;6&lt;/code&gt;。第二次接着从 &lt;code&gt;6&lt;/code&gt; 往后找，后面没字符了，就返回 &lt;code&gt;false&lt;/code&gt; 并把 &lt;code&gt;lastIndex&lt;/code&gt; 清回 &lt;code&gt;0&lt;/code&gt;。第三次又从头开始，于是又变回 &lt;code&gt;true&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;只做格式校验把 &lt;code&gt;g&lt;/code&gt; 删掉就行。真要全局提取，改用 &lt;code&gt;str.matchAll(re)&lt;/code&gt;，或者每次 &lt;code&gt;exec&lt;/code&gt; 前手动把 &lt;code&gt;re.lastIndex&lt;/code&gt; 归 &lt;code&gt;0&lt;/code&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;用-font-variant-numeric-tabular-nums-解决数字刷新抖动&quot;&gt;用 &lt;code&gt;font-variant-numeric: tabular-nums&lt;/code&gt; 解决数字刷新抖动&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [CSS, React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;倒计时、进度百分比或者实时价格每秒刷新时，数字后面紧挨着的单位和文字经常跟着左右晃。&lt;/p&gt;
+&lt;p&gt;因为多数 UI 字体默认用的是比例数字（proportional figures），&lt;code&gt;1&lt;/code&gt; 比 &lt;code&gt;8&lt;/code&gt; 和 &lt;code&gt;0&lt;/code&gt; 窄一截，数字一换，整段宽度就跟着伸缩。直接把整段换成等宽字体，字母和标点又会显得很突兀。CSS 的表格数字（tabular figures）可以只让 &lt;code&gt;0&lt;/code&gt; 到 &lt;code&gt;9&lt;/code&gt; 等宽，其他字符维持原样：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.price,
+.countdown {
+  font-variant-numeric: tabular-nums;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;加上之后数字刷新时旁边文字就不会左右跳了，表格里的多行金额也能顺带对齐。&lt;/p&gt;
+&lt;p&gt;不过有两点要注意。一是字体文件本身得带 OpenType 的 &lt;code&gt;tnum&lt;/code&gt; 字形表，裁剪过子集的 WebFont 或不少老款中文字体没有这张表，写了也不会生效，可以在 DevTools 的 Computed 面板看实际回落到了哪个字体。二是 React Native 里对应的写法是 &lt;code&gt;fontVariant: [&amp;#39;tabular-nums&amp;#39;]&lt;/code&gt;（RN 0.71 起也支持直接写字符串 &lt;code&gt;&amp;#39;tabular-nums&amp;#39;&lt;/code&gt;），iOS 的 San Francisco 原生支持，Android 端从 RN 0.62 起就支持了，能不能生效同样看字体有没有 &lt;code&gt;tnum&lt;/code&gt; 表。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://snack.expo.dev/embedded/5gz1Wu82zcTTfUHVq1zG7?preview=true&amp;amp;platform=web&amp;amp;theme=light&quot;&gt;https://snack.expo.dev/embedded/5gz1Wu82zcTTfUHVq1zG7?preview=true&amp;amp;platform=web&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>[2023] 开发 RN(Expo) App 的技术小节</title><link>https://monchilin.github.io/posts/2023-react-native-expo-app-notes</link><guid isPermaLink="false">429d8046-837b-81d1-8592-da1c7deb91cf</guid><description>2023 年底复盘基于 React Native 与 Expo 开发 App 的实战经验，涵盖生态组件选型、弃用清单、Monorepo 组织、热更新方案与常见坑点。</description><pubDate>Thu, 19 Oct 2023 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;📢 &lt;a href=&quot;https://monchilin.github.io/posts/expo-react-native-app-dev-notes&quot;&gt;基于 Expo 的 App 开发小计&lt;/a&gt; 是我在 2021 年左右发布的, 如今部分内容已经过时了, 恰逢年底, 正好在做一个开发 React Native(Expo 框架) 应用的总结.&lt;/p&gt;
+&lt;h2 id=&quot;技术选型&quot;&gt;技术选型&lt;/h2&gt;
+&lt;h3 id=&quot;组件功能&quot;&gt;组件/功能&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;🔥&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;这里是笔者使用的在 React Naitve/JS/Expo 生态中最好的库/组件.&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;功能说明&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/localization/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/localization/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;获取用户设备本地化信息, 例如设备使用的语言, 设备使用的文字方向&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/bar-code-scanner/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/bar-code-scanner/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;扫码/从图片中识别条形码&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/clipboard/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/clipboard/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;读取和写入剪切板&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/sharing/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/sharing/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;唤醒系统的分享&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/local-authentication/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/local-authentication/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对生物识别(指纹/FaceId/TouchID) 封装&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/filesystem/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/filesystem/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对文件系统的封装, 例如获取缓存位置, 写入本地文件, 读取本地文件…&lt;/td&gt;&lt;td&gt;如果你不使用 Expo, 更推荐使用 &lt;a href=&quot;https://github.com/itinance/react-native-fs&quot;&gt;https://github.com/itinance/react-native-fs&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/imagepicker/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/imagepicker/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;图片选择器, 调用系统图片选择, 并且系统裁剪功能&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/media-library/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/media-library/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;图库选择器, 和上面不同的是, 它还支持选择视频, 以及读取图库, 基于这个库你可以开发一个自定义的图库选择器&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/intent-launcher/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/intent-launcher/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现 Intent 功能, 方便打开系统配置.&lt;/td&gt;&lt;td&gt;当你想要开启 App 设置时很有用, 例如用户未授予 App 相机权限, 使用这个库可以直接跳转到 App 设置&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/notifications/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/notifications/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现创建通知/撤销通知/管理小红点(badge) 等通知相关的处理&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/application/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/application/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;获取 App 的信息, 例如包名/版本号等信息&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/webbrowser/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/webbrowser/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;打开系统浏览器&lt;/td&gt;&lt;td&gt;当你想要打开一个超链接, 但是不想调用系统浏览器时可以使用这个库, 调用后会在 App 里面直接打开网页, 不用跳转第三方浏览器.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/linear-gradient/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/linear-gradient/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;线性渐变实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/dohooo/react-native-reanimated-carousel&quot;&gt;https://github.com/dohooo/react-native-reanimated-carousel&lt;/a&gt;&lt;/td&gt;&lt;td&gt;走马灯/轮播&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/fnando/i18n-js&quot;&gt;https://github.com/fnando/i18n-js&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现 I18N&lt;/td&gt;&lt;td&gt;笔者的架构有些复杂, 我更推荐  , 它可以更好的和 react 结合.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/guides/icons/&quot;&gt;https://docs.expo.dev/guides/icons/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对 &lt;a href=&quot;https://github.com/oblador/react-native-vector-icons&quot;&gt;https://github.com/oblador/react-native-vector-icons&lt;/a&gt; 的封装, 提供更多友好的 api&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/tokkozhin/react-native-qrcode-styled&quot;&gt;https://github.com/tokkozhin/react-native-qrcode-styled&lt;/a&gt;&lt;/td&gt;&lt;td&gt;生成二维码, 提供更多样式支持.&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/mrousavy/react-native-mmkv&quot;&gt;https://github.com/mrousavy/react-native-mmkv&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供持久化存储支持, 类似浏览器中的 LocalStorage&lt;/td&gt;&lt;td&gt;另一个替代品, 性能没那么好 &lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/async-storage/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/async-storage/&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://www.npmjs.com/package/react-native-webview&quot;&gt;https://www.npmjs.com/package/react-native-webview&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Webview 支持, 同时还支持双向通信, 注入 JS 代码…&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;&lt;/td&gt;&lt;td&gt;弹出层实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/deanhet/react-native-text-ticker&quot;&gt;https://github.com/deanhet/react-native-text-ticker&lt;/a&gt;&lt;/td&gt;&lt;td&gt;文字滚动/marquee/ticker&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/tutorial/screenshot/&quot;&gt;https://docs.expo.dev/tutorial/screenshot/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;将 React 节点绘制成图片, 相当于 React Native 的 html2canvas&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/netinfo/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/netinfo/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;获取设备的网络信息&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/numandev1/react-native-compressor&quot;&gt;https://github.com/numandev1/react-native-compressor&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供图片/视频/音频的压缩&lt;/td&gt;&lt;td&gt;如果你有图片的需求, 请使用这个库, 而不是 expo-image-manipulator 因为 expo-image-manipulator 很差&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;基础组件&quot;&gt;基础组件&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;⚙&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;这里列出由 React Native 社区精心维护, 为 React Native 查漏补缺, 完善 React Native 官方没有做好的基础功能的库/组件.&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;功能说明&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/wix-incubator/react-native-keyboard-aware-scrollview&quot;&gt;https://github.com/wix-incubator/react-native-keyboard-aware-scrollview&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对于可滚动视图中, 弹出键盘的逻辑处理&lt;/td&gt;&lt;td&gt;更多细节: &lt;a href=&quot;https://monchilin.github.io/posts/react-native-keyboard-avoiding-guide&quot;&gt;Untitled&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/DylanVann/react-native-fast-image&quot;&gt;https://github.com/DylanVann/react-native-fast-image&lt;/a&gt;&lt;/td&gt;&lt;td&gt;高性能的图片渲染组件, 可完美替代 RN 的 Image 组件&lt;/td&gt;&lt;td&gt;另一个替代品 &lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/image/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/image/&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/margelo/react-native-graph&quot;&gt;https://github.com/margelo/react-native-graph&lt;/a&gt;&lt;/td&gt;&lt;td&gt;高性能的图表组件&lt;/td&gt;&lt;td&gt;依赖 &lt;a href=&quot;https://github.com/Shopify/react-native-skia&quot;&gt;https://github.com/Shopify/react-native-skia&lt;/a&gt;, 只要你有图表需求, 并且对性能要求比较高, 请选择这个库. 注意 skia 会显著增加包大小.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/software-mansion/react-native-svg&quot;&gt;https://github.com/software-mansion/react-native-svg&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现 SVG 渲染&lt;/td&gt;&lt;td&gt;很多库都依赖它, 无脑安装.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/software-mansion/react-native-reanimated&quot;&gt;https://github.com/software-mansion/react-native-reanimated&lt;/a&gt;&lt;/td&gt;&lt;td&gt;高性能动画实现&lt;/td&gt;&lt;td&gt;很多库都依赖它, 无脑安装.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt;&lt;/td&gt;&lt;td&gt;手势支持&lt;/td&gt;&lt;td&gt;很多库都依赖它, 无脑安装.&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;polyfill垫片&quot;&gt;Polyfill/垫片&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;🛠&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;这里是列出常见 Polyfill&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;功能说明&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/charpeni/react-native-url-polyfill&quot;&gt;https://github.com/charpeni/react-native-url-polyfill&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供 React Native URL 对象的实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/browserify/stream-browserify&quot;&gt;https://github.com/browserify/stream-browserify&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供 Nodejs stream 模块实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/sindresorhus/query-string&quot;&gt;https://github.com/sindresorhus/query-string&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供 Nodejs querystring 模块实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Base64&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在 RN 中, &lt;code&gt;atob&lt;/code&gt; 和 &lt;code&gt;btoa&lt;/code&gt; 是没有被引擎实现, 这就意味着开发者要自行实现或引入 Polyfill, 在 Google &lt;code&gt;React Native base64 polyfill&lt;/code&gt; 后 &lt;a href=&quot;https://stackoverflow.com/questions/42829838/react-native-atob-btoa-not-working-without-remote-js-debugging&quot;&gt;最热门的 Stackoverflow 回答贴&lt;/a&gt; 是建议开发者使用 &lt;a href=&quot;https://github.com/mathiasbynens/base64&quot;&gt;base64&lt;/a&gt; 作为 Polyfill, 实际上这不是一个好主意, 特别是当你要处理加密货币相关的逻辑时, 性能过于羸弱, 这里强烈建议使用 &lt;a href=&quot;https://github.com/craftzdog/react-native-quick-base64&quot;&gt;react-native-quick-base64&lt;/a&gt; 作为 Polyfill, 它由 &lt;code&gt;C++&lt;/code&gt; 实现, 在我的测试中, 同一个函数, 使用 &lt;a href=&quot;https://github.com/mathiasbynens/base64&quot;&gt;base64&lt;/a&gt; 要执行 &lt;code&gt;≈2000ms&lt;/code&gt; 而使用 &lt;a href=&quot;https://github.com/craftzdog/react-native-quick-base64&quot;&gt;react-native-quick-base64&lt;/a&gt; 时仅 &lt;code&gt;≈100ms&lt;/code&gt; 就能执行完成&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Crypto&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在 RN 中, global.crypto 是未实现的, 和 base64 一样, 它的 Polyfill 有很多(&lt;a href=&quot;https://github.com/brix/crypto-js&quot;&gt;crypto-js&lt;/a&gt;, &lt;a href=&quot;https://www.npmjs.com/package/crypto-browserify&quot;&gt;crypto-browserify&lt;/a&gt;), 如果对性能有要求, 请使用 &lt;a href=&quot;https://github.com/margelo/react-native-quick-crypto&quot;&gt;react-native-quick-crypto&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Buffer&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在 RN 中, global.buffer 是未实现的, 和 base64 一样, 它的 Polyfill 有很多(&lt;a href=&quot;https://github.com/feross/buffer&quot;&gt;buffer&lt;/a&gt;, &lt;a href=&quot;https://www.npmjs.com/package/safe-buffer&quot;&gt;safe-buffer&lt;/a&gt;), 如果对性能有要求, 请使用 &lt;a href=&quot;https://github.com/craftzdog/react-native-buffer&quot;&gt;react-native-buffer&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;应该自己实现组件&quot;&gt;应该自己实现组件&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;👉&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;在 App 开发中, 我们程序员(苦逼)往往要根据产品和 UI 完成最终样式,  这使得 App 不像传统的 Web 后台一样使用 Element/Antd 之类一把梭, 笔者也尝试使用 Navi Base/React Native Elements, 效果并不好, 所以还是要对基础组件进行具体的操作和样式封装, 这里笔者列出常见的组件的实现方法, 当然这部分主要面向于有开发经验的程序员, 如果你刚刚入门, 笔者建议使用 Navi Base/React Native Elements 组件库.&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;p&gt;底部弹出框/Action Sheet: 使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;react-native-modal&lt;/a&gt; + &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;react-native-gesture-handler&lt;/a&gt; 封装&lt;/p&gt;
+&lt;p&gt;CheckBox/CheckBoxGroup: 参考 &lt;a href=&quot;https://github.com/react-native-checkbox/react-native-checkbox&quot;&gt;react-native-checkbox&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;LightBox/图片预览: 使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;react-native-modal&lt;/a&gt; + &lt;a href=&quot;https://github.com/dohooo/react-native-reanimated-carousel&quot;&gt;react-native-reanimated-carousel&lt;/a&gt; 封装&lt;/p&gt;
+&lt;h3 id=&quot;我弃用了哪些组件库&quot;&gt;我弃用了哪些组件/库&lt;/h3&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;原因&lt;/th&gt;&lt;th&gt;替代品&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://react-native-async-storage.github.io/async-storage/docs/usage/&quot;&gt;https://react-native-async-storage.github.io/async-storage/docs/usage/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能原因&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/mrousavy/react-native-mmkv&quot;&gt;https://github.com/mrousavy/react-native-mmkv&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/gorhom/react-native-bottom-sheet&quot;&gt;https://github.com/gorhom/react-native-bottom-sheet&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;  • &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt; 封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/expo/react-native-action-sheet&quot;&gt;https://github.com/expo/react-native-action-sheet&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;  • &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt; 封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/kcotias/react-native-gesture-bottom-sheet&quot;&gt;https://github.com/kcotias/react-native-gesture-bottom-sheet&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;  • &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt; 封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://tvke.github.io/react-native-tailwindcss/index.html&quot;&gt;https://tvke.github.io/react-native-tailwindcss/index.html&lt;/a&gt;&lt;/td&gt;&lt;td&gt;可读性差&lt;/td&gt;&lt;td&gt;使用传统 StyleSheet 代替&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/react-native-elements/react-native-elements&quot;&gt;https://github.com/react-native-elements/react-native-elements&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;自行封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/arnnis/react-native-toast-notifications&quot;&gt;https://github.com/arnnis/react-native-toast-notifications&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;自行封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/leecade/react-native-swiper&quot;&gt;https://github.com/leecade/react-native-swiper&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能和使用&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/dohooo/react-native-reanimated-carousel&quot;&gt;https://github.com/dohooo/react-native-reanimated-carousel&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/awesomejerry/react-native-qrcode-svg&quot;&gt;https://github.com/awesomejerry/react-native-qrcode-svg&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能和更多样式支持&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/tokkozhin/react-native-qrcode-styled&quot;&gt;https://github.com/tokkozhin/react-native-qrcode-styled&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;node-libs-expo&lt;/td&gt;&lt;td&gt;参考 polyfill 部分, 不在需要这个库&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/indiespirit/react-native-chart-kit&quot;&gt;https://github.com/indiespirit/react-native-chart-kit&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能原因, 当我在页面上渲染超过五个图表时, 设备发热和卡顿异常明显.&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/margelo/react-native-graph&quot;&gt;https://github.com/margelo/react-native-graph&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2 id=&quot;monorepo&quot;&gt;Monorepo&lt;/h2&gt;
+&lt;p&gt;monorepo 在之前的文章中已经总结过, 并且内容也没有过时, 请参考: &lt;a href=&quot;https://monchilin.github.io/posts/expo-react-native-app-dev-notes&quot;&gt;基于 Expo 的 App 开发小计&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;热更新&quot;&gt;热更新&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;https://monchilin.github.io/posts/expo-private-ota-updates-server&quot;&gt;开发基于 Expo 的 App 并搭建私有热更新服务&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://monchilin.github.io/posts/app-ota-update-system-design-guide&quot;&gt;App (热)更新系统设计指南&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;注意事项坑&quot;&gt;注意事项/坑&lt;/h3&gt;
+&lt;ol&gt;&lt;li&gt;在 &lt;code&gt;miui&lt;/code&gt; 的部分版本中, 文字可能无法完整显示, 这里推荐的做法是封装 &lt;code&gt;Text&lt;/code&gt; 组件, 然后指定一个默认字体.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import { Text, TextProps } from &amp;quot;react-native&amp;quot;;
+
+export function YourText(props: TextProps) {
+  return &amp;lt;Text
+    {...props}
+    allowFontScaling={false}
+    style={[props.style, {fontFamily: props.style.fontFamily || &amp;quot;roboto&amp;quot;}]}
+  /&amp;gt;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;如果你在使用 &lt;code&gt;firebase-messaging&lt;/code&gt; 和 &lt;code&gt;expo&lt;/code&gt; 时, 请注意在 Android 上通知图标可能是没有的, 这是因为如果你没有指定通知图标, Android 将使用你的应用图标作为通知图标, 但是大多数应用图标都不能作为通知图标(通知图标要求背景透明, 图标纯色), 更多细节可以看笔者为 &lt;code&gt;react-native-firebase&lt;/code&gt; 的 &lt;a href=&quot;https://github.com/invertase/react-native-firebase/pull/7369&quot;&gt;PR&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;在 Expo 49 SDK 中, &lt;code&gt;usesCleartextTraffic&lt;/code&gt; 由系统决定, 这个选项意味着应用程序是否可以访问 &lt;code&gt;http&lt;/code&gt; 资源, 开发者可以通过 &lt;code&gt;expo-build-propertites&lt;/code&gt; 配置.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;[
+  &amp;quot;expo-build-properties&amp;quot;,
+  {
+    android: {
+      // false 则不允许 http 资源
+      usesCleartextTraffic: false,
+    },
+  },
+];&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;iOS 应用的审核要求用户拒绝授予某项权限后为用户提供一个友好的跳转, 例如: 用户点击拍照后拒绝授权相机, 开发人员必须提示 &lt;code&gt;用户未授权&lt;/code&gt; 的字眼, 并且提供指向 &lt;code&gt;设置&lt;/code&gt; 的按钮, 下面是一个简单的跳转到设置的实现.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import { Linking, Platform } from &amp;quot;react-native&amp;quot;;
+import * as IntentLauncher from &amp;quot;expo-intent-launcher&amp;quot;;
+import * as Application from &amp;quot;expo-application&amp;quot;;
+
+export namespace Camera {
+  export const goAppSetting = () =&amp;gt; {
+    if (Platform.OS === &amp;#39;ios&amp;#39;) {
+      Linking.openURL(`app-settings:`);
+    } else {
+      const activityAction = IntentLauncher.ActivityAction.APPLICATION_DETAILS_SETTINGS;
+      const options = {
+        data: `package:${Application.applicationId}`,
+      };
+
+      IntentLauncher.startActivityAsync(activityAction, options);
+    }
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;&lt;code&gt;@expo/vector-icons&lt;/code&gt; 不显示图标, 这个是一个相对冷门的问题, 在 &lt;code&gt;monorepo&lt;/code&gt; 中, 如果在 App 仓库外引用 &lt;code&gt;@expo/vector-icons&lt;/code&gt; 则会导致图标不显示, 解决方式时将所有涉及到 &lt;code&gt;@expo/vector-icons&lt;/code&gt; 的代码移动到 App 里面, 笔者的复现方式如下&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Root
+  apps
+    app1 // App
+  shared
+    组件库 // 如果在这里引用 @expo/vector-icons 就会导致图标无法显示&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;</content:encoded><category>Coding</category></item><item><title>实现 Telegram 切换主题的动效</title><link>https://monchilin.github.io/posts/telegram-theme-switch-animation</link><guid isPermaLink="false">429d8046-837b-810b-a0f4-c1523642fec1</guid><description>剖析 Telegram 圆形扩散/收缩切换深浅色主题的实现思路，基于 dom-to-image 截屏与 Canvas globalCompositeOperation 在网页端复刻同款动效。</description><pubDate>Thu, 12 Oct 2023 16:00:00 GMT</pubDate><content:encoded>&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-8137-b54c-ee2c435af2c0.BRaJ27at.webp&quot; alt=&quot;&quot; width=&quot;306&quot; height=&quot;431&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;在线预览: &lt;a href=&quot;https://tg-switch-themes.vercel.app/&quot;&gt;Walter White&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Telegram 是一款设计相当精良且体验良好的 App, 应用的美观度和流畅度都是业界的天花板, 前几天突发奇想想实现下 Telegram 的主题切换动效, 这篇文章主要是记录我的实现思路和过程.&lt;/p&gt;
+&lt;h2 id=&quot;分析&quot;&gt;分析&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81a0-8759-fc12a67f8598.C8_BQb_k.webp&quot; alt=&quot;&quot; width=&quot;600&quot; height=&quot;1302&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;首先先分析 TG 的动画效果, 通过点击右上角的切换按钮&lt;/p&gt;
+&lt;p&gt;如果要切换到深色(dark)模式, 程序会在点击位置渲染一个圆, 圆初始很小, 随着时间流动逐渐放大, 直到占满整个屏幕, 并且被圆覆盖的部分会显示夜间模式的效果, 从而完成一个用户友好的主题切换效果.&lt;/p&gt;
+&lt;p&gt;如果要切换到亮色(light)模式, 程序会渲染一个占满屏幕的圆, 圆初始很大, 随着时间流动逐渐缩小, 直到缩小到点击的位置, 并且没有被圆覆盖的部分会显示亮色模式的效果, 从而完成一个用户友好的主题切换效果.&lt;/p&gt;
+&lt;p&gt;笔者一开始的思路是用 css + js 画一个圆, 然后动态计算圆位置, 给页面变化主题, 从而实现仅被圆覆盖的部分变换主题, 实现的时候发现思路完全是错误的, 因为 TG 的实现里圆可以仅遮盖一部分文字, 仅让文字的一部分变成新主题的颜色.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81ad-89a7-c5db852bb6e9.EvP2YWAT.webp&quot; alt=&quot;&quot; width=&quot;200&quot; height=&quot;196&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;只好 Google 一下, 然后就发现了&lt;a href=&quot;https://www.reddit.com/r/androiddev/comments/eltrvl/how_did_telegram_implement_this_theme_change/&quot;&gt;这篇帖子&lt;/a&gt;, 重点是最后一个评论, 一位叫做 &lt;code&gt;rezaiyan&lt;/code&gt; 的用户一针见血的指明了重点:&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;Don&amp;#39;t think it is complex, It takes a screenshot of the screen and shows on the screen and does a reveal animation on it and meanwhile he changes the theme of activity.&lt;br&gt;The following image shows you what happens.&lt;br&gt;&lt;a href=&quot;https://i.imgur.com/qfUiEgy.jpg&quot;&gt;Imgur&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;机翻下:&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;strong&gt;不要认为它很复杂，它会截取屏幕截图并显示在屏幕上，并在其上显示动画，同时他更改活动的主题。&lt;br&gt;下图向您展示了发生的情况。&lt;/strong&gt;&lt;br&gt;&lt;a href=&quot;https://i.imgur.com/qfUiEgy.jpg&quot;&gt;Imgur&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;思路瞬间打开了, 这不就是笔者之前做过的刮刮乐嘛, 接下来就是实现了.&lt;/p&gt;
+&lt;h2 id=&quot;实现&quot;&gt;实现&lt;/h2&gt;
+&lt;ol&gt;&lt;li&gt;点击切换主题时截图(利用 &lt;code&gt;dom-to-image&lt;/code&gt; 实现), 然后将图片写入到 canvas 里面&lt;/li&gt;&lt;li&gt;将 canvas 添加到 html 中, 并且占满整个屏幕&lt;/li&gt;&lt;li&gt;切换主题, 此时真实的页面已经被 canvas 遮挡了, 所以切换主题后用户并不会察觉到&lt;/li&gt;&lt;li&gt;利用 &lt;a href=&quot;https://www.w3schools.com/jsref/canvas_globalcompositeoperation.asp&quot;&gt;globalCompositeOperation&lt;/a&gt; 的特性在 canvas 上进行绘制圆形.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;至此, 就实现了完整的效果, 完整代码可以至 &lt;a href=&quot;https://github.com/MonchiLin/modern-magic/tree/master/tg-switch-themes&quot;&gt;tg-switch-themes&lt;/a&gt; 下载.&lt;/p&gt;
+&lt;p&gt;如果大家觉得有意思不妨给 Github 仓库点一个小星星, 满足一下笔者的虚荣心嘻嘻.&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>五分钟速通 AASA(apple-app-site-association)</title><link>https://monchilin.github.io/posts/quick-guide-to-aasa-universal-links</link><guid isPermaLink="false">429d8046-837b-8143-b266-f69c81111038</guid><description>面向 Expo 开发者的 iOS Universal Links 速查笔记，梳理 app.config.json 配置、apple-app-site-association 文件格式、部署路径与生效验证方法。</description><pubDate>Tue, 11 Jul 2023 16:00:00 GMT</pubDate><content:encoded>&lt;ul&gt;&lt;li&gt;[keyword]: React Native, 教程, 前端, iOS, Expo&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id=&quot;前言&quot;&gt;前言&lt;/h2&gt;
+&lt;p&gt;本文非系统性讲解, 旨在记录流程关键点, 本文主要面向用户是 Expo 开发者, 如果你是 iOS 开发者, 请使用 “&lt;strong&gt;Universal Links 教程&lt;/strong&gt;” 之类的关键词.&lt;/p&gt;
+&lt;h2 id=&quot;appconfigjson-配置&quot;&gt;app.config.json 配置&lt;/h2&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;ios&amp;quot;: {
+		&amp;quot;associatedDomains&amp;quot;: [
+      &amp;quot;applinks:你的域名例如&amp;quot;,
+			&amp;quot;applinks:spotify.com&amp;quot;
+    ],
+	}
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;aasa-文件&quot;&gt;AASA 文件&lt;/h2&gt;
+&lt;p&gt;AASA 用途自行谷歌, 这里提供一个示例的格式, 然后在本地创建一个 &lt;code&gt;apple-app-site-association&lt;/code&gt; 文件, 确保不要有什么后缀.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+    &amp;quot;applinks&amp;quot;:{
+        &amp;quot;apps&amp;quot;:[],
+        &amp;quot;details&amp;quot;:[
+            {
+                &amp;quot;appID&amp;quot;:&amp;quot;TeamID.BundleID&amp;quot;,
+                &amp;quot;paths&amp;quot;:[&amp;quot;*&amp;quot;]
+            }
+        ]
+    }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;需要修改的有两个地方&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;appID: 由 TeamID + “.” + 包名组成, 例如 Spotify 这里填写是&lt;code&gt;8W66MEA7DD.com.spotify.client&lt;/code&gt;&lt;/li&gt;&lt;li&gt;paths: 这个文件将来要放在 associatedDomains 配置的域名根目录上, paths 表示 associatedDomains 配置的域名下那些路径可以打开 app, 这里我们配置为 “*”, 表示所有路径都行, 先跑起来再说.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;经过上面两处修改, 接下来要做的就是将文件放到域名的&lt;em&gt;&lt;strong&gt;根目录&lt;/strong&gt;&lt;/em&gt; 或者&lt;strong&gt;根目录/.well-known&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OK, 这时候你可能已经很急了, 但是你先别急, 先把这个文件校验一下, 看看 JSON 格式是否合法, 如果 JSON 不合法就不会被正确识别.&lt;/p&gt;
+&lt;h2 id=&quot;成功了吗&quot;&gt;成功了吗?&lt;/h2&gt;
+&lt;p&gt;如果你运气很好, 一次就成功了, 那么, 恭喜这个 B, 但是这个概率很低, 所以建议先自我校验.&lt;/p&gt;
+&lt;p&gt;如果你和笔者一样, 配置好之后还是无法打开, 可以尝试两种验证方法.&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;手动访问你服务器的 apple-app-site-association 文件&lt;div class=&quot;children&quot;&gt;&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://xn--6qqv7i7thbp4a.com/apple-app-site-association&quot;&gt;https://你的名字.com/apple-app-site-association&lt;/a&gt; 或者 &lt;a href=&quot;https://xn--6qqv7i7thbp4a.com/.well-known/apple-app-site-association&quot;&gt;https://你的名字.com/.well-known/apple-app-site-association&lt;/a&gt; 看看是否正确返回文件&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;访问 &lt;a href=&quot;https://app-site-association.cdn-apple.com/a/v1/spotify.com&quot;&gt;app-site-association.cdn-apple.com/a/v1/spotify.com&lt;/a&gt; , 把 &lt;a href=&quot;http://spotify.com/&quot;&gt;spotify.com&lt;/a&gt; 部分换成你自己的域名, 测试是否正确返回 apple-app-site-association 的内容&lt;/li&gt;&lt;li&gt;使用 &lt;a href=&quot;https://yurl.chayev.com/&quot;&gt;yURL: Universal Links / App Links Validator (chayev.com)&lt;/a&gt; 验证, 例如 &lt;a href=&quot;http://spotify.com/&quot;&gt;spotify.com&lt;/a&gt; 的验证结果为 &lt;a href=&quot;https://yurl.chayev.com/ios-results?url=spotify.com&amp;amp;prefix=&amp;amp;bundle=&quot;&gt;yURL: Universal Links Validator (chayev.com)&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;如果你在验证过程中发现问题, 并且进行修正后 &lt;a href=&quot;https://app-site-association.cdn-apple.com/a/v1/spotify.com&quot;&gt;app-site-association.cdn-apple.com/a/v1/&lt;/a&gt;&lt;a href=&quot;http://xn--6qqv7i7thbp4a.com/&quot;&gt;你的名字.com&lt;/a&gt; 还是没有正确返回结果, 别着急, 这是 apple 的问题, 你要做的就是耐心等待 3-4 小时, 等待 apple 刷新缓存.&lt;/p&gt;
+&lt;p&gt;OK, 到这里就结束了, 祝大家码上开心.&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>什么是 DApp</title><link>https://monchilin.github.io/posts/what-is-a-dapp</link><guid isPermaLink="false">426d8046-837b-805d-9389-f5bf322ca4f1</guid><description>从中心化转账与 Uniswap 的对比切入，拆解智能合约、JSON-RPC 读写链路、非对称加密签名，以及钱包与 EIP-1193 Provider 在 DApp 中的作用。</description><pubDate>Tue, 11 Apr 2023 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;用微信或者支付宝给朋友转 &lt;code&gt;100&lt;/code&gt; 元，中心化服务端链路：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;1. 客户端  →  带上登录态，发起 POST /api/transfer
+2. 服务端  →  校验身份，检查账户余额是否充足
+3. 数据库  →  在事务里把你的余额 -100、对方 +100&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;钱和账单都交由支付公司管理。一旦服务器宕机或者账号受限，转账就无法使用。&lt;/p&gt;
+&lt;p&gt;打开以太坊上的去中心化交易所 &lt;a href=&quot;https://app.uniswap.org/&quot;&gt;Uniswap&lt;/a&gt; 把 &lt;code&gt;100 USDC&lt;/code&gt; 换成 &lt;code&gt;ETH&lt;/code&gt;，前端都是纯静态 HTML 和 JavaScript 文件。它的前端仓库完全开源，每次发版都会构建出静态包发布到 IPFS 上，把代码克隆到本地用 &lt;code&gt;localhost&lt;/code&gt; 打开照样能发起真实交易。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Uniswap/interface/releases&quot;&gt;Uniswap 前端仓库：静态构建与 IPFS 发布记录&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;前端不链接业务后端和数据库，转账记录在哪里，转账和兑换逻辑又由谁来处理？&lt;/p&gt;
+&lt;h2 id=&quot;后端和数据库在哪&quot;&gt;后端和数据库在哪？&lt;/h2&gt;
+&lt;p&gt;区块链用&lt;strong&gt;智能合约（Smart Contract）&lt;/strong&gt;同时接管了这两件事。拿以太坊上的代币合约举例，转账逻辑简单到只有下面几行：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-solidity&quot;&gt;contract Token {
+    mapping(address =&amp;gt; uint256) public balances;
+
+    function transfer(address to, uint256 amount) external {
+        require(balances[msg.sender] &amp;gt;= amount, &amp;quot;Insufficient balance&amp;quot;);
+        balances[msg.sender] -= amount;
+        balances[to] += amount;
+    }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;balances&lt;/code&gt; 相当于记账的数据库表，&lt;code&gt;transfer()&lt;/code&gt; 则是修改余额的接口。&lt;/p&gt;
+&lt;p&gt;钱包 App 本身并不存币，你持有的 &lt;code&gt;100 USDC&lt;/code&gt; 一直记在链上 USDC 合约的 &lt;code&gt;balances&lt;/code&gt; 表里。&lt;/p&gt;
+&lt;p&gt;Uniswap 换币也是如此，它在链上部署了资金池和路由合约，收到请求后按池内储备算出汇率，直接调用代币合约修改你和资金池的余额。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/smart-contracts/&quot;&gt;以太坊文档：什么是智能合约&lt;/a&gt; · &lt;a href=&quot;https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48#code&quot;&gt;Etherscan：以太坊主网 USDC 合约代码&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;合约部署上链后会分到一个固定地址，由全网节点按代码执行并同步状态。没有哪家公司能单方面篡改它，前端和合约也随之解耦：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;官方静态网页 ─┐
+第三方聚合页 ─┼─→ 链上同一套合约（Uniswap 路由 / USDC）
+本地静态服务 ─┘&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;即便 &lt;code&gt;app.uniswap.org&lt;/code&gt; 关停，链上的合约和资产也不受影响，换任意一个前端都能继续调用同一套合约。像这样前端只管界面、核心逻辑和状态交给链上智能合约的应用，就叫 &lt;strong&gt;DApp（Decentralized Application，去中心化应用）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/dapps/&quot;&gt;以太坊文档：什么是 DApp&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;网页怎么和区块链通信&quot;&gt;网页怎么和区块链通信？&lt;/h2&gt;
+&lt;p&gt;同步完整账本的节点数据量往往超过 1 TB，不可能塞进浏览器标签页里跑。节点对外暴露了标准的 &lt;strong&gt;JSON-RPC&lt;/strong&gt; 接口，静态网页发普通的 HTTPS 请求，连上任意一台公开或商业 &lt;strong&gt;RPC 节点&lt;/strong&gt;就能通信，但「读」和「写」走的是两条路：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;读取状态  →  调单台节点 eth_call，免费且无需登录
+修改状态  →  广播链上交易，需付 Gas 并等区块确认&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;查余额或算报价不改数据，节点读本地的状态副本就能直接算出结果。转账 &lt;code&gt;100 USDC&lt;/code&gt; 或换币则要改动全网状态，单台节点说了不算，交易必须等出块节点打包进新区块、全网节点重跑一遍合约代码才算生效。为了防止死循环耗尽节点算力，发起方还要按计算量支付 &lt;strong&gt;Gas（手续费）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/apis/json-rpc/&quot;&gt;以太坊文档：JSON-RPC API&lt;/a&gt; · &lt;a href=&quot;https://ethereum.org/zh/developers/docs/transactions/&quot;&gt;以太坊文档：交易&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;没有账号密码怎么证明身份&quot;&gt;没有账号密码，怎么证明身份？&lt;/h2&gt;
+&lt;p&gt;RPC 节点完全公开，既没有用户表，也没有 Cookie 和 Session。区块链靠&lt;strong&gt;非对称加密&lt;/strong&gt;识别身份。创建账户时，本地先随机生成一把&lt;strong&gt;私钥&lt;/strong&gt;，再单向推导出公开的&lt;strong&gt;链上地址&lt;/strong&gt;（比如 &lt;code&gt;0x71C...&lt;/code&gt;，也就是 &lt;code&gt;balances&lt;/code&gt; 表里的那个键）。&lt;/p&gt;
+&lt;p&gt;发起交易时必须用私钥做数字签名，节点收到交易后从签名里反推出发送方地址，填进合约的 &lt;code&gt;msg.sender&lt;/code&gt;。没有私钥，谁也伪造不出指向你地址的签名。反过来，链上也没有「找回密码」，私钥一旦泄露，拿到它的人就能转走你名下的全部资产。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/accounts/&quot;&gt;以太坊文档：以太坊账户&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;在 Uniswap 网页上点「兑换」，发交易需要私钥签名，可一旦把私钥交给网页，脚本被劫持或混入恶意代码就会导致私钥泄露。为了隔离私钥，浏览器和区块链之间加了一层独立的&lt;strong&gt;钱包&lt;/strong&gt;（桌面端常见的是 MetaMask 扩展，移动端则是钱包 App 内置的 &lt;strong&gt;DApp 浏览器&lt;/strong&gt;）：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;1. 静态网页  →  拼好交易参数，向钱包发起签名请求
+2. 钱包应用  →  弹窗展示金额与 Gas，确认后用本地私钥签名
+3. 节点网络  →  接收钱包发来的已签名交易，广播并打包上链&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;以太坊的 EIP-1193 标准约定了网页与钱包的通信方式，网页直接调用 &lt;code&gt;window.ethereum.request()&lt;/code&gt; 发起请求：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const txHash = await window.ethereum.request({
+  method: &amp;#39;eth_sendTransaction&amp;#39;,
+  params: [transaction],
+});&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href=&quot;https://eips.ethereum.org/EIPS/eip-1193&quot;&gt;EIP-1193：以太坊 Provider JavaScript API&lt;/a&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>App (热)更新系统设计指南</title><link>https://monchilin.github.io/posts/app-ota-update-system-design-guide</link><guid isPermaLink="false">429d8046-837b-8183-a397-ed403ff9f6dd</guid><description>整理移动端 App 全量包与热更新协同控制的设计思路，重点拆解版本号体系、升级策略限制及三类典型更新场景的判断逻辑。</description><pubDate>Thu, 03 Nov 2022 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;简介&quot;&gt;简介&lt;/h2&gt;
+&lt;p&gt;本文记录了笔者在设计控制 App (热)更新系统时的一些心得, 同时也自认为整个流程足够完善, 所以带有&lt;code&gt;指南&lt;/code&gt;的标识, 如果读者在阅读完后有疑问或更好的见解情在评论区留言讨论.&lt;br&gt;注1:  阅读之前读者应该了解&lt;code&gt;Semver&lt;/code&gt; &lt;a href=&quot;https://semver.org/&quot;&gt;https://semver.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;注2:  出于一些现实原因, 本文版本号设计并不严格遵守语义化版本号(Semver), 读者也应根据现实原因自行设计版本号系统.&lt;/p&gt;
+&lt;p&gt;本文相关的代码: &lt;a href=&quot;https://github.com/MonchiLin/App-Update-Guide&quot;&gt;https://github.com/MonchiLin/App-Update-Guide&lt;/a&gt;&lt;br&gt;demo App 由 React Native + Expo 驱动(这意味着如果想要运行 demo 需要有两者的一些经验), 如果读者仅想测试效果可以使用 nextjs 编写的网页版测试.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-8121-a376-f6a5462dc79d.iU0Xq-UU.webp&quot; alt=&quot;&quot; width=&quot;1278&quot; height=&quot;866&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;常用名词&quot;&gt;常用名词&lt;/h3&gt;
+&lt;p&gt;Version: 一个可读的版本号, 由三个数字组成, 例如 &lt;code&gt;1.1.0&lt;/code&gt;, &lt;code&gt;1.2.9&lt;/code&gt;, &lt;code&gt;78.20.0&lt;/code&gt;&lt;br&gt;别名: 可读版本号, VersionName&lt;/p&gt;
+&lt;p&gt;BuildNumber: 一个在每次构建时增加的版本号, 用于标识小修改更新.&lt;br&gt;别名: 构建版本号, VersionCode&lt;/p&gt;
+&lt;p&gt;hotfixes: 热更新版本号&lt;/p&gt;
+&lt;p&gt;基座版本: 与 &lt;code&gt;Version&lt;/code&gt;语义兼容, 因为在 App 热更新相关的逻辑中, 代码分为两个部分, 逻辑代码和原生代码, 以 &lt;code&gt;React Native&lt;/code&gt;为例, js 代码设计到业务逻辑是经常变动的, 但是使用的一些原生库不会经常变动, 同时原生库也不能通过热更新更新, 必须要安装 app 才能更新, 这里笔者将原生代码部分称为基座, js 代码部分称为逻辑.&lt;/p&gt;
+&lt;p&gt;阅读本文大概需要 30 分钟 :) Have a nice time.&lt;/p&gt;
+&lt;h2 id=&quot;版本号设计&quot;&gt;版本号设计&lt;/h2&gt;
+&lt;h3 id=&quot;版本号意味着什么-为什么我们需要版本号&quot;&gt;版本号意味着什么? 为什么我们需要版本号?&lt;/h3&gt;
+&lt;p&gt;在笔者看来在产品开发中, 版本号不仅是一种标识, 也是一种营销策略和品牌, 以 &lt;code&gt;鸿蒙OS&lt;/code&gt;为例, &lt;code&gt;鸿蒙OS 2&lt;/code&gt; 意味着一个新品牌发布, 隐含了其第一次面向消费者推送,  以及整个生态的构建等含义, 所以像 &lt;code&gt;鸿蒙OS 2&lt;/code&gt; &lt;code&gt;鸿蒙OS 3&lt;/code&gt;都是可读版本号, 也都不会轻易的改变自己的版本号的任何一位, 而是在重大变更时才会改变.&lt;/p&gt;
+&lt;h3 id=&quot;视角&quot;&gt;视角&lt;/h3&gt;
+&lt;p&gt;结合以上观点版本号的用途最少分以下三个视角:&lt;/p&gt;
+&lt;h4 id=&quot;库开发人员&quot;&gt;库开发人员&lt;/h4&gt;
+&lt;p&gt;通过版本号确定功能调整, 即开发者使用版本号来记录内容修改的意图, 更改 &lt;code&gt;minor&lt;/code&gt;表示增加新功能, 更改&lt;code&gt;patch&lt;/code&gt;表示修复 &lt;code&gt;bug&lt;/code&gt;, 更改 &lt;code&gt;major&lt;/code&gt;表示发布大版本更新.&lt;/p&gt;
+&lt;h4 id=&quot;程序开发者&quot;&gt;程序开发者&lt;/h4&gt;
+&lt;p&gt;版本号至少有两个, &amp;lt;可读版本号&amp;gt; &amp;lt;构建版本号&amp;gt;, 以我们都爱的万物起源 &lt;code&gt;鸿蒙OS&lt;/code&gt;为例, 可以看到他的版本号为 &lt;code&gt;3.0.0.116&lt;/code&gt;, 这里 &lt;code&gt;3.0.0&lt;/code&gt;就是可读版本号, &lt;code&gt;116&lt;/code&gt;就是构建版本号, 使用&lt;code&gt;可读版本号+构建版本号&lt;/code&gt;开发者可以以较低的成本更新版本号, 用户也可以通过这种简单可读性高的版本号进行反馈.&lt;/p&gt;
+&lt;h4 id=&quot;程序使用者用户&quot;&gt;程序使用者(用户)&lt;/h4&gt;
+&lt;p&gt;版本号只有一个, 即下图中的 &lt;code&gt;3.0.0.116&lt;/code&gt;, 用户可以针对此版本进行问题反馈, 了解功能变化.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81e3-8ddf-d9c1445bf613.aayeG8oQ.jpg&quot; alt=&quot;&quot; width=&quot;1080&quot; height=&quot;2340&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;程序开发者如何更新版本号&quot;&gt;程序开发者如何更新版本号&lt;/h2&gt;
+&lt;p&gt;上文提到, 程序最少要有两个版本号 &amp;lt;可读版本号(Version)&amp;gt; &amp;lt;构建版本号(BuildNumber)&amp;gt;, 这里给不熟悉 App 开发的小伙伴解释一下, &lt;code&gt;Android&lt;/code&gt;和 &lt;code&gt;iOS&lt;/code&gt;都是在打包时也都是要提供这两个版本号的.&lt;br&gt;Android 版本号管理文档: &lt;a href=&quot;https://developer.android.com/studio/publish/versioning&quot;&gt;https://developer.android.com/studio/publish/versioning&lt;/a&gt;&lt;br&gt;iOS 版本号参考文档: &lt;a href=&quot;https://help.apple.com/app-store-connect/#/dev82a6a9d79&quot;&gt;https://help.apple.com/app-store-connect/#/dev82a6a9d79&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;限制&quot;&gt;限制&lt;/h3&gt;
+&lt;p&gt;到目前为止, 已经有了很多限制:&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;可读版本号做为品牌的一部分不可以轻易修改&lt;/li&gt;&lt;li&gt;每次版本更新要可以表现出来&lt;/li&gt;&lt;li&gt;构建版本号最好可以对应到 Androd 的 &lt;code&gt;VersionCode&lt;/code&gt;以及 iOS 的 &lt;code&gt;BuildNumber&lt;/code&gt;, 这样开发者就不用额外维护 Android 和 iOS 的构建版本号了.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;限制1和限制2的解决办法:&lt;br&gt;通过修改构建版本号来体现版本变化&lt;br&gt;例如:&lt;br&gt;1.1.0+1 --修改BUG--&amp;gt; 1.1.0+2&lt;br&gt;1.2.0+0 --修改BUG--&amp;gt; 1.2.0+1&lt;br&gt;限制3的解决办法&lt;br&gt;例如 &lt;code&gt;1.1.0+1&lt;/code&gt; 构建版本号为 &lt;code&gt;1&lt;/code&gt;这时候我们直接拿去给 &lt;code&gt;iOS&lt;/code&gt;用是可以的, 但是对 &lt;code&gt;Android&lt;/code&gt;来说却不行, 因为 &lt;code&gt;Android&lt;/code&gt;的构建版本号会随着 cpu 不同, &lt;a href=&quot;https://developer.android.com/studio/build/configure-apk-splits&quot;&gt;千位自动改变&lt;/a&gt;, 这会导致我们的 App 安装在用户手机上后构建版本号变成了 &lt;code&gt;(x86)2001&lt;/code&gt; &lt;code&gt;(x86_64)3002&lt;/code&gt;从而导致版本对比机制失效.&lt;br&gt;为了解决这个问题, 笔者在网上检索后发现了一个办法, 即给 &lt;code&gt;major minor patch&lt;/code&gt;递增, 使其主动变大, 这样就可以规避到 cpu 不同导致版本对比机制失效的问题. 下文会给出使用 JS 获取递增构建版本号的实现方法.&lt;br&gt;现在再来整理一下笔者的实现思路:&lt;br&gt;通过&lt;code&gt;可读版本号&lt;/code&gt;计算出新的&lt;code&gt;构建版本号&lt;/code&gt;, 这样就无需维护构建版本号.&lt;br&gt;那么新的问题就出现了, 为了给构建版本号递增, 我们还需要维护一个真正的构建版本号, 上文中我们提到的构建版本号实际上是通过可读版本号自动计算出来的, 例如&lt;code&gt;可读版本号为 &amp;quot;1.1.0&amp;quot;&lt;/code&gt;时&lt;code&gt;构建版本号为 1010000&lt;/code&gt;,&lt;code&gt;可读版本号为 &amp;quot;2.1.0&amp;quot;&lt;/code&gt;时&lt;code&gt;构建版本号为 2010000&lt;/code&gt;, 真正的热更新版本号则用&lt;code&gt;hotfixes&lt;/code&gt;表示, 最终&lt;br&gt;构建版本号 = 通过可读版本号计算出来的构建版本号 + 热更新版本号&lt;br&gt;JS 实现.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;/**
+* 在该实现中, minor/patch/hotfixes 最多 99 位, 应该足够覆盖大多数场景
+*/
+function getBuildNumber(version, hotfixes) {
+  let [majorStr, minorStr, patchStr] = version.split(&amp;quot;.&amp;quot;);
+  const major = Number(majorStr);
+  const minor = Number(minorStr);
+  const patch = Number(patchStr);
+
+  return (major * 1000000) + (minor * 10000) + (patch * 100 + hotfixes);
+}
+
+// 1.1.0 可读版本号, 0 热更新版本号
+getBuildNumber(&amp;quot;1.1.0&amp;quot;, 0)
+// 1010000&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;案例归纳&quot;&gt;案例归纳&lt;/h2&gt;
+&lt;h3 id=&quot;我的-app-无需热更新-只判断是否有更新&quot;&gt;我的 App 无需热更新, 只判断是否有更新&lt;/h3&gt;
+&lt;p&gt;api 返回&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;最新可读版本&amp;quot;: &amp;quot;2.1.0&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;通过后台 api 获取数据, 并且与本地对比即可&lt;/p&gt;
+&lt;h3 id=&quot;我的-app-需要热更新-在有热更新时热更新-在有可读版本更新时更新全量包&quot;&gt;我的 App 需要热更新, 在有热更新时热更新, 在有可读版本更新时更新全量包&lt;/h3&gt;
+&lt;p&gt;api 返回&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;最新可读版本&amp;quot;: &amp;quot;2.1.0&amp;quot;,
+  &amp;quot;最新热更新&amp;quot;: &amp;quot;2010010&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;通过后台 api 获取数据, 判断本地可读版本是否为最新,如果不是最新则优先更新可读版本, 如果可读版本是最新的, 则判断热更新版本是否需要更新.&lt;/p&gt;
+&lt;h3 id=&quot;我的-app-需要热更新-在有热更新时优先热更新-在有可读版本更新时更新全量包&quot;&gt;我的 App 需要热更新, 在有热更新时优先热更新, 在有可读版本更新时更新全量包&lt;/h3&gt;
+&lt;p&gt;api 请求&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+  &amp;quot;客户端可读版本&amp;quot;: &amp;quot;2.2.0&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;api 返回&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;最新可读版本&amp;quot;: &amp;quot;2.1.0&amp;quot;,
+  &amp;quot;最新热更新&amp;quot;: &amp;quot;2010010&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;如上一个情况不同的是, 这种情况会优先热更新, 没有热更新了才会判断可读版本是否有更新, 否则才会尝试更新可读版本, 为了判断是否有热更新, 客户端必须告诉服务器 &lt;code&gt;客户端的可读版本&lt;/code&gt;不同可读版本对应的热更新是不可以混用的.&lt;/p&gt;
+&lt;p&gt;可以看到, 一,二种情况客户端都不需要告知服务器客户端的基座版本, 这意味着后台的数据库表也可以很简单, 表以平台作为主键, 记录最新版本即可, 如下表&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;平台&lt;/th&gt;&lt;th&gt;最新版本&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Android&lt;/td&gt;&lt;td&gt;1.2.0+1020000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;iOS&lt;/td&gt;&lt;td&gt;1.2.0+1020000&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;而第三种情况则较为复杂, 除去最新版本, 数据库还需要记录基座版本对应的热更新版本, 于是表就变成了, 因为我们需要&lt;code&gt;基座版本&lt;/code&gt;和&lt;code&gt;基座热更新版本&lt;/code&gt;来确认客户端是否可以热更新&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;平台&lt;/th&gt;&lt;th&gt;最新版本&lt;/th&gt;&lt;th&gt;基座版本&lt;/th&gt;&lt;th&gt;基座最新热更新版本&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Android&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;1.2.0&lt;/td&gt;&lt;td&gt;1020010&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Android&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;2.0.0&lt;/td&gt;&lt;td&gt;2000000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;iOS&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;1.2.0&lt;/td&gt;&lt;td&gt;1020010&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;iOS&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;2.0.0&lt;/td&gt;&lt;td&gt;2000000&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;以上面四条数据为基础, 下面列一下客户端更新情况&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;客户端版本&lt;/th&gt;&lt;th&gt;基座更新&lt;/th&gt;&lt;th&gt;热更新更新&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1.1.0+1010000&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;更新到 2.0.0+2000000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1.2.0+1020000&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;先进行热更新, 更新到 1.2.0+1020010&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1.2.0+1020010&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;更新到 2.0.0+2000000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;为检测到更新&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</content:encoded><category>Coding</category></item><item><title>开发基于 Expo 的 App 并搭建私有热更新服务</title><link>https://monchilin.github.io/posts/expo-private-ota-updates-server</link><guid isPermaLink="false">429d8046-837b-8114-a43f-ee1d5600c72f</guid><description>记录脱离 Expo 官方服务器自建私有热更新服务的完整步骤，涵盖 bare 模式配置 updates.url 与 runtimeVersion、Express 服务端部署、发包流程及局域网调试坑点。</description><pubDate>Thu, 03 Nov 2022 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;本文主要参考 expo 官方教程, 并且加入笔者遇到的一些坑, 这意味着这篇文章具有时效性.&lt;br&gt;&lt;a href=&quot;https://github.com/expo/custom-expo-updates-server&quot;&gt;https://github.com/expo/custom-expo-updates-server&lt;/a&gt;&lt;br&gt;本文是笔者另一篇文章的姐妹篇, 如果你想要了解热更新服务如何在生产环境中管理, 可以参阅&lt;br&gt;&lt;a href=&quot;https://www.yuque.com/muxi2015/vu8hg7/mz6es1&quot;&gt;https://www.yuque.com/muxi2015/vu8hg7/mz6es1&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;简易流程&quot;&gt;简易流程&lt;/h2&gt;
+&lt;p&gt;首先要明确一点, 使用私有热更新服务意味着你要放弃 &lt;code&gt;expo(eas)&lt;/code&gt;的官方服务器的热更新服务, 并且要使用 &lt;a href=&quot;https://docs.expo.dev/development/getting-started/&quot;&gt;expo-dev-client&lt;/a&gt; 模式.&lt;/p&gt;
+&lt;p&gt;简易流程如下:&lt;br&gt;一. 参考本文 &lt;code&gt;bare&lt;/code&gt;你的代码, &lt;a href=&quot;https://docs.expo.dev/development/getting-started/&quot;&gt;https://docs.expo.dev/development/getting-started/&lt;/a&gt;&lt;br&gt;二. 在 app.config.json(app.config.js/app.config.ts) 中, 为 &lt;code&gt;updates.url&lt;/code&gt;设置正确的 url(下文会讲), 为 &lt;code&gt;runtimeVersion&lt;/code&gt;设置正确的值(下文会讲)&lt;br&gt;三. 打包 App&lt;br&gt;四. 部署热更新服务端&lt;br&gt;五. 发布热更新&lt;/p&gt;
+&lt;h2 id=&quot;详细流程&quot;&gt;详细流程&lt;/h2&gt;
+&lt;h3 id=&quot;一-bare-代码&quot;&gt;一. bare 代码&lt;/h3&gt;
+&lt;p&gt;在 expo 中, 代码管理模式有两种 &lt;code&gt;managed&lt;/code&gt;和 &lt;code&gt;bare&lt;/code&gt;, &lt;code&gt;managed&lt;/code&gt;表示由 expo 帮助你管理原生代码, &lt;code&gt;bare&lt;/code&gt;表示自行管理原生代码. 通俗点讲就是执行 &lt;code&gt;expo prebuild&lt;/code&gt;, 当然, 现在别着急, 等配置完第二步在执行&lt;/p&gt;
+&lt;h3 id=&quot;二-配置热更新服务-url&quot;&gt;二. 配置热更新服务 url&lt;/h3&gt;
+&lt;p&gt;如果使用 &lt;code&gt;managed&lt;/code&gt;模式, 将会使用 &lt;code&gt;expo&lt;/code&gt;的热更新服务器, 但是既然我们要搭建自己的热更新服务器, 就要配置我们自己的热更新服务 url, 而配置的字段就是 &lt;code&gt;updates.url&lt;/code&gt;, 这个字段就是你部署的热更新服务的地址, 例如 &lt;a href=&quot;http://192.168.31.35:3000/api/manifest&quot;&gt;http://192.168.31.35:3000/api/manifest&lt;/a&gt;&lt;br&gt;同时还需要配置一个 &lt;code&gt;runtimeVersion&lt;/code&gt;字段, 笔者也不清楚为什么 expo 开发者会起这个名字, 它们会被一起使用, 在检测热更新时&lt;code&gt;expo&lt;/code&gt;会请求类似的 &lt;code&gt;updates.url?runtimeVersion=runtimeVersion&amp;amp;platform=android&lt;/code&gt;的 api 来检查是否有更新, 例如 &lt;a href=&quot;http://192.168.31.35:3000/api/manifest?runtime-version=app&amp;amp;platform=android&quot;&gt;http://192.168.31.35:3000/api/manifest?runtime-version=app&amp;amp;platform=android&lt;/a&gt;, 如果没有特殊需求, 笔者建议配置为 &lt;code&gt;app&lt;/code&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;三-打包-app&quot;&gt;三. 打包 App&lt;/h3&gt;
+&lt;p&gt;可以自行通过 &lt;code&gt;expo prebuild&lt;/code&gt;产生的 &lt;code&gt;android&lt;/code&gt;和 &lt;code&gt;ios&lt;/code&gt;文件夹打包, 也可以使用 &lt;code&gt;expo&lt;/code&gt;的 &lt;a href=&quot;https://docs.expo.dev/build/introduction/&quot;&gt;eas 服务&lt;/a&gt;, 笔者一般使用 &lt;code&gt;eas build --profile preview --platform android --local&lt;/code&gt;进行本地打包.&lt;/p&gt;
+&lt;h3 id=&quot;四-部署热更新服务&quot;&gt;四. 部署热更新服务&lt;/h3&gt;
+&lt;p&gt;官方已经提供了 nextjs 版本的, 这里笔者参考(拷贝)其代码, 开发一个 express 版本的, 笔者公司也是使用该版本, 需要可以自取, 支持 docker 部署.&lt;br&gt;&lt;a href=&quot;https://github.com/MonchiLin/expo-ota-test&quot;&gt;https://github.com/MonchiLin/expo-ota-test&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;五-发布热更新&quot;&gt;五. 发布热更新&lt;/h3&gt;
+&lt;p&gt;在 app 项目目录下执行 &lt;code&gt;expo export --experimental-bundle&lt;/code&gt;, 会得到 &lt;code&gt;dist&lt;/code&gt;文件夹.&lt;br&gt;如果你使用笔者的热更新服务版本,  只需要将 &lt;code&gt;dist&lt;/code&gt;文件夹放置于 &lt;code&gt;热更新服务/public/updates/{runtimeVersion}&lt;/code&gt;, 例如你在 &lt;code&gt;app.config.json&lt;/code&gt;中将 &lt;code&gt;runtimeVersion&lt;/code&gt;设置为了 &lt;code&gt;app&lt;/code&gt;, 那么路径就为 &lt;code&gt;热更新服务/public/updates/app&lt;/code&gt;&lt;br&gt;默认情况下 app 检测到热更新会自动更新, 并且在更新完成之后下次打开生效.&lt;/p&gt;
+&lt;p&gt;官方 demo 仓库和笔者的另一篇文章中都有完整的 demo, 有兴趣可以 clone 代码自行研究.&lt;/p&gt;
+&lt;h3 id=&quot;坑持续更新中&quot;&gt;坑(持续更新中)&lt;/h3&gt;
+&lt;p&gt;android 不能通过 &lt;code&gt;localhost&lt;/code&gt;访问局域网, 所以你在测试热更新中, 应该将 &lt;code&gt;app.config.json&lt;/code&gt;的 &lt;code&gt;updates.url&lt;/code&gt;字段设置为 &lt;code&gt;192.168.x.x&lt;/code&gt;或者 &lt;code&gt;10.0.2.2&lt;/code&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>// Use arguments instead of rest-arguments</title><link>https://monchilin.github.io/posts/use-arguments-instead-of-rest-arguments</link><guid isPermaLink="false">425d8046-837b-802e-85f5-e46400eb19e5</guid><description>从 bem-react 源码里的一行性能注释出发，结合 TS 的 ES5 编译产物、相隔六小时的两个 PR 以及 V8 引擎演进，拆解用 arguments 替代剩余参数的来龙去脉。</description><pubDate>Fri, 19 Aug 2022 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;前几天翻 &lt;code&gt;bem-react&lt;/code&gt; 源码，在 &lt;a href=&quot;https://github.com/bem/bem-react/blob/master/packages/di/di.tsx#L14&quot;&gt;&lt;code&gt;packages/di/di.tsx&lt;/code&gt;&lt;/a&gt; 看到一行注释：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;export function withRegistry(...registries: Registry[]): &amp;lt;P&amp;gt;(Component: ComponentType&amp;lt;P&amp;gt;) =&amp;gt; FC&amp;lt;P&amp;gt;
+export function withRegistry() {
+  // Use arguments instead of rest-arguments to get faster and more compact code.
+  const registries: Registry[] = [].slice.call(arguments)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;ES2015 发布都七年了，平时写代码 ESLint 的 &lt;code&gt;prefer-rest-params&lt;/code&gt; 天天提示避免 &lt;code&gt;arguments&lt;/code&gt;，改用 rest 参数。Yandex 维护的组件库怎么反着来，还专门留注释说用 &lt;code&gt;arguments&lt;/code&gt; 更快、更紧凑？&lt;/p&gt;
+&lt;p&gt;根据 &lt;code&gt;git blame&lt;/code&gt;结果判断这行注释是两年前（2020 年 3 月 5 日）加进去的。当时 &lt;code&gt;@bem-react/di&lt;/code&gt; 还在 &lt;code&gt;2.2.2&lt;/code&gt;，依赖的 React 是 &lt;code&gt;^16.8.0&lt;/code&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;为什么不用-registries&quot;&gt;为什么不用 &lt;code&gt;...registries&lt;/code&gt;？&lt;/h2&gt;
+&lt;p&gt;上面这两行用了 TypeScript 的函数重载。第一行保留 &lt;code&gt;...registries: Registry[]&lt;/code&gt; 给调用方做类型检查，真正运行的函数直接不声明参数，直接读内置的 &lt;code&gt;arguments&lt;/code&gt;。这么绕一圈，根源在仓库根目录的 &lt;code&gt;tsconfig.json&lt;/code&gt; 把编译目标设成了 &lt;code&gt;&amp;quot;target&amp;quot;: &amp;quot;es5&amp;quot;&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;2020 年初还是需要考虑 IE11 的。当时 Webpack 4 默认配置 &lt;code&gt;exclude: /node_modules/&lt;/code&gt;，不会转译第三方依赖，连 &lt;code&gt;package.json&lt;/code&gt; 的 &lt;code&gt;module&lt;/code&gt; 字段一般也只放「ES Module 语法 + ES5 代码」。Yandex 做搜索引擎出身，对浏览器兼容要做的更完善，发 npm 包把 &lt;code&gt;target&lt;/code&gt; 定在 &lt;code&gt;es5&lt;/code&gt; 很正常。&lt;/p&gt;
+&lt;p&gt;可一旦编译目标是 ES5，函数实现里写 &lt;code&gt;...registries&lt;/code&gt; 就没法原样输出，TypeScript 只能把它降级成一段手写 &lt;code&gt;for&lt;/code&gt; 循环：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;function withRegistry() {
+  var registries = [];
+  for (var _i = 0; _i &amp;lt; arguments.length; _i++) {
+    registries[_i] = arguments[_i];
+  }
+  // ...
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;用 Terser 压缩一遍，三种写法的产物区别就出来了：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;TS 降级的 &lt;code&gt;...registries&lt;/code&gt;：&lt;code&gt;for(var r=[],t=0;t&amp;lt;arguments.length;t++)r[t]=arguments[t]&lt;/code&gt;，约 58 字节&lt;/li&gt;&lt;li&gt;&lt;code&gt;[].slice.call(arguments)&lt;/code&gt;：&lt;code&gt;var r=[].slice.call(arguments)&lt;/code&gt;，约 30 字节&lt;/li&gt;&lt;li&gt;直接用 &lt;code&gt;arguments&lt;/code&gt;：&lt;code&gt;var r=arguments&lt;/code&gt;，约 15 字节&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://codesandbox.io/embed/m7ylvf?view=preview&amp;amp;hidenavigation=1&amp;amp;hidedevtools=1&amp;amp;theme=light&quot;&gt;https://codesandbox.io/embed/m7ylvf?view=preview&amp;amp;hidenavigation=1&amp;amp;hidedevtools=1&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;每个用到 rest 参数的函数，编完都得多带一段 58 字节的循环，注释里说的「more compact code」省的就是这几十字节。这个文件 &lt;a href=&quot;https://github.com/bem/bem-react/commit/5a045b42&quot;&gt;&lt;code&gt;packages/core/core.ts&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/commit/5a045b42&quot;&gt; 里的 &lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/commit/5a045b42&quot;&gt;&lt;code&gt;compose()&lt;/code&gt;&lt;/a&gt; 时，也把使用了同样的处理方式。&lt;/p&gt;
+&lt;p&gt;顺着&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx&quot;&gt;&lt;code&gt;di.tsx&lt;/code&gt;&lt;/a&gt; 往下看，整个文件有大量减少体积的逻辑。中间 &lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt;专门关掉了 &lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt;&lt;code&gt;tslint&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt; 的 &lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt;&lt;code&gt;prefer-for-of&lt;/code&gt;&lt;/a&gt;，手写成普通下标循环。渲染那里为了避开 &lt;code&gt;tslib&lt;/code&gt; 的 &lt;code&gt;__assign&lt;/code&gt; 辅助函数，连 JSX 属性展开都放弃了，直接调 &lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L44-L45&quot;&gt;&lt;code&gt;createElement(Component, props)&lt;/code&gt;&lt;/a&gt;。那两年社区写基础库确实很抠这几十字节，像 Preact，还有同样出自俄语区开发者之手的 &lt;code&gt;size-limit&lt;/code&gt; 和 &lt;code&gt;nanoid&lt;/code&gt; 都是这个路子，代码评审时为了省点体积改写法一点不稀奇。&lt;/p&gt;
+&lt;h2 id=&quot;faster-&quot;&gt;Faster ?&lt;/h2&gt;
+&lt;p&gt;体积这块好理解，可注释里还提到了 faster 真的更快了吗 ?&lt;/p&gt;
+&lt;p&gt;当天上午，作者 &lt;code&gt;yarastqt&lt;/code&gt; 提了 &lt;a href=&quot;https://github.com/bem/bem-react/pull/535&quot;&gt;PR #535&lt;/a&gt;，目的是为了把 &lt;code&gt;registries.forEach&lt;/code&gt; 换成 &lt;code&gt;for-of&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;评审人 &lt;code&gt;victor-homyakov&lt;/code&gt; 丢过来一个 &lt;code&gt;target=ES5&lt;/code&gt; 的 TypeScript Playground 链接，指出 &lt;code&gt;...registries&lt;/code&gt; 配 &lt;code&gt;for-of&lt;/code&gt; 编成 ES5 会吐出两个挨着的 &lt;code&gt;for&lt;/code&gt; 循环，第一个把 &lt;code&gt;arguments&lt;/code&gt; 拷进新数组，第二个再遍历一遍。他还附带了 TypeScript Wiki 的 Non-goals，说 TS 编译器本来就不负责激进优化运行性能。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;yarastqt&lt;/code&gt; 接着提议改成 &lt;code&gt;const registries = [].slice.call(arguments)&lt;/code&gt;，当场被 &lt;code&gt;victor-homyakov&lt;/code&gt; 否掉了：&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&amp;quot;Тоже нежелательно - создание массива, копирование из Arguments в Array - это лишняя работа. Надо итерироваться сразу по arguments.&amp;quot;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;大意是新建数组、把 &lt;code&gt;Arguments&lt;/code&gt; 拷进 &lt;code&gt;Array&lt;/code&gt; 都是白干活，直接遍历 &lt;code&gt;arguments&lt;/code&gt; 就行。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;yarastqt&lt;/code&gt; 听劝了，合并进去的代码写成了 &lt;code&gt;const registries = arguments&lt;/code&gt;，后面接下标循环，还加上了 &lt;code&gt;victor-homyakov&lt;/code&gt; 顺手帮忙改过拼写的那句注释。到这，代码和注释完全对得上，生产 Bundle 里确实节省了数组分配和一轮循环。&lt;/p&gt;
+&lt;p&gt;不过六个半小时后，他又提了 &lt;a href=&quot;https://github.com/bem/bem-react/pull/536&quot;&gt;PR #536&lt;/a&gt;。问题出在 &lt;code&gt;registries&lt;/code&gt; 这时候只是个类数组对象，底下 &lt;code&gt;__DEV__&lt;/code&gt; 分支拼 &lt;code&gt;displayName&lt;/code&gt; 时还是得临时写 &lt;code&gt;[].slice.call(registries).map()&lt;/code&gt;，隔天改 &lt;code&gt;core.ts&lt;/code&gt; 的 &lt;code&gt;compose()&lt;/code&gt; 也要调 &lt;code&gt;.reduce()&lt;/code&gt;。想省事直接拿真数组，他在下午把转换提到了函数开头，改回了上午刚被否掉的 &lt;code&gt;const registries = [].slice.call(arguments)&lt;/code&gt;。原来只在开发模式下跑的数组拷贝就这样进了生产代码，上午那句劝人别拷数组的注释却没人动，一直留到了现在。&lt;/p&gt;
+&lt;h2 id=&quot;slicecallarguments-真的更快吗&quot;&gt;&lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 真的更快吗？&lt;/h2&gt;
+&lt;p&gt;既然 &lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 编出来的字节短一半，当初 TypeScript 和 Babel 把 &lt;code&gt;...rest&lt;/code&gt; 降级到 ES5 时，为什么宁可生成一长串 &lt;code&gt;for&lt;/code&gt; 循环也不用它？&lt;/p&gt;
+&lt;p&gt;2017 年之前，Node 6 和 Chrome 58 还在用 V8 的 Crankshaft 编译器。在 Crankshaft 里，只要把 &lt;code&gt;arguments&lt;/code&gt; 当参数传给别的函数，哪怕传的是内置的 &lt;code&gt;slice.call(arguments)&lt;/code&gt;，都会导致 &lt;code&gt;arguments&lt;/code&gt; 逃逸，让整个函数放弃 JIT 优化。那会儿公认的稳妥写法就是手写 &lt;code&gt;for&lt;/code&gt; 循环按 &lt;code&gt;arguments[_i]&lt;/code&gt; 逐项拷贝，TypeScript 和 Babel 这么生成代码就是为了绕开这个坑。&lt;/p&gt;
+&lt;p&gt;后来 V8 换成了 Ignition 解释器加 TurboFan 编译器，&lt;code&gt;arguments&lt;/code&gt; 逃逸拖垮整个函数的问题解决了，引擎也给 &lt;code&gt;Array.prototype.slice&lt;/code&gt; 处理 &lt;code&gt;arguments&lt;/code&gt; 补了内部快速通道。按 PR #535 上午那版直接写 &lt;code&gt;const registries = arguments&lt;/code&gt; 按下标读，在 ES5 产物里确实少一次数组分配，创建起来会快一点。&lt;/p&gt;
+&lt;p&gt;换成下午的 &lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 就不一样了。每次调用都得先建个空数组 &lt;code&gt;[]&lt;/code&gt;，顺着原型链找到 &lt;code&gt;slice&lt;/code&gt;，再通过 &lt;code&gt;Function.prototype.call&lt;/code&gt; 把参数拷进新数组。在 V8 里把这四种写法跑一遍，工厂函数创建闭包时 &lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 反倒是最慢的，耗时比 TS 降级的 &lt;code&gt;for&lt;/code&gt; 循环多出两成以上，比原生 &lt;code&gt;...registries&lt;/code&gt; 和直接读 &lt;code&gt;arguments&lt;/code&gt; 多出近四成。体积确实省了约 28 字节，注释里说的「faster」却站不住了。&lt;/p&gt;
+&lt;p&gt;况且 &lt;code&gt;withRegistry&lt;/code&gt; 本身只是个高阶组件工厂，模块加载定义组件时才调一次，组件建好之后每次渲染，四种写法的遍历耗时没差别。3 月 5 日改代码那天，内层 &lt;code&gt;RegistryResolver&lt;/code&gt; 的渲染回调确实每次都在重新遍历 &lt;code&gt;registries&lt;/code&gt;，不过不到一个月，仓库就在 2020 年 4 月 1 日的 &lt;a href=&quot;https://github.com/bem/bem-react/commit/c4491a44&quot;&gt;commit c4491a44&lt;/a&gt; 里用 &lt;code&gt;useRef&lt;/code&gt; 把合并结果缓存住了，连内层循环也变成组件挂载时只跑一次。&lt;/p&gt;
+&lt;p&gt;从 2019 年的 V8 7.4 跳过无副作用调用的参数适配，到 2021 年初 V8 8.9 彻底拆掉 &lt;code&gt;arguments adaptor frame&lt;/code&gt;，按照 &lt;a href=&quot;https://v8.dev/blog/adaptor-frame&quot;&gt;V8 官方博客&lt;/a&gt;的微基准，实参个数不匹配的调用在 TurboFan 下最高提速了 40%，原生剩余参数早就没什么额外开销。&lt;/p&gt;
+&lt;p&gt;今年六月 IE11 也正式退役了，主流构建工具和浏览器不再逼着库作者去迁就 ES5 产物。&lt;code&gt;@bem-react/di&lt;/code&gt; 已经升到 &lt;code&gt;3.x&lt;/code&gt; 支持了 React 17，只是仓库根目录的 &lt;code&gt;tsconfig.json&lt;/code&gt; 还留着 2018 年建仓时的 &lt;code&gt;&amp;quot;target&amp;quot;: &amp;quot;es5&amp;quot;&lt;/code&gt;，&lt;code&gt;di.tsx&lt;/code&gt; 里那行注释也一直没动。真把编译目标提到 &lt;code&gt;es2015&lt;/code&gt; 以上，直接写 &lt;code&gt;function withRegistry(...registries)&lt;/code&gt; 压缩完只有 &lt;code&gt;(...e)&lt;/code&gt;，比 &lt;code&gt;var e=[].slice.call(arguments)&lt;/code&gt; 短一半，跑起来也更快。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2022年06月20-07月01日 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2022-06-20-to-07-01</link><guid isPermaLink="false">429d8046-837b-81ea-863f-e58f0c36cd50</guid><description>2022 年 6 月下旬开发随笔，记录三层 div 实现 CSS 圆角渐变边框、在 Expo RN 项目中读取本地文件原始内容及其底层原因。</description><pubDate>Wed, 29 Jun 2022 16:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;由于本周(06/20-06/24)没有太多需要记录的问题, 所以与下周一同记录.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&quot;在-react-native-web-中使用-webview&quot;&gt;在 react-native-web 中使用 webview&lt;/h2&gt;
+&lt;p&gt;已更新至&lt;a href=&quot;https://www.yuque.com/muxi2015/dm838u/wbomcv#PYwJA&quot;&gt;开发小计&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;css-实现圆角渐变边框&quot;&gt;CSS 实现圆角渐变边框&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://codesandbox.io/s/css-gradient-border-with-border-raidus-w8hro6?file=%2Findex.html&quot;&gt;在线预览和查看源码&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81bf-81d4-d0d9fc262198.cyik_4KG.webp&quot; alt=&quot;&quot; width=&quot;409&quot; height=&quot;468&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;实现原理是三层 div&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;外层 div,  提供大小&lt;div class=&quot;children&quot;&gt;&lt;ul&gt;&lt;li&gt;中间 div, 提供渐变背景, 并且通过 &lt;code&gt;padding-right&lt;/code&gt;和 &lt;code&gt;padding-bottom&lt;/code&gt;模拟右边和下面的边框, 通过 &lt;code&gt;border-radius&lt;/code&gt;设置圆角&lt;div class=&quot;children&quot;&gt;&lt;ul&gt;&lt;li&gt;内层 div, 设置背景覆盖中层 div 的背景, 并且与中间 设置同样的圆角尺寸.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id=&quot;在基于-expo-的-rn-项目中读取本地文件的原始内容&quot;&gt;在基于 Expo 的 RN 项目中读取本地文件的原始内容&lt;/h2&gt;
+&lt;p&gt;首先, 如果你不使用 Expo, 或者使用 Expo 的 bare 模式, 那你可以直接使用 &lt;a href=&quot;https://github.com/itinance/react-native-fs&quot;&gt;react-native-fs&lt;/a&gt;, 这是简单安全的方式.&lt;/p&gt;
+&lt;h3 id=&quot;解决方案&quot;&gt;解决方案&lt;/h3&gt;
+&lt;ol&gt;&lt;li&gt;让 metro (rn 的 webpack) 支持你要读取的文件格式, 参考如下配置, 不然 metro 可能无法引入文件.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;// 找到项目根目录下的 metro.config.js, 如果没有就创建一个
+
+// 获取默认的 metro 配置
+const { getDefaultConfig } = require(&amp;#39;@expo/metro-config&amp;#39;);
+const defaultConfig = getDefaultConfig(projectRoot);
+
+// 增加你要读取的文件格式
+defaultConfig.resolver.assetExts.push(&amp;#39;txt&amp;#39;)
+
+// 导出该文件
+module.exports = defaultConfig;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;获取文件内容&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;// 获取模块, 一个数字自增值, 1 或 2 或 3 或 4 或 5 这样.
+const module = require(&amp;quot;./file.txt&amp;quot;)
+// 将模块转换为 asset 对象
+const file = Asset.fromModule(module);
+// 例如 asset 对象的 downloadAsync 下载文件至本地(如果有缓存则会用缓存)
+file.downloadAsync()
+  .then(async (res) =&amp;gt; {
+  // downloadAsync 后文件必定有 uri 属性, 将 uri 下载后调用其 .text 方法获取原始文件内容
+  const response = await fetch(file.uri);
+  const text = await response.text();
+  console.log(&amp;quot;text&amp;quot;, text);
+});&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;so easy, 这样就解决了, 如果你想了解其细节, 可以看下面的源码解析部分.&lt;/p&gt;
+&lt;h3 id=&quot;刨根问底&quot;&gt;刨根问底&lt;/h3&gt;
+&lt;p&gt;第一部分增加 metro 文件扩展读取就不多讲了, 主要讲第二部分.&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;通过 &lt;code&gt;require(or import)&lt;/code&gt;获取到模块 id, 仅获得模块 id 是不够的, 我们要获取模块的具体内容.&lt;/li&gt;&lt;li&gt;获取模块元信息, 下面代码仅为 &lt;code&gt;fromModule&lt;/code&gt;方法实现的部分代码, 中文注释由笔者添加, &lt;a href=&quot;https://github.com/expo/expo/blob/main/packages/expo-asset/src/Asset.ts#L141&quot;&gt;完整源码&lt;/a&gt;.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;static fromModule(virtualAssetModule: number | string): Asset {
+  // 在 Android 和 iOS 上运行时, 代码不会走到这里, 我们忽略这里的逻辑
+  if (typeof virtualAssetModule === &amp;#39;string&amp;#39;) {
+    return Asset.fromURI(virtualAssetModule);
+  }
+  
+  // 通过模块 id 获取其元信息(模块的一些描述信息)
+  // 这个方法源码位于: https://github.com/facebook/react-native/blob/8bd3edec88148d0ab1f225d2119435681fbbba33/packages/assets/registry.js#L21
+  const meta = getAssetByID(virtualAssetModule);
+  
+  // meta 对象大概长这个样子.
+  // 如果你读到这里, 只需要记住 hash 这个属性即可, 它是一个文件的唯一标识, 下面的对象 hash 涉及到笔者项目信息, 这里直接随便写了.
+  const 我是meta对象  = {
+    &amp;quot;__packager_asset&amp;quot;:true,
+    &amp;quot;httpServerLocation&amp;quot;:&amp;quot;/assets&amp;quot;,
+    &amp;quot;scales&amp;quot;:[1],
+    &amp;quot;hash&amp;quot;:&amp;quot;123123123123123123&amp;quot;,
+    &amp;quot;name&amp;quot;:&amp;quot;readme&amp;quot;,
+    &amp;quot;type&amp;quot;:&amp;quot;txt&amp;quot;,
+    &amp;quot;fileHashes&amp;quot;:[&amp;quot;123123123123123123&amp;quot;]
+}
+
+// 如果你没有使用 expo 服务器进行热更新托管则会走到这里, 这里我们忽略掉.
+// Outside of the managed env we need the moduleId to initialize the asset
+// because resolveAssetSource depends on it
+if (!IS_ENV_WITH_UPDATES_ENABLED) {
+  const { uri } = resolveAssetSource(virtualAssetModule);
+  const asset = new Asset({
+    name: meta.name,
+    type: meta.type,
+    hash: meta.hash,
+    uri,
+    width: meta.width,
+    height: meta.height,
+  });
+  
+  // TODO: FileSystem should probably support &amp;#39;downloading&amp;#39; from drawable
+  // resources But for now it doesn&amp;#39;t (it only supports raw resources) and
+  // React Native&amp;#39;s Image works fine with drawable resource names for
+  // images.
+  if (Platform.OS === &amp;#39;android&amp;#39; &amp;amp;&amp;amp; !uri.includes(&amp;#39;:&amp;#39;) &amp;amp;&amp;amp; (meta.width || meta.height)) {
+    asset.localUri = asset.uri;
+    asset.downloaded = true;
+  }
+  
+  Asset.byHash[meta.hash] = asset;
+  return asset;
+}
+
+// 源码解析见下
+return Asset.fromMetadata(meta);
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;从模块元信息获取 Asset 对象, 下面代码仅为 &lt;code&gt;fromMetadata&lt;/code&gt;方法实现的部分代码, 中文注释由笔者添加, &lt;a href=&quot;https://github.com/expo/expo/blob/main/packages/expo-asset/src/Asset.ts#L181&quot;&gt;完整源码&lt;/a&gt;.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;static fromMetadata(meta: AssetMetadata): Asset {
+  
+  // The hash of the whole asset, not to be confused with the hash of a specific file returned
+  // from `selectAssetSource`
+  const metaHash = meta.hash;
+  // Asset 是一个全局的静态类, 它有个 byHash 属性, 这个属性用于缓存已经从 hash 转换为 asset 的对象, 参考 21 行, 解析模块元信息得到的 asset 对象会被添加到 byHash 属性里面
+  // 先尝试从缓存获取, 如果没有再去解析元信息
+  if (Asset.byHash[metaHash]) {
+    return Asset.byHash[metaHash];
+  }
+  
+  // 关键代码来了, 请移步至 3.1, 看看 expo 是如何从模块元信息中获取原始文件信息.
+  const { uri, hash } = selectAssetSource(meta);
+  
+  // 通过 selectAssetSource 方法获取到的信息, 将其组成一个 asset 对象.  
+  const asset = new Asset({
+    name: meta.name,
+    type: meta.type,
+    hash,
+    uri,
+    width: meta.width,
+    height: meta.height,
+  });
+  
+  // 存入缓存
+  Asset.byHash[metaHash] = asset;
+  return asset;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;3.1 模块元信息中获取原始文件信息, 下面代码仅为 &lt;code&gt;selectAssetSource&lt;/code&gt;方法实现的部分代码, 中文注释由笔者添加, &lt;a href=&quot;https://github.com/expo/expo/blob/main/packages/expo-asset/src/AssetSources.ts#L37&quot;&gt;完整源码&lt;/a&gt;.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;/**
+ * Selects the best file for the given asset (ex: choosing the best scale for images) and returns
+ * a { uri, hash } pair for the specific asset file.
+ *
+ * If the asset isn&amp;#39;t an image with multiple scales, the first file is selected.
+ */
+export function selectAssetSource(meta: AssetMetadata): AssetSource {
+
+  // 记录模块 hash
+  const hash = meta.hash;
+
+  // 如果是开发环境(expo start 运行环境), 则使用其去拼接其本地服务的资源路径
+  // 结果大概为 http://192.168.31.35:10008/assets/readme.txt?platform=android&amp;amp;hash=8fe63e5c(隐去一部分)6645e04d?platform=android&amp;amp;dev=true&amp;amp;hot=false&amp;amp;strict=false&amp;amp;minify=false
+  // 通过这个 uri 就可以获取到文件的原始信息了
+  
+  // For assets during development, we use the development server&amp;#39;s URL origin
+  if (getManifest().developer) {
+    const baseUrl = new URL(getManifest().bundleUrl);
+    baseUrl.set(&amp;#39;pathname&amp;#39;, meta.httpServerLocation + suffix);
+    return { uri: baseUrl.href, hash };
+  }
+
+  // 如果是生成环境(即打包后运行), 则去某个 cdn 去获取, 相信大多数人看到这里都和笔者一样一脸懵逼, 首先不知道这个 cdn 是干嘛用的, 其次是担心文件安全.
+  // 笔者先来解答第一个问题, 如果我们使用 expo 的 managed 模式, 并且使用 expo 的热更新, 那么我们每次打包时资源文件和代码就会上传到 expo 服务器, 而 expo 就会将这些文件存在下面这个 cdn 上面, 最终通过这个路径访问 https://d1wp6m56sqw74a.cloudfront.net/~assets/8fe63e5c(隐去一部分)6645e04d 就可以获取到文件.
+  // 第二个问题, 其实只要了解了 hash 算法就知道, hash 算法作为一个碰撞率微乎及微的摘要算法, 在这里作为文件标识是没问题的, 也不用担心安全问题.
+  // 这里 expo 巧妙的运用了 hash 算法来获取资源的 uri.
+  // Production CDN URIs are based on each asset file hash
+  return {
+    uri: `https://d1wp6m56sqw74a.cloudfront.net/~assets/${encodeURIComponent(hash)}`,
+    hash,
+  };
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;好了, 现在在复盘下&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;根据 require 或者 import 获取模块id&lt;/li&gt;&lt;li&gt;根据 模块id 获取文件 hash&lt;/li&gt;&lt;li&gt;根据 文件hash 获取文件 uri&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;通过这三个步骤就可以实现在 expo 的托管模式中读取到文件原始信息.&lt;/p&gt;
+&lt;p&gt;小声 bb: 这里还有个坑就是模块元信息的 hash 可能和文件的 hash 不一样, 这里笔者没遇到, 有机会再深入解析吧.&lt;/p&gt;
+&lt;h2 id=&quot;不要相信广东的天气预报&quot;&gt;不要相信广东的天气预报&lt;/h2&gt;
+&lt;p&gt;不要相关广东的天气预报&lt;/p&gt;
+&lt;p&gt;不要相关广东的天气预报&lt;/p&gt;
+&lt;p&gt;不要相关广东的天气预报&lt;/p&gt;
+&lt;p&gt;不要相关广东的天气预报&lt;/p&gt;
+&lt;p&gt;不要相关广东的天气预报&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2022年06月13-17 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2022-06-13-to-17</link><guid isPermaLink="false">429d8046-837b-8195-8e86-ffe75964dbb9</guid><description>2022 年 6 月中旬 React Native 开发随笔，梳理 Metro inlineRequires 按需加载原理，以及 Animated 切换 useNativeDriver 时触发 height 报错的绕过方案。</description><pubDate>Thu, 16 Jun 2022 16:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;tag: [React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&quot;inlinerequires&quot;&gt;InlineRequires&lt;/h2&gt;
+&lt;p&gt;在查询资料时注意到了&lt;code&gt;metro.config.json&lt;/code&gt;文件中的&lt;code&gt;inlineRequires&lt;/code&gt; 配置项, 之前虽然有注意到, 但是没有去深入了解, 今天查阅了下, 发现它的作用是将 &lt;code&gt;require&lt;/code&gt;变成内联(&lt;code&gt;inline&lt;/code&gt;) 形式, 读者OS: &amp;quot;你这不是废话吗&amp;quot;, 别着急, 然我们看几个例子:&lt;br&gt;请允许我直接抄代码注释:&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;// 转换之前
+var Foo = require(&amp;#39;foo&amp;#39;);
+// 转换之后
+f(Foo);
+
+// 转换之前
+var Bar = require(&amp;#39;foo&amp;#39;).bar
+g(Bar)
+// 转换之后
+g(require(&amp;#39;foo&amp;#39;).bar);
+
+// 转换之前
+const {Baz} = require(&amp;#39;foo&amp;#39;);
+h(Baz);
+// 转换之后
+g(require(&amp;#39;foo&amp;#39;).Baz);&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/facebook/fbjs/blob/main/packages/babel-preset-fbjs/plugins/inline-requires.js&quot;&gt;inlineRequires源码&lt;/a&gt; 上面的例子也来源于此.&lt;br&gt;对这个配置项不了解的小伙伴和笔者一样一脸懵逼, 没搞懂这个有什么用, 不过本着求真的精神笔者继续查询 &lt;code&gt;inlineRequires&lt;/code&gt;相关的资料, 查到在 React Native 官方文档的一篇文章《&lt;a href=&quot;https://reactnative.dev/docs/ram-bundles-inline-requires&quot;&gt;RAM Bundles and Inline Requires&lt;/a&gt;》(英语不好的小伙伴也可以读这篇翻译好的&lt;a href=&quot;https://www.react-native.cn/docs/ram-bundles-inline-requires&quot;&gt;文章&lt;/a&gt;).&lt;br&gt;它的主要用途是按需加载 &lt;code&gt;Bundle&lt;/code&gt;(允许笔者用这个词, 这里表示可能是组件, 三方 lib 之类的), 但是想要按需加载, 开发者就要提供加载的条件给 RN, 那么代码很自然的就变成了&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const show = false
+const Component = show ? require(&amp;quot;HumanDetecor&amp;quot;)
+
+render() {
+  if (show) {
+    return Component;
+  }
+  
+  return View;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;上面代码有些抽象, 但是相信读完 《&lt;a href=&quot;https://reactnative.dev/docs/ram-bundles-inline-requires&quot;&gt;RAM Bundles and Inline Requires&lt;/a&gt;》的小伙伴肯定是可以看懂的, 可以看到, 我们通过 show 变量决定要不要加载 &lt;code&gt;HumanDetecor&lt;/code&gt;组件, 那么就要通过 &lt;code&gt;require&lt;/code&gt;方法去加载, OK, 一切看上去很美好, 那么上生产环境试试?&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const TestApp = () =&amp;gt; {
+  const Component1 = useRef(null)
+  const Component2 = useRef(null)
+
+  const [visible, setVisible] = useState(false)
+
+  const show = () =&amp;gt; {
+    Component1.current = require(&amp;quot;HumanDetecor1&amp;quot;)
+    Component2.current = require(&amp;quot;HumanDetecor2&amp;quot;).Test
+    setVisible(true)
+  }
+
+  return &amp;lt;View&amp;gt;
+    { visible &amp;amp;&amp;amp; Component1.current }
+    { visible &amp;amp;&amp;amp; Component2.current }
+    &amp;lt;Button title={&amp;quot;显示&amp;quot;} onPress={show}/&amp;gt;
+  &amp;lt;/View&amp;gt;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;可以发现, 需要在逻辑代码中混合使用 &lt;code&gt;require&lt;/code&gt;, 如果我们希望所有导入都在代码顶部, 就需要使用 &lt;code&gt;inlineRequires&lt;/code&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const HumanDetecor1 = require(&amp;quot;HumanDetecor1&amp;quot;)
+const HumanDetecor2 = require(&amp;quot;HumanDetecor2&amp;quot;).Test
+
+const TestAppWithInlineRequire = () =&amp;gt; {
+  const Component1 = useRef(null)
+  const Component2 = useRef(null)
+
+  const [visible, setVisible] = useState(false)
+
+  const show = () =&amp;gt; {
+    Component1.current = HumanDetecor1
+    Component2.current = HumanDetecor1
+    setVisible(true)
+  }
+
+  return &amp;lt;View&amp;gt;
+    { visible &amp;amp;&amp;amp; Component1.current }
+    { visible &amp;amp;&amp;amp; Component2.current }
+    &amp;lt;Button title={&amp;quot;显示&amp;quot;} onPress={show}/&amp;gt;
+  &amp;lt;/View&amp;gt;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;可以发现, 通过 &lt;code&gt;inlineRequires&lt;/code&gt;可以更好的组织代码.&lt;br&gt;注: 上面只是以 &lt;code&gt;require&lt;/code&gt;举例, &lt;code&gt;inlineRequires&lt;/code&gt;同样支持 &lt;code&gt;import&lt;/code&gt;语法, 联想到 &lt;code&gt;nextjs&lt;/code&gt;的 &lt;a href=&quot;https://nextjs.org/docs/api-reference/next.config.js/url-imports&quot;&gt;URL imports&lt;/a&gt; 说不定在将来的某一天可以直接在 React Native 中懒加载 url module.&lt;/p&gt;
+&lt;h2 id=&quot;react-native-style-property-height-is-not-supported-by-native-animated-module&quot;&gt;react native Style property &amp;#39;height&amp;#39; is not supported by native animated module&lt;/h2&gt;
+&lt;p&gt;这个问题也算是比较常见的问题, 笔者自然是知道 &lt;code&gt;height&lt;/code&gt;是不能和 &lt;code&gt;useNativeDriver&lt;/code&gt;一同使用的, 本次在调试自行开发的组件 &lt;a href=&quot;https://github.com/MonchiLin/react-native-dropdown/tree/next&quot;&gt;react-native-dropdown&lt;/a&gt;时遇到的, 复现场景伪代码如下:&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;  let visible = false
+  let animatedStyle = {}
+  let value = new Animated.Value(0)
+
+  useEffect(() =&amp;gt; {
+    if(visible) {
+      value.setValue(0)
+      setAnimatedStyle({height: value})
+      Animated.timing(value, {
+        useNativeDriver: false,
+        duration: 200,
+        toValue: 100
+      })
+    } else {
+      value.setValue(100)
+      setAnimatedStyle({transform: { y: value }})
+      Animated.timing(value, {
+        useNativeDriver: true,
+        duration: 200,
+        toValue: 0
+      })
+    }
+  }, [visible])
+
+  return &amp;lt;Animated.View style={animatedStyle}/&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;通过 visible 状态来控制动画效果, 如果为 true 则播放 &lt;code&gt;height&lt;/code&gt;从 0 到 100 的动画, 反之则播放 transform.y 从 100 到 0 的动画, 但是就是这个简单的代码却报出了 &lt;code&gt;react native Style property &amp;#39;height&amp;#39; is not supported by native animated module&lt;/code&gt; 让笔者调试了很长时间.&lt;br&gt;最初笔者以为是逻辑问题, 调试了很久, 终于确定了和逻辑没关系, &lt;code&gt;useNativeDriver&lt;/code&gt;的传参是正确的, 于是只能去看源码, 发现不管怎么设置, &lt;a href=&quot;https://github.com/facebook/react-native/blob/20d9d3aa6a6d91bf80535bcfb6877f476d9b3d1a/Libraries/Animated/nodes/AnimatedStyle.js#L109&quot;&gt;这里&lt;/a&gt;都会去验证 style 里是否包含非原生动画属性, 只能又陷入了一段时间的 debug, 虽然没有从源码中参悟原因, 但是无意中发现了一个解决办法, 即: 重新创建 Animated.Value 实例, 虽然没有了解事情的本质, 但是中间经历了很多心路历程, 这里记录下防止别的小伙伴踩坑.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;  let visible = false
+  let animatedStyle = {}
+  let value = new Animated.Value(0)
+
+  useEffect(() =&amp;gt; {
+    if(visible) {
+      // here
+      value = new Animated.Value(0)
+      setAnimatedStyle({height: value})
+      Animated.timing(value, {
+        useNativeDriver: false,
+        duration: 200,
+        toValue: 100
+      })
+    } else {
+      value.setValue(100)
+      setAnimatedStyle({transform: { y: value }})
+      Animated.timing(value, {
+        useNativeDriver: true,
+        duration: 200,
+        toValue: 0
+      })
+    }
+  }, [visible])
+
+  return &amp;lt;Animated.View style={animatedStyle}/&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;</content:encoded><category>Coding</category></item><item><title>如何在 React Native 中处理键盘遮挡</title><link>https://monchilin.github.io/posts/react-native-keyboard-avoiding-guide</link><guid isPermaLink="false">429d8046-837b-8104-a03d-ee01f1efe045</guid><description>对比 Android windowSoftInputMode 的 adjustResize 与 adjustPan 模式，结合 KeyboardAvoidingView 源码解析，给出聊天框与登录页两类视图的防键盘遮挡方案。</description><pubDate>Tue, 07 Jun 2022 16:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;tag: [React, React Native, expo, KeyboardAvoidingView]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&quot;前言&quot;&gt;前言&lt;/h2&gt;
+&lt;p&gt;在编写移动端 App 中, 一个经常处理的问题就是如何避免键盘遮挡页面, 在 H5 中可以通过 &lt;code&gt;scrollIntoView&lt;/code&gt;或者手动设置 &lt;code&gt;scrollTop&lt;/code&gt;的值来处理, 今天让我们把目光聚焦于 React Native, 看看 RN 是如何产生和处理键盘遮挡视图的问题.&lt;/p&gt;
+&lt;p&gt;本文相关代码 github: &lt;a href=&quot;https://github.com/MonchiLin/KeyboardAvoidingTest&quot;&gt;https://github.com/MonchiLin/KeyboardAvoidingTest&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;androidwindowsoftinputmode&quot;&gt;Android:windowSoftInputMode&lt;/h2&gt;
+&lt;p&gt;Android 自身可以通过 &lt;code&gt;android:windowSoftInputMode&lt;/code&gt;来设置软键盘的方式, 这里就多余的就不做赘述了, 只介绍最常用的两种 &lt;code&gt;adjustResize&lt;/code&gt;和 &lt;code&gt;adjustPan&lt;/code&gt;.&lt;br&gt;如果你也使用 expo, 可以通过修改此选项来检验结果.&lt;br&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/config/app/#softwarekeyboardlayoutmode&quot;&gt;https://docs.expo.dev/versions/latest/config/app/#softwarekeyboardlayoutmode&lt;/a&gt;&lt;br&gt;测试代码如下:&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;import { SafeAreaView, ScrollView, Text, TextInput, View } from &amp;#39;react-native&amp;#39;;
+
+function Boxes() {
+  return &amp;lt;&amp;gt;
+    {
+      [...Array(30).keys()]
+        .map(i =&amp;gt; {
+          return &amp;lt;View
+            key={i}
+            style={{
+              width: &amp;quot;100%&amp;quot;,
+              backgroundColor: i % 2 === 0 ? &amp;quot;#b7b7b7&amp;quot; : &amp;quot;#828ebe&amp;quot;,
+              height: 40,
+              justifyContent: &amp;quot;center&amp;quot;,
+              alignItems: &amp;quot;center&amp;quot;
+            }}&amp;gt;
+            &amp;lt;TextInput placeholder={&amp;quot;Input&amp;quot; + &amp;#39;-&amp;#39; + i}/&amp;gt;
+          &amp;lt;/View&amp;gt;;
+        })
+    }
+  &amp;lt;/&amp;gt;;
+}
+
+export default function ResizeVSPan() {
+  return &amp;lt;SafeAreaView style={{ flex: 1 }}&amp;gt;
+    &amp;lt;View style={{ height: 40, justifyContent: &amp;quot;center&amp;quot;, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+      &amp;lt;Text&amp;gt;Fixed Header&amp;lt;/Text&amp;gt;
+    &amp;lt;/View&amp;gt;
+    &amp;lt;ScrollView&amp;gt;
+      &amp;lt;View style={{ backgroundColor: &amp;quot;#282fbe&amp;quot;, height: 40, justifyContent: &amp;quot;center&amp;quot;, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+        &amp;lt;Text&amp;gt;Inner Header&amp;lt;/Text&amp;gt;
+      &amp;lt;/View&amp;gt;
+      &amp;lt;Boxes/&amp;gt;
+    &amp;lt;/ScrollView&amp;gt;
+  &amp;lt;/SafeAreaView&amp;gt;;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;Fixed Header: 始终固定于屏幕顶部&lt;br&gt;Inner Header:  在内容区域滚动时跟随滚动&lt;/p&gt;
+&lt;h3 id=&quot;resize-模式&quot;&gt;Resize 模式&lt;/h3&gt;
+&lt;p&gt;观看 gif 图可以发现, Fixed Header 在输入框弹出时是固定的, 只有 Inner Header 被顶上去了.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81c1-ba13-d3b81175d3af.CyfhBjpp.webp&quot; alt=&quot;&quot; width=&quot;408&quot; height=&quot;888&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;pan-模式&quot;&gt;Pan 模式&lt;/h3&gt;
+&lt;p&gt;观看 gif 图可以发现, Fixed Header 在输入框也被顶上去了.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-8139-b0b8-d584a1876809.DGuoIFvX.webp&quot; alt=&quot;&quot; width=&quot;408&quot; height=&quot;888&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;总结&quot;&gt;总结&lt;/h3&gt;
+&lt;p&gt;对于笔者来说, 最大的区别就在于两者对于键盘弹出时的处理, 除此之外还有一些其他区别, 但是本文的重点不在于此, 如果有兴趣深入了解的小伙伴可以自行搜索 &lt;code&gt;android windowSoftInputMode&lt;/code&gt;关键词.&lt;br&gt;iOS 并没有此选项, 要依靠 &lt;code&gt;KeyboardAvoidingView&lt;/code&gt;组件, 所以大家可能在 google 如何解决才会看到类似的回答:&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;&amp;lt;KeyboardAvoidingView behavior={Platform.select({ ios: &amp;quot;padding&amp;quot;, default: undefined })} style={{ flex: 1 }}&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;笔者当初看到这个解决方案的时候也觉得很困惑(为什么 android 传 undefined, 参见源码解析和 windowSoftInputMode 用法), 这次深入研究后才明白其本质.&lt;/p&gt;
+&lt;h2 id=&quot;keyboardavoidingview-源码解析&quot;&gt;KeyboardAvoidingView 源码解析&lt;/h2&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;/**
+* Copyright (c) Meta Platforms, Inc. and affiliates.
+*
+* This source code is licensed under the MIT license found in the
+* LICENSE file in the root directory of this source tree.
+*
+* @format
+* @flow strict-local
+*/
+
+import Keyboard from &amp;#39;./Keyboard&amp;#39;;
+import LayoutAnimation from &amp;#39;../../LayoutAnimation/LayoutAnimation&amp;#39;;
+import Platform from &amp;#39;../../Utilities/Platform&amp;#39;;
+import * as React from &amp;#39;react&amp;#39;;
+import StyleSheet from &amp;#39;../../StyleSheet/StyleSheet&amp;#39;;
+import View from &amp;#39;../View/View&amp;#39;;
+
+import type {ViewStyleProp} from &amp;#39;../../StyleSheet/StyleSheet&amp;#39;;
+import {type EventSubscription} from &amp;#39;../../vendor/emitter/EventEmitter&amp;#39;;
+import type {
+  ViewProps,
+    ViewLayout,
+    ViewLayoutEvent,
+} from &amp;#39;../View/ViewPropTypes&amp;#39;;
+import type {KeyboardEvent, KeyboardEventCoordinates} from &amp;#39;./Keyboard&amp;#39;;
+
+type Props = $ReadOnly&amp;lt;{|
+                        ...ViewProps,
+                        
+                        /**
+                        * Specify how to react to the presence of the keyboard.
+                        */
+                        behavior?: ?(&amp;#39;height&amp;#39; | &amp;#39;position&amp;#39; | &amp;#39;padding&amp;#39;),
+                          
+                          /**
+                          * Style of the content container when `behavior` is &amp;#39;position&amp;#39;.
+                          */
+                          contentContainerStyle?: ?ViewStyleProp,
+                            
+                            /**
+                            * Controls whether this `KeyboardAvoidingView` instance should take effect.
+                            * This is useful when more than one is on the screen. Defaults to true.
+                            */
+                            enabled?: ?boolean,
+                            
+                            /**
+                            * Distance between the top of the user screen and the React Native view. This
+                            * may be non-zero in some cases. Defaults to 0.
+                            */
+                            keyboardVerticalOffset?: number,
+                            |}&amp;gt;;
+                            
+                            type State = {|
+                                          bottom: number,
+                                          |};
+
+/**
+* View that moves out of the way when the keyboard appears by automatically
+* adjusting its height, position, or bottom padding.
+*/
+class KeyboardAvoidingView extends React.Component&amp;lt;Props, State&amp;gt; {
+  _frame: ?ViewLayout = null;
+  _keyboardEvent: ?KeyboardEvent = null;
+  _subscriptions: Array&amp;lt;EventSubscription&amp;gt; = [];
+viewRef: {current: React.ElementRef&amp;lt;typeof View&amp;gt; | null, ...};
+          _initialFrameHeight: number = 0;
+          
+          constructor(props: Props) {
+            super(props);
+            this.state = {bottom: 0};
+            this.viewRef = React.createRef();
+          }
+          
+          _relativeKeyboardHeight(keyboardFrame: KeyboardEventCoordinates): number {
+            const frame = this._frame;
+            if (!frame || !keyboardFrame) {
+              return 0;
+            }
+            
+            const keyboardY =
+                  keyboardFrame.screenY - (this.props.keyboardVerticalOffset ?? 0);
+            
+            // Calculate the displacement needed for the view such that it
+            // no longer overlaps with the keyboard
+            return Math.max(frame.y + frame.height - keyboardY, 0);
+          }
+          
+          _onKeyboardChange = (event: ?KeyboardEvent) =&amp;gt; {
+            this._keyboardEvent = event;
+            this._updateBottomIfNecessary();
+          };
+          
+          _onLayout = (event: ViewLayoutEvent) =&amp;gt; {
+            const wasFrameNull = this._frame == null;
+            this._frame = event.nativeEvent.layout;
+            if (!this._initialFrameHeight) {
+              // save the initial frame height, before the keyboard is visible
+              this._initialFrameHeight = this._frame.height;
+            }
+            
+            if (wasFrameNull) {
+              this._updateBottomIfNecessary();
+            }
+            
+            if (this.props.onLayout) {
+              this.props.onLayout(event);
+            }
+          };
+          
+          _updateBottomIfNecessary = () =&amp;gt; {
+            if (this._keyboardEvent == null) {
+              this.setState({bottom: 0});
+              return;
+            }
+            
+            const {duration, easing, endCoordinates} = this._keyboardEvent;
+            const height = this._relativeKeyboardHeight(endCoordinates);
+            
+            if (this.state.bottom === height) {
+              return;
+            }
+            
+            if (duration &amp;amp;&amp;amp; easing) {
+              LayoutAnimation.configureNext({
+                // We have to pass the duration equal to minimal accepted duration defined here: RCTLayoutAnimation.m
+                duration: duration &amp;gt; 10 ? duration : 10,
+                update: {
+                  duration: duration &amp;gt; 10 ? duration : 10,
+                  type: LayoutAnimation.Types[easing] || &amp;#39;keyboard&amp;#39;,
+                },
+              });
+            }
+            this.setState({bottom: height});
+          };
+          
+          componentDidMount(): void {
+            if (Platform.OS === &amp;#39;ios&amp;#39;) {
+              this._subscriptions = [
+                Keyboard.addListener(&amp;#39;keyboardWillChangeFrame&amp;#39;, this._onKeyboardChange),
+              ];
+            } else {
+            this._subscriptions = [
+            Keyboard.addListener(&amp;#39;keyboardDidHide&amp;#39;, this._onKeyboardChange),
+              Keyboard.addListener(&amp;#39;keyboardDidShow&amp;#39;, this._onKeyboardChange),
+                ];
+         }
+}
+
+componentWillUnmount(): void {
+  this._subscriptions.forEach(subscription =&amp;gt; {
+  subscription.remove();
+});
+}
+
+render(): React.Node {
+  const {
+    behavior,
+    children,
+    contentContainerStyle,
+    enabled = true,
+    // eslint-disable-next-line no-unused-vars
+    keyboardVerticalOffset = 0,
+    style,
+    onLayout,
+    ...props
+  } = this.props;
+  const bottomHeight = enabled === true ? this.state.bottom : 0;
+  switch (behavior) {
+    case &amp;#39;height&amp;#39;:
+      let heightStyle;
+      if (this._frame != null &amp;amp;&amp;amp; this.state.bottom &amp;gt; 0) {
+        // Note that we only apply a height change when there is keyboard present,
+        // i.e. this.state.bottom is greater than 0. If we remove that condition,
+        // this.frame.height will never go back to its original value.
+        // When height changes, we need to disable flex.
+        heightStyle = {
+          height: this._initialFrameHeight - bottomHeight,
+          flex: 0,
+        };
+      }
+      return (
+        &amp;lt;View
+          ref={this.viewRef}
+          style={StyleSheet.compose(style, heightStyle)}
+          onLayout={this._onLayout}
+          {...props}&amp;gt;
+          {children}
+        &amp;lt;/View&amp;gt;
+      );
+      
+    case &amp;#39;position&amp;#39;:
+      return (
+        &amp;lt;View
+          ref={this.viewRef}
+          style={style}
+          onLayout={this._onLayout}
+          {...props}&amp;gt;
+          &amp;lt;View
+            style={StyleSheet.compose(contentContainerStyle, {
+              bottom: bottomHeight,
+            })}&amp;gt;
+            {children}
+          &amp;lt;/View&amp;gt;
+        &amp;lt;/View&amp;gt;
+      );
+      
+    case &amp;#39;padding&amp;#39;:
+      return (
+        &amp;lt;View
+          ref={this.viewRef}
+          style={StyleSheet.compose(style, {paddingBottom: bottomHeight})}
+          onLayout={this._onLayout}
+          {...props}&amp;gt;
+          {children}
+        &amp;lt;/View&amp;gt;
+      );
+      
+    default:
+      return (
+        &amp;lt;View
+          ref={this.viewRef}
+          onLayout={this._onLayout}
+          style={style}
+          {...props}&amp;gt;
+          {children}
+        &amp;lt;/View&amp;gt;
+      );
+  }
+}
+}
+
+export default KeyboardAvoidingView;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;可以看到, KeyboardAvoidingView 的源码还是相当简洁的, 它的实现目标就体现在 &lt;code&gt;behavior&lt;/code&gt;参数.&lt;br&gt;这里提两个源码里的要点&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;keyboardDidShow 事件在 iOS 上还有会有一个  &lt;code&gt;startCoordinates&lt;/code&gt;对象, 它可以区分键盘是收起还是展开, &lt;a href=&quot;https://stackoverflow.com/questions/3332364/uikeyboardframebeginuserinfokey-uikeyboardframeenduserinfokey&quot;&gt;参考&lt;/a&gt;, &lt;a href=&quot;https://github.com/facebook/react-native/blob/8bd3edec88148d0ab1f225d2119435681fbbba33/React/CoreModules/RCTKeyboardObserver.mm#L113&quot;&gt;源码位置&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;键盘高度的算法为(仅为笔者推测): 视图(KeyboardAvoidingView 组件)所占用的高度 - 键盘弹出时屏幕可视高度&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;首先通过 &lt;code&gt;Keyboard.addListener&lt;/code&gt;监听键盘弹出和隐藏, 然后通过键盘弹出事件得到 &lt;code&gt;键盘高度&lt;/code&gt;最后根据   &lt;code&gt;behavior&lt;/code&gt;参数来决定如何处理键盘高度.&lt;/p&gt;
+&lt;p&gt;对于如何处理键盘高度, 有三种方式&lt;/p&gt;
+&lt;h4 id=&quot;height&quot;&gt;height&lt;/h4&gt;
+&lt;p&gt;这种方式是通过减少 View 的高度, 来避免被键盘遮挡, 实际使用中作用不大, 应用场景也比较少.&lt;/p&gt;
+&lt;h4 id=&quot;position&quot;&gt;position&lt;/h4&gt;
+&lt;p&gt;这种方式是通过设置 View 的 &lt;code&gt;bottom&lt;/code&gt;, 来避免被键盘遮挡.&lt;/p&gt;
+&lt;h4 id=&quot;padding&quot;&gt;padding&lt;/h4&gt;
+&lt;p&gt;这种方式是通过设置 View 的 &lt;code&gt;paddingBottom&lt;/code&gt;, 来避免被键盘遮挡.&lt;/p&gt;
+&lt;h2 id=&quot;聊天框式视图&quot;&gt;聊天框式视图&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;效果预览, 头部导航栏和底部输入框是固定的, 中间内容区域可滚动.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-816f-b40f-fbbf9b8a9730.BNxmjuLm.webp&quot; alt=&quot;&quot; width=&quot;890&quot; height=&quot;901&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;主要需要注意的是 KeyboardAvoidingView 应包裹输入框, 但不应包含导航栏, 如果包含导航栏, 则会在键盘显示时将导航栏顶出可视视图外.&lt;br&gt;注: 笔者的代码并不会, 但是有些情况会, 例如这种情况: Flatlist 包裹了 Header 和 Footer, 不过这又是另一种情况了, 但还是建议大家可以良好的组织视图代码的结构.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;&amp;lt;SafeAreaView style={{ flex: 1, }}&amp;gt;
+    &amp;lt;KeyboardAvoidingView behavior={Platform.select({ ios: &amp;quot;padding&amp;quot;, default: undefined })} style={{ flex: 1 }}&amp;gt;
+      &amp;lt;View style={{ flex: 1 }}&amp;gt;
+        &amp;lt;FlatList
+          ListHeaderComponent={&amp;lt;View style={{ height: 40, justifyContent: &amp;quot;center&amp;quot;, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+            &amp;lt;Text&amp;gt;Fixed Header&amp;lt;/Text&amp;gt;
+          &amp;lt;/View&amp;gt;}
+          ListFooterComponent={&amp;lt;View style={{ height: 40, flexDirection: &amp;quot;row&amp;quot; }}&amp;gt;
+            &amp;lt;TextInput
+              ref={inputRef}
+              style={{ backgroundColor: &amp;quot;#dadada&amp;quot;, flex: 1, paddingLeft: 20 }}
+              placeholder={&amp;quot;input something&amp;quot;}
+              onFocus={onFocus}
+            /&amp;gt;
+            &amp;lt;Button onPress={onSendPress} title={&amp;quot;Send&amp;quot;}/&amp;gt;
+            &amp;lt;Button onPress={onMorePress} title={&amp;quot;More&amp;quot;}/&amp;gt;
+          &amp;lt;/View&amp;gt;}
+          ref={listRef}
+          data={data}
+          renderItem={({ item }) =&amp;gt; &amp;lt;ItemView item={item}/&amp;gt;}
+        /&amp;gt;
+      &amp;lt;/View&amp;gt;
+
+      {&amp;lt;MoreView visible={moreViewVisible}/&amp;gt;}
+    &amp;lt;/KeyboardAvoidingView&amp;gt;
+  &amp;lt;/SafeAreaView&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;注意 &lt;code&gt;behavior={Platform.select({ ios: &amp;quot;padding&amp;quot;, default: undefined })}&lt;/code&gt;这里 android 是不处理的, 因为笔者为 Android 设置了 &lt;code&gt;ajustResize&lt;/code&gt;, 通过 &lt;code&gt;ajustResize&lt;/code&gt;的特性, 使得在键盘弹出时, 视图自动向上滚动的特性来处理键盘遮挡.&lt;br&gt;如有已经了解了 &lt;code&gt;KeyboardAvoidingView&lt;/code&gt; 的原理同学, 不难猜出, 其实在这种场景下键盘弹出时, 视图就变成了这样, 即 &lt;code&gt;paddingBottom&lt;/code&gt;被设置为了键盘的高度.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81d5-961d-e1859318fa8e.DHrnAktN.webp&quot; alt=&quot;&quot; width=&quot;806&quot; height=&quot;822&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;import {
+  Animated,
+  Button,
+  Easing,
+  FlatList,
+  Keyboard,
+  KeyboardAvoidingView,
+  Platform,
+  Text,
+  TextInput,
+  View
+} from &amp;#39;react-native&amp;#39;;
+import { SafeAreaView, useSafeAreaInsets } from &amp;quot;react-native-safe-area-context&amp;quot;;
+import { useEffect, useRef, useState } from &amp;quot;react&amp;quot;;
+
+function ItemView({ item }: { item: number }) {
+  return &amp;lt;View
+    key={item}
+    style={{
+      width: &amp;quot;100%&amp;quot;,
+      backgroundColor: item % 2 === 0 ? &amp;quot;#b7b7b7&amp;quot; : &amp;quot;#828ebe&amp;quot;,
+      height: 40,
+      justifyContent: &amp;quot;center&amp;quot;,
+      alignItems: &amp;quot;center&amp;quot;
+    }}&amp;gt;
+    &amp;lt;Text&amp;gt;Chart Message {item}&amp;lt;/Text&amp;gt;
+  &amp;lt;/View&amp;gt;;
+}
+
+const MoreView = ({ visible }: { visible: boolean }) =&amp;gt; {
+  const v = useRef(new Animated.Value(visible ? 200 : 0));
+
+  useEffect(() =&amp;gt; {
+    Animated.timing(v.current, {
+      toValue: visible ? 200 : 0,
+      useNativeDriver: false,
+      duration: 1000,
+      easing: Easing.bounce
+    }).start();
+  }, [visible]);
+
+  return &amp;lt;Animated.View
+    style={{ width: &amp;quot;100%&amp;quot;, height: v.current, backgroundColor: &amp;quot;#75a67a&amp;quot; }}&amp;gt;
+
+  &amp;lt;/Animated.View&amp;gt;;
+};
+
+export default function KeyboardAvoidingChart() {
+  const insets = useSafeAreaInsets();
+  const listRef = useRef&amp;lt;FlatList&amp;gt;(null);
+  const inputRef = useRef&amp;lt;TextInput&amp;gt;(null);
+  const [data, setData] = useState([...Array(30).keys()]);
+  const [moreViewVisible, setMoreViewVisible] = useState(false);
+
+  const onSendPress = () =&amp;gt; {
+    setData(state =&amp;gt; [...state, state.length]);
+    setImmediate(() =&amp;gt; listRef.current?.scrollToEnd());
+  };
+
+  const onFocus = () =&amp;gt; {
+    setMoreViewVisible(false);
+  };
+
+  const onMorePress = () =&amp;gt; {
+    Keyboard.dismiss();
+    setMoreViewVisible(state =&amp;gt; !state);
+  };
+
+  return (
+    &amp;lt;SafeAreaView style={{ flex: 1, }}&amp;gt;
+      &amp;lt;View style={{ height: 40, justifyContent: &amp;quot;center&amp;quot;, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+        &amp;lt;Text&amp;gt;Fixed Header&amp;lt;/Text&amp;gt;
+      &amp;lt;/View&amp;gt;
+      &amp;lt;KeyboardAvoidingView behavior={Platform.select({ ios: &amp;quot;padding&amp;quot;, default: undefined })} style={{ flex: 1 }}&amp;gt;
+        &amp;lt;View style={{ flex: 1 }}&amp;gt;
+          &amp;lt;FlatList
+            ref={listRef}
+            data={data}
+            renderItem={({ item }) =&amp;gt; &amp;lt;ItemView item={item}/&amp;gt;}
+          /&amp;gt;
+        &amp;lt;/View&amp;gt;
+        &amp;lt;View style={{ height: 40, flexDirection: &amp;quot;row&amp;quot; }}&amp;gt;
+          &amp;lt;TextInput
+            ref={inputRef}
+            style={{ backgroundColor: &amp;quot;#dadada&amp;quot;, flex: 1, paddingLeft: 20 }}
+            placeholder={&amp;quot;input something&amp;quot;}
+            onFocus={onFocus}
+          /&amp;gt;
+          &amp;lt;Button onPress={onSendPress} title={&amp;quot;Send&amp;quot;}/&amp;gt;
+          &amp;lt;Button onPress={onMorePress} title={&amp;quot;More&amp;quot;}/&amp;gt;
+        &amp;lt;/View&amp;gt;
+        {&amp;lt;MoreView visible={moreViewVisible}/&amp;gt;}
+      &amp;lt;/KeyboardAvoidingView&amp;gt;
+    &amp;lt;/SafeAreaView&amp;gt;
+  );
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;登录页面视图&quot;&gt;登录页面视图&lt;/h2&gt;
+&lt;p&gt;我们的页面布局大概是这样&lt;/p&gt;
+&lt;p&gt;需求有几点&lt;br&gt;一. Fixed Header 任何时候都固定在顶部&lt;br&gt;二. 当弹出软键盘时, 输入框不要被软键盘遮挡&lt;br&gt;三. 当弹出软键盘时, Logo 跟随输入框内容区域滚动, 而不是固定&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-8167-840c-dfaf61b4b656.Co6NWYov.webp&quot; alt=&quot;&quot; width=&quot;802&quot; height=&quot;898&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;伪代码如下:&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;RootView
+  Fixed Header
+  Logo
+  KeyboardAvoidingView
+    ScrollView
+      若干个输入框
+  View
+    注册, 登录按钮&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;首先是第一个需求, 已经决定了我们不能设置 &lt;code&gt;android:windowSoftInputMode&lt;/code&gt; 为 &lt;code&gt;ajustPan&lt;/code&gt;因为这个模式在软键盘弹出时会平移整个视图从而导致 Fixed Header 不被固定&lt;br&gt;第二个需求已经被 KeyboardAvoidingView 自动处理了.&lt;br&gt;为了解决第三个需求, 我们将 Logo 移动至 KeyboardAvoidingView/ScrollView 内部即可解决, 即如下伪代码&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;RootView
+  Fixed Header
+  KeyboardAvoidingView
+    ScrollView
+      Logo
+      若干个输入框
+  View
+    注册, 登录按钮&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;它的秘诀在于, KeyboardAvoidingView 只能影响到自身的子元素, 要控制别的元素就要让别的元素成为 KeyboardAvoidingView 的子元素&lt;br&gt;此时整个页面已经表现的很好了, 但是问题往往不是这么简单, 让我们看看现在的效果&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81cf-92dc-f60f6c2c40c5.DjQdQD7s.webp&quot; alt=&quot;&quot; width=&quot;764&quot; height=&quot;874&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;可以发现, 在 iOS 上表现已经很好了, 但是在 Android 上面会将键盘自动顶起来, 要解决这个问题有两种方案&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;将 &lt;code&gt;android:windowSoftInputMode&lt;/code&gt;设置为为 ajustPan, 但是上面提到, ajustPan 会破坏布局, 所以不能使用.&lt;/li&gt;&lt;li&gt;将 &lt;code&gt;按钮组&lt;/code&gt;也移动到  KeyboardAvoidingView/ScrollView 内部, 其原理也是依赖 ajustResize 会自动滚动视图的特性.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;最终结构如下:&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;RootView
+  Fixed Header
+  KeyboardAvoidingView
+    ScrollView
+      Logo
+      若干个输入框
+      View
+        注册, 登录按钮&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;源码分享&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;import { Button, KeyboardAvoidingView, Platform, SafeAreaView, ScrollView, Text, TextInput, View } from &amp;#39;react-native&amp;#39;;
+
+function StyledInput() {
+  return &amp;lt;TextInput
+    style={{
+      height: 60,
+      marginBottom: 20,
+      marginTop: 20,
+      borderStyle: &amp;quot;solid&amp;quot;,
+      borderWidth: 1,
+      borderColor: &amp;quot;#919191&amp;quot;
+    }}
+    placeholder={&amp;quot;please enter ...&amp;quot;}/&amp;gt;;
+}
+
+function Logo() {
+  return &amp;lt;View
+    style={{ width: 100, height: 100, backgroundColor: &amp;quot;#3f69d2&amp;quot;, justifyContent: &amp;quot;center&amp;quot;, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+    &amp;lt;Text&amp;gt;Logo&amp;lt;/Text&amp;gt;
+  &amp;lt;/View&amp;gt;;
+}
+
+export default function SignUp() {
+  return &amp;lt;SafeAreaView style={{ flex: 1, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+    &amp;lt;View style={{ height: 40, justifyContent: &amp;quot;center&amp;quot;, alignItems: &amp;quot;center&amp;quot; }}&amp;gt;
+      &amp;lt;Text&amp;gt;Sign Up Header&amp;lt;/Text&amp;gt;
+    &amp;lt;/View&amp;gt;
+    &amp;lt;KeyboardAvoidingView behavior={Platform.select({ ios: &amp;quot;padding&amp;quot;, default: undefined })} style={{ flex: 1 }}&amp;gt;
+      &amp;lt;ScrollView&amp;gt;
+        &amp;lt;Logo/&amp;gt;
+        &amp;lt;StyledInput/&amp;gt;
+        &amp;lt;StyledInput/&amp;gt;
+        &amp;lt;StyledInput/&amp;gt;
+        &amp;lt;StyledInput/&amp;gt;
+        &amp;lt;StyledInput/&amp;gt;
+        &amp;lt;StyledInput/&amp;gt;
+        &amp;lt;View style={{ flexDirection: &amp;quot;row&amp;quot;, width: &amp;quot;100%&amp;quot; }}&amp;gt;
+          &amp;lt;Button title={&amp;quot;Sign Up&amp;quot;}/&amp;gt;
+          &amp;lt;Button title={&amp;quot;Sign In&amp;quot;}/&amp;gt;
+        &amp;lt;/View&amp;gt;
+      &amp;lt;/ScrollView&amp;gt;
+    &amp;lt;/KeyboardAvoidingView&amp;gt;
+  &amp;lt;/SafeAreaView&amp;gt;;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;总结-1&quot;&gt;总结&lt;/h2&gt;
+&lt;p&gt;KeyboardAvoiding + ScrollView 已经为我们解决了大多数问题, 但是实际使用仍然有些问题, 这里笔者推荐大家直接使用 &lt;a href=&quot;https://github.com/APSL/react-native-keyboard-aware-scroll-view&quot;&gt;react-native-keyboard-aware-scroll-view&lt;/a&gt; 来一劳永逸的解决大多数问题, 它的实现和官方的&lt;code&gt;KeyboardAvoiding&lt;/code&gt;实现并不相同, 这个库会通过计算元素位置, 然后滚动至该元素位置.&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2022年05月23-06月02 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2022-05-23-to-06-02</link><guid isPermaLink="false">429d8046-837b-8194-b878-c63b41c1f620</guid><description>2022 年 5 月底 React Native 开发排错记录，包括传组件函数导致输入框失焦、Expo 默认 adjustResize 引起键盘事件失效，以及 JSC 与 V8 下 Object.keys 顺序差异。</description><pubDate>Sun, 05 Jun 2022 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;由于本周(05/23-05/27)没有太多需要记录的问题, 所以与下周一同记录.&lt;/p&gt;
+&lt;h3 id=&quot;input-输入值之后自动取消聚焦&quot;&gt;Input 输入值之后自动取消聚焦&lt;/h3&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React, React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;我的代码大概如下, TextInputRender 是 Input 组件, 这个原因是因为每次状态改变的时候都会刷新视图, 而刷新视图后 &lt;code&gt;WNumberTextInput&lt;/code&gt;就会重新渲染一次, 导致其失去焦点.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;&amp;lt;StyledInput
+  TextInputRender={() =&amp;gt; &amp;lt;WNumberTextInput
+                     value={value}
+                     onChangeText={onChangeText}
+                     placeholder={placeholder}
+                     style={[tw.flex1]}
+                     keyboardType={&amp;quot;numeric&amp;quot;}
+                     /&amp;gt;}
+  placeholder={placeholder}
+  value={value}
+  onChangeText={setValue}
+  Right1={() =&amp;gt; &amp;lt;WTextWidget style={{ textTransform: &amp;quot;uppercase&amp;quot; }}&amp;gt;{coinName}&amp;lt;/WTextWidget&amp;gt;}
+  Right2={() =&amp;gt; &amp;lt;TouchableOpacity onPress={handleAllPress}&amp;gt;
+    &amp;lt;WTextWidget style={{ color: Colors.primary }}&amp;gt;{t(LocaleKeys.original.all)}&amp;lt;/WTextWidget&amp;gt;
+  &amp;lt;/TouchableOpacity&amp;gt;}
+  /&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;解决方法就是直接传入 JSX 对象(React.ReactElement), 而不是传入 (React.ComponentType)&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;&amp;lt;StyledInput
+  TextInputRender={&amp;lt;WNumberTextInput
+                     value={value}
+                     onChangeText={onChangeText}
+                     placeholder={placeholder}
+                     style={[tw.flex1]}
+                     keyboardType={&amp;quot;numeric&amp;quot;}
+                     /&amp;gt;}
+  placeholder={placeholder}
+  value={value}
+  onChangeText={setValue}
+  Right1={&amp;lt;WTextWidget style={{ textTransform: &amp;quot;uppercase&amp;quot; }}&amp;gt;{coinName}&amp;lt;/WTextWidget&amp;gt;}
+  Right2={&amp;lt;TouchableOpacity onPress={handleAllPress}&amp;gt;
+    &amp;lt;WTextWidget style={{ color: Colors.primary }}&amp;gt;{t(LocaleKeys.original.all)}&amp;lt;/WTextWidget&amp;gt;
+  &amp;lt;/TouchableOpacity&amp;gt;}
+  /&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;keyboard-的-keyboarddidshow-和-keyboarddidhide-不生效&quot;&gt;Keyboard 的 keyboardDidShow 和 keyboardDidHide 不生效&lt;/h3&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;这个问题的原因在&lt;a href=&quot;https://reactnative.dev/docs/next/keyboard#addlistener&quot;&gt;文档&lt;/a&gt;里已经发现了, 不过需要注意的是, 笔者在开发时使用的是 expo, &lt;a href=&quot;https://zhuanlan.zhihu.com/p/370314900&quot;&gt;解包&lt;/a&gt;后发现 &lt;code&gt;android:windowSoftInputMode&lt;/code&gt;被&lt;a href=&quot;https://github.com/expo/expo/blob/6a0ac45c87cfab66e5e9acc882355d50e4bba24f/android/expoview/src/main/java/host/exp/exponent/utils/ExperienceActivityUtils.kt#L42&quot;&gt;默认&lt;/a&gt;设置为了 &lt;code&gt;adjustResize&lt;/code&gt;, 所以一切都是符合逻辑的.&lt;/p&gt;
+&lt;h3 id=&quot;objectkeys-表现与-v8-不同&quot;&gt;Object.keys 表现与 V8 不同&lt;/h3&gt;
+&lt;p&gt;笔者在开发 RN 项目的时候一般会在 Web 环境中调试, 所以开发结束时会遇到一些兼容性问题, 而这个问题恰好完美命中了兼容性, 问题的表现方式就是在 Web(V8) 上 Object.keys 对同一返回的数组数组顺序相同, 但是在 RN(JSC) 引擎上顺序就是随机的, 解决方法就是 Object.keys().sort() 进行排序, 不过笔者实测换成 &lt;code&gt;hermes&lt;/code&gt;引擎 Object.keys 对同一对象输出的数组始终相等, 但是建议大家在使用时还是先手动排序下.&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2022年05月16-20 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2022-05-16-to-20</link><guid isPermaLink="false">429d8046-837b-8159-a8bc-ef7dca9d89fc</guid><description>2022 年 5 月中旬开发随笔，记录 Promise.reject 丢失上下文报错、React Native 迭代压缩图片至目标大小、textTransform 使用边界及 prop drilling 术语理解。</description><pubDate>Sat, 21 May 2022 16:00:00 GMT</pubDate><content:encoded>&lt;h3 id=&quot;typeerror-promisereject-called-on-non-object-at-reject&quot;&gt;TypeError: PromiseReject called on non-object at reject&lt;/h3&gt;
+&lt;p&gt;产生这个错误的原因是因为我编写了如下代码&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const newTask = oldTask.then(Promise.reject)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;导致报错的原因是 &lt;code&gt;Promise.reject&lt;/code&gt;内部依赖上下文(context), 只要改成 &lt;code&gt;Promise.reject.bind(Promise)&lt;/code&gt;就可以了.&lt;/p&gt;
+&lt;p&gt;按惯性思维, 大多数原生方法都是不依赖 &lt;code&gt;this&lt;/code&gt;的, 例如: &lt;code&gt;Array.isArray&lt;/code&gt;, 就可以通过 &lt;code&gt;const isArray = Array.isArray; isArray([]);&lt;/code&gt; 的方式调用.&lt;/p&gt;
+&lt;h3 id=&quot;在-react-native-中压缩图片至指定大小之下&quot;&gt;在 React Native 中压缩图片至指定大小之下&lt;/h3&gt;
+&lt;p&gt;tag: [React Native]&lt;/p&gt;
+&lt;p&gt;首先分析现有函数可完成的功能:&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;获取某图片文件大小, 以及其体积(width, height)&lt;/li&gt;&lt;li&gt;压缩图片至指定比率&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;在有了上述两个条件后就可以愉快的编写代码了, 压缩流程如下&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;判断是否小于指定文件大小&lt;/li&gt;&lt;li&gt;小于, 不需要压缩&lt;/li&gt;&lt;li&gt;大于, 尝试压缩为原有质量的 80%, 判断是否小于指定文件大小&lt;/li&gt;&lt;li&gt;小于, 返回压缩后的图片文件&lt;/li&gt;&lt;li&gt;大于, 继续缩小质量&lt;/li&gt;&lt;li&gt;如果压缩次数过多, 这时可能无法压缩了, 则直接缩小原始图片文件的尺寸(width, height), 再次缩小质量, 直到文件体积小于指定大小&lt;/li&gt;&lt;/ul&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// 是否小于指定的文件大小 (单位为 MB)
+export const isLessThanTheMB = (fileSize: number, smallerThanSizeMB: number) =&amp;gt; {
+  const isOk = fileSize / 1024 / 1024 &amp;lt; smallerThanSizeMB;
+  return isOk;
+};
+
+// 获取文件详情
+export const inspectFile = (fileURI: string) =&amp;gt; {
+  return FileSystem.getInfoAsync(fileURI);
+};
+
+/**
+ * 压缩图片
+ * @param fileURI - 文件路径
+ * @param limitMB - 最大文件大小, MB 为单位
+ */
+export const imageCompress = async (fileURI: string, limitMB: number) =&amp;gt; {
+  // 先不实现 Web 压缩了
+  if (!AppEnvs.isNative) {
+    return manipulateAsync(
+      fileURI,
+      [],
+      { compress: 0.5 }
+    )
+  }
+
+  let fileInfo = await inspectFile(fileURI);
+  // 先给一个初始值, 避免不需要压缩的情况
+  let imageResult: ImageResult = await manipulateAsync(
+    fileInfo.uri,
+    [],
+    { compress: 1 }
+  );
+  let compress = 0.9
+  while (!isLessThanTheMB(fileInfo.size, limitMB)) {
+    console.log(&amp;quot;当前文件大小&amp;quot;, fileInfo.size / 1024 / 1024);
+    console.log(&amp;quot;压缩比率&amp;quot;, compress);
+    if (compress &amp;lt; 0.1) {
+      console.log(&amp;quot;压缩率已至最低, 无法压缩, 尝试缩小图片尺寸&amp;quot;);
+      compress = 1
+      imageResult = await manipulateAsync(
+        fileInfo.uri,
+        [{ resize: { width: imageResult.width * 0.5, height: imageResult.height * 0.5 } }],
+        { compress: compress }
+      );
+    } else {
+      imageResult = await manipulateAsync(
+        fileInfo.uri,
+        [],
+        { compress: compress }
+      );
+      // 每次减少 20% 的体积
+      compress = compress * 0.7;
+    }
+    fileInfo = await inspectFile(imageResult.uri);
+  }
+
+  return imageResult
+};&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;texttransform-的用法以及不适用场景&quot;&gt;textTransform 的用法以及不适用场景&lt;/h3&gt;
+&lt;p&gt;tag: [React Native]&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://reactnative.dev/docs/text-style-props#texttransform&quot;&gt;官方文档&lt;/a&gt;, 虽然官方文档没有详细写出该属性的用法, 但是凭借名称, 我们可以大概猜到&lt;/p&gt;
+&lt;p&gt;TYPE&lt;/p&gt;
+&lt;p&gt;DEFAULT&lt;/p&gt;
+&lt;p&gt;enum(&amp;#39;none&amp;#39;, &amp;#39;uppercase&amp;#39;, &amp;#39;lowercase&amp;#39;, &amp;#39;capitalize&amp;#39;)&lt;/p&gt;
+&lt;p&gt;&amp;#39;none&amp;#39;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;none&lt;/li&gt;&lt;li&gt;默认值, 不对文字做转换&lt;/li&gt;&lt;li&gt;uppercase&lt;/li&gt;&lt;li&gt;将所有字母大写, 如果有多个字母(通过空格分割)&lt;/li&gt;&lt;li&gt;Hello word -&amp;gt; HELLO WORLD&lt;/li&gt;&lt;li&gt;Helloword -&amp;gt; HELLOWORLD&lt;/li&gt;&lt;li&gt;lowercase&lt;/li&gt;&lt;li&gt;与 &lt;code&gt;uppercase&lt;/code&gt;行为相反&lt;/li&gt;&lt;li&gt;capitalize&lt;/li&gt;&lt;li&gt;将首字母大写&lt;/li&gt;&lt;li&gt;Hello word -&amp;gt; Hello World&lt;/li&gt;&lt;li&gt;Helloword -&amp;gt; Helloworld&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;上述的用法已经覆盖了 90% 的使用场景, 但是仍然有种场景无法覆盖, 那就是将 &lt;code&gt;Usa payment&lt;/code&gt;转换为 &lt;code&gt;USA Payment&lt;/code&gt;即一个非标准单词 + 标准单词转换为 非标转单词全大写, 标准单词首字母大写的情况, 不过这是一个合理的行为, 这里笔者也仅仅是做记录加深印象, 避免踩坑.&lt;/p&gt;
+&lt;p&gt;最后的最后, 因为 textTransform 没有提供文档描述, 本着求真的精神, 笔者去看了下源码&lt;/p&gt;
+&lt;h4 id=&quot;源码分析&quot;&gt;源码分析&lt;/h4&gt;
+&lt;p&gt;所在位置: &lt;a href=&quot;https://github.com/facebook/react-native/blob/e2dd2e2a6ed17b366a3e2ec0942ea1d82a404c5d/ReactAndroid/src/main/java/com/facebook/react/views/text/TextTransform.java&quot;&gt;https://github.com/facebook/react-native/blob/e2dd2e2a6ed17b366a3e2ec0942ea1d82a404c5d/ReactAndroid/src/main/java/com/facebook/react/views/text/TextTransform.java&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;可以发现, &lt;code&gt;uppercase&lt;/code&gt;和 &lt;code&gt;lowercase&lt;/code&gt;都是调用 java 的原生方法, &lt;code&gt;capitalize&lt;/code&gt;则是 &lt;code&gt;RN&lt;/code&gt;团队自定义的函数: 通过 &lt;code&gt;BreakIterator&lt;/code&gt;对文本中的单词进行分割, 然后将首字母大写.&lt;/p&gt;
+&lt;p&gt;iOS 端的代码就不发了, 有兴趣自行阅读, &lt;a href=&quot;https://github.com/facebook/react-native/blob/db284ae037aafed601e2a6a73f1be11423a1b2a7/ReactCommon/react/renderer/textlayoutmanager/platform/ios/RCTAttributedTextUtils.mm&quot;&gt;源码位置&lt;/a&gt;, 值得一提的是, 在 &lt;code&gt;capitalize&lt;/code&gt; 模式下, Android 使用的是 &lt;code&gt;BreakIterator&lt;/code&gt;来分割文本, 但是 iOS 是直接通过空格切分单词, 不知道会不会有什么坑.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;package com.facebook.react.views.text;
+
+import java.text.BreakIterator;
+
+/** Types of text transforms for CustomTextTransformSpan */
+public enum TextTransform {
+  NONE,
+  UPPERCASE,
+  LOWERCASE,
+  CAPITALIZE,
+  UNSET;
+
+  public static String apply(String text, TextTransform textTransform) {
+    if (text == null) {
+      return null;
+    }
+
+    String transformed;
+    switch (textTransform) {
+      case UPPERCASE:
+        transformed = text.toUpperCase();
+        break;
+      case LOWERCASE:
+        transformed = text.toLowerCase();
+        break;
+      case CAPITALIZE:
+        transformed = capitalize(text);
+        break;
+      default:
+        transformed = text;
+    }
+
+    return transformed;
+  }
+
+  private static String capitalize(String text) {
+    BreakIterator wordIterator = BreakIterator.getWordInstance();
+    wordIterator.setText(text);
+
+    StringBuilder res = new StringBuilder(text.length());
+    int start = wordIterator.first();
+    for (int end = wordIterator.next(); end != BreakIterator.DONE; end = wordIterator.next()) {
+      String word = text.substring(start, end);
+      if (Character.isLetterOrDigit(word.charAt(0))) {
+        res.append(Character.toUpperCase(word.charAt(0)));
+        res.append(word.substring(1).toLowerCase());
+      } else {
+        res.append(word);
+      }
+      start = end;
+    }
+
+    return res.toString();
+  }
+};&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;avoid-prop-drilling-中-drilling-的翻译&quot;&gt;Avoid prop drilling 中 drilling 的翻译&lt;/h3&gt;
+&lt;p&gt;tag: [ 英语]&lt;/p&gt;
+&lt;p&gt;今天查阅英语文章时, 遇到了一个新的单词组 &lt;code&gt;Avoid prop drilling&lt;/code&gt;, 要理解这个单词组就要先理解 &lt;code&gt;React(Vue)&lt;/code&gt;中 &lt;code&gt;props&lt;/code&gt;传递层级过深所导致的问题, 例如 &lt;a href=&quot;https://staging-cn.vuejs.org/guide/components/provide-inject.html#prop-drilling&quot;&gt;Vue 文档&lt;/a&gt;中所提到的&lt;/p&gt;
+&lt;p&gt;这里的 &amp;lt;Footer&amp;gt; 组件可能其实根本不关心这些 props，但它仍然需要定义并将它们传递下去使得 &amp;lt;DeepChild&amp;gt; 能访问到这些 props，如果组件链路非常长，可能会影响到更多这条路上的组件。这一过程被称为“prop drilling”，这似乎不太好解决。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;drilling:
+v.
+钻孔，打眼；操练，训练；（drill的现在分词）
+
+复数： drills
+原形： drill
+第三人称单数： drills
+现在分词： drilling
+过去式： drilled
+过去分词： drilled&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;关于为什么使用 &lt;code&gt;drilling&lt;/code&gt;单词, 而没有使用 &lt;code&gt;Deep transmission(深层传递)&lt;/code&gt; 等更容易理解的原因, 我的理解如下:&lt;/p&gt;
+&lt;p&gt;假如现在组件树为&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Root&lt;/li&gt;&lt;li&gt;A#1&lt;/li&gt;&lt;li&gt;A#1-1&lt;/li&gt;&lt;li&gt;A#1-2&lt;/li&gt;&lt;li&gt;A#1-2-1&lt;/li&gt;&lt;li&gt;B&lt;/li&gt;&lt;li&gt;C&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;这里 &lt;code&gt;A#1-2-1&lt;/code&gt;想要从 &lt;code&gt;Root&lt;/code&gt;获取某些值就很困难, 那么到底有多难呢? 就像要从 &lt;code&gt;A#1-2-1&lt;/code&gt;钻一个洞(drilling) 到 &lt;code&gt;Root&lt;/code&gt;一样困难.&lt;/p&gt;
+&lt;p&gt;而这个单词组的重点也恰恰是突出, &lt;code&gt;props&lt;/code&gt;在多级传递时的困难.&lt;/p&gt;
+&lt;p&gt;LOL 瞎理解的不知道对不对..&lt;/p&gt;</content:encoded><category>Coding</category></item></channel></rss>
