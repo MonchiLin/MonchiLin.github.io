@@ -1,0 +1,1818 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Silver Fox Inn</title><description>前端与移动端开发笔记、源码阅读与技术随笔。</description><link>https://monchilin.github.io/</link><language>zh-CN</language><item><title>后黄金时代：空掉的收藏夹</title><link>https://monchilin.github.io/posts/post-golden-age/</link><guid isPermaLink="false">431d8046-837b-80ab-a380-ffad361b418b</guid><description>从删掉一批攒了十几年的老收藏夹写起，回顾 2008 年接触互联网、2015 年学前端和 Vue.js、2018 年参加工作，到 2022 年底 ChatGPT 出现之后，上网方式和做网页体验的变化。</description><pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;本文由我本人编写并通过 Gemini4 Carbon 润色后发出.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;前一段时间整理浏览器，把很多老收藏夹都删掉了。&lt;/p&gt;
+&lt;p&gt;那些收藏夹攒了好多年，分类叫「工具」「参考」「好玩的网站」「待读的技术文章」，每个里面都塞着几十上百个网址。删之前随手点开几个，有的早就打不开了，有的还活着，界面还停在很多年前的样子。对着收藏夹看了一会儿，大半我都叫不出名字，也想不起当初为什么存，更说不出以后什么时候还会再点开。&lt;/p&gt;
+&lt;p&gt;干脆全删了。说实话有点可惜，可真留着，又觉得没什么意义。&lt;/p&gt;
+&lt;p&gt;这些收藏夹从我上学那会儿就开始攒了，后来学前端、参加工作，也一直有往里面存网址的习惯。算下来也有十几年了。&lt;/p&gt;
+&lt;p&gt;2008 - 2010 年刚上网那会儿，总觉得网上有很多自己没见过的东西。想找点好玩的网站或者顺手的小工具，得自己到处翻。有时候顺着论坛帖子里的链接逛到一个新网站，有时候又顺着个人博客里的友情链接逛到别处。后来知乎火起来，我常看上面的整理帖，像「有哪些相见恨晚的网站」「有哪些鲜为人知但好用的工具」，几十上百个网址列成一串，先收藏下来，回头一个个打开看。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8122-930b-e76ae0665708.wAnbKa9h.webp&quot; alt=&quot;2008 年 1 月 1 日的 hao123 首页（Wayback Machine 存档）&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;2008 年 1 月 1 日的 hao123 首页（Wayback Machine 存档）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;现在让我说说当年到底收藏过哪些网站，其实也记不起来几个了。有些网站做得挺简陋的，里面的东西倒是很有意思，也不知道站长是从哪里搜罗来的。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8124-af71-d2d241785552.BCU0xdbQ.webp&quot; alt=&quot;2008 年 8 月的阮一峰网络日志归档页&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;2008 年 8 月的阮一峰网络日志归档页&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;2015 年我开始学前端，也是那一年接触到 Vue.js。那会儿 Vue 才出到 1.0 上下，用的人远没有后来那么多，外面大多还在写 jQuery，社区里讨论得热闹的也是 Angular 和 React。Vue 有中文文档，引个脚本就能跑起来，当时觉得这东西真不错。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-81ea-aa82-da13ccde5110.DRwPs8uc.webp&quot; alt=&quot;Vue.js 1.0 官方中文文档「起步」页&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;Vue.js 1.0 官方中文文档「起步」页&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;学了前端之后，逛网站又多了一个乐趣。看到有意思的交互效果，就忍不住右键打开开发者工具，看看人家是怎么实现的。收藏夹也就是那几年攒得最多。平时逛的地方从综合论坛和知乎推荐帖，慢慢挪到技术博客、GitHub 和各种前端导航站，碰到写得好的技术文章、好用的组件库，甚至一些有意思的 CSS 效果，都会存下来。那会儿总觉得每天都有人在网上放自己折腾出来的新玩意，看都看不过来。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-81ce-8741-e565029a97a1.DG1qnMcJ.webp&quot; alt=&quot;Lea Verou 维护的 CSS 贝塞尔曲线工具站 cubic-bezier.com&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;Lea Verou 维护的 CSS 贝塞尔曲线工具站 &lt;a href=&quot;http://cubic-bezier.com/&quot;&gt;cubic-bezier.com&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;2018 年我参加工作，开始靠写前端谋生。写业务遇到莫名其妙的报错，就去搜索引擎换着关键词翻，翻到不知谁几年前写的踩坑记录，或者顺着 GitHub Issues 看别人怎么一步步把原因找出来。书签栏里存着查图标和配色的网站，还有测正则、格式化数据的在线小工具，文件夹套着文件夹，越积越厚。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-81c4-9dee-fb242b86d1bc.DsakQJ_j.webp&quot; alt=&quot;在线正则可视化工具站 regexper.com&quot; width=&quot;1280&quot; height=&quot;470&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;在线正则可视化工具站 &lt;a href=&quot;http://regexper.com/&quot;&gt;regexper.com&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;现在回头看，2018 到 2022 这几年，互联网其实已经在慢慢变窄了。手机 App 把越来越多内容圈在各自里面，网页端搜不到，知乎的推荐帖里也混进了越来越多的软广和搬运。不过那几年 GitHub 和技术博客还是挺好逛的，隔三岔五就能发现一些有意思的独立网站或者开源小项目。&lt;/p&gt;
+&lt;p&gt;以前想处理个 JSON、写个正则，还得去收藏夹里找对应的网站。现在基本都是直接扔给 AI 了。&lt;/p&gt;
+&lt;p&gt;身在其中的时候，谁也不会把那段日子叫「黄金时代」。只觉得互联网本来就该这样，大，东西杂，总有没逛到的角落。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;2022 年底，OpenAI 发布了 ChatGPT。后来这几年我自己也没少用，写代码和查资料确实省了不少事。&lt;/p&gt;
+&lt;p&gt;现在遇到问题，第一反应就是打开对话框问，很少再去浏览器换着关键词搜，更不会去翻知乎和论坛里的整合推荐。对话框给的答案很快，条理清楚，绝大多数时候也够用。&lt;/p&gt;
+&lt;p&gt;以前查一个问题点进陌生博客，顺手从侧边栏又发现两个有意思的网站，现在很少有这种事了。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8144-9f7e-ef0004e03762.CMZ8sg_W.webp&quot; alt=&quot;ChatGPT 3.5 对话界面（Wikimedia Commons）&quot; width=&quot;1280&quot; height=&quot;768&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;ChatGPT 3.5 对话界面（Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;很多以前当成宝贝的在线小工具站，现在跟 AI 说两句，或者让它顺手写段脚本就能替掉。想查点冷门信息，我也很少再去翻那些专题网站了。就算偶尔想自己搜点东西，排在前面的也经常是 AI 批量生成的文章和工具页，格式工整，语气客气，看两行就知道不是人写的。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8158-90eb-f1821680db0e.s9uFA-Qm.webp&quot; alt=&quot;老牌正则工具站 regexr.com 的维护下线公告&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;老牌正则工具站 &lt;a href=&quot;http://regexr.com/&quot;&gt;regexr.com&lt;/a&gt; 的维护下线公告&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;往对话框里输几句话，现在就能生成一个像模像样的网页，渐变背景、大号标题、圆角卡片，连布局都差不多。以前在网上看到排版舒服、交互讲究的网页，我会多点几下，甚至打开控制台看看是怎么写的，觉得做它的人挺花心思。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-8190-8f7a-e5a6a01e475f.VuvICAbP.webp&quot; alt=&quot;对话式生成网页工具 bolt.new 首页&quot; width=&quot;1280&quot; height=&quot;820&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;对话式生成网页工具 &lt;a href=&quot;http://bolt.new/&quot;&gt;bolt.new&lt;/a&gt; 首页&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;删完之后我没再建新文件夹，收藏夹大概再也不会满起来了。&lt;/p&gt;</content:encoded><category>Website</category><category>Coding</category></item><item><title>前端渲染的二十年：从 Ajax 到局部预渲染</title><link>https://monchilin.github.io/posts/twenty-years-of-ssr/</link><guid isPermaLink="false">424d8046-837b-8022-a909-e8f6bc87deea</guid><description>从 2005 年前后 Ajax 兴起写到 2025 年，记录 Web 服务端渲染这二十年的演变。</description><pubDate>Mon, 01 Dec 2025 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;2023 年 10 月 Next.js 14 发布时，Next.js Conf 上，Sam Selikoff 的演讲幻灯片展示过一段 Server Actions 的示意代码：&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-8042-b719-fdf19accfabc.DZGwfBzO.webp&quot; alt=&quot;&quot; width=&quot;2192&quot; height=&quot;1032&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;&amp;lt;button&amp;gt;&lt;/code&gt; 上直接绑定异步函数，函数体里写 &lt;code&gt;INSERT INTO&lt;/code&gt;。早年的 &lt;code&gt;.php&lt;/code&gt; 也常把 SQL 语句和 HTML 标签混写在一起。这段代码传开后，网上不少人开玩笑说，前端兜兜转转二十年，最后又写回了 PHP。&lt;/p&gt;
+&lt;p&gt;不过，现在的 Server Actions 和当年的 PHP 还是有很大区别的。以前写 PHP，提交表单之后通常要重新加载整个页面；现在的 Server Actions 可以在服务端修改数据，再将更新后的界面传回浏览器，而不必丢掉客户端已有的状态。&lt;/p&gt;
+&lt;p&gt;那么，这二十年间，前端为什么一度把渲染工作全部搬进浏览器，又为什么逐渐把它搬回了服务器？&lt;/p&gt;
+&lt;h2 id=&quot;2012-年twitter-为什么放弃了纯前端渲染&quot;&gt;2012 年，Twitter 为什么放弃了纯前端渲染？&lt;/h2&gt;
+&lt;p&gt;2004 到 2005 年先后上线的 Gmail 和 Google Maps 用 Ajax 绕开了整页刷新，网页只加载一次，后续交互靠 JavaScript。到 2010 年前后，Backbone 和 AngularJS 基于这个思路发展出了单页应用（SPA）。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-80fb-a2e9-e7dc832f310c.DgiY3jnf.webp&quot; alt=&quot;&quot; width=&quot;2192&quot; height=&quot;1012&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;2010 年 9 月上线的新版 &lt;code&gt;twitter.com&lt;/code&gt; 全站切到了客户端渲染（CSR），推文网址里都有 &lt;code&gt;#!&lt;/code&gt;，比如 &lt;code&gt;https://twitter.com/#!/jack/status/20&lt;/code&gt;。当时 HTML5 的 &lt;code&gt;pushState&lt;/code&gt; 还没普及，前端路由只能靠 &lt;code&gt;#&lt;/code&gt; 避免整页刷新，后面的 &lt;code&gt;!&lt;/code&gt; 则是给搜索引擎抓取用的。&lt;/p&gt;
+&lt;p&gt;站内跳转不用刷整页了，但第一次打开推文变得很慢。浏览器拿到一个空 HTML，得先下载并解析几百 KB 的 JavaScript、初始化前端框架，再发请求获取推文 JSON，最后才把内容渲染出来。&lt;/p&gt;
+&lt;p&gt;碰上老旧浏览器或低配电脑，打开一条推文往往要对着加载图标等好几秒。&lt;/p&gt;
+&lt;p&gt;2012 年 5 月，Twitter 工程师 Dan Webb 发了一篇技术博客，宣布把首屏改回服务端渲染。服务端直接返回带正文的 HTML，浏览器先渲染出来，JavaScript 在后台异步加载。网址里的 &lt;code&gt;#!&lt;/code&gt; 也跟着删掉，改回标准路径，后来再用 &lt;code&gt;pushState&lt;/code&gt; 处理站内跳转。改完后，首屏耗时降到了原来的五分之一。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://web.archive.org/web/20120531001925/https://blog.twitter.com/2012/improving-performance-on-twittercom&quot;&gt;Twitter 工程博客：Improving performance on twitter.com（Web Archive 存档）&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;但这么做也有个麻烦，首屏用后端模板渲染，后续的页面更新又得用 JavaScript。两边都要维护一套渲染逻辑，改个字段可能就得改两份代码。&lt;/p&gt;
+&lt;h2 id=&quot;从同构到-nextjs统一前后端的代价&quot;&gt;从同构到 Next.js：统一前后端的代价&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-8063-81cf-c67e78b6bd07.bROqrTnE.webp&quot; alt=&quot;&quot; width=&quot;1376&quot; height=&quot;768&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;2013 年，Airbnb 开源了基于 Node.js 和 Backbone 的 Rendr，同年 11 月在工程博客里把前后端共用 JavaScript 的做法推广为「同构（Isomorphic JavaScript）」。同年开源的 React 用虚拟 DOM 描述界面，不依赖浏览器的 &lt;code&gt;document&lt;/code&gt;，在 Node.js 里就能把组件树直接渲染成 HTML 字符串，也就是后来常用的 &lt;code&gt;renderToString()&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://medium.com/airbnb-engineering/isomorphic-javascript-the-future-of-web-apps-10882b7a2ebc&quot;&gt;Airbnb 工程博客：Isomorphic JavaScript: The Future of Web Apps&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;2016 年发布的 Next.js 和 Nuxt.js 把服务端渲染、路由和客户端交互整合进同一个框架，前后端终于能共用组件代码。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;renderToString()&lt;/code&gt; 在服务端是单线程同步执行，渲染一棵大组件树动辄卡住几十毫秒，这段时间这个 Node.js 进程&lt;strong&gt;处理不了&lt;/strong&gt;其他请求。&lt;/p&gt;
+&lt;p&gt;服务端生成的只是静态 HTML，不包含点击事件。浏览器拿到页面后，还得下载客户端脚本，把组件树重跑一遍，顺着已有 DOM 把事件绑定上去。React 16 把这一步单独拆成了 &lt;code&gt;hydrate()&lt;/code&gt;，中文一般叫水合（Hydration）。&lt;/p&gt;
+&lt;p&gt;水合时，浏览器没法只靠 HTML 还原出原始数据。早期 Next.js（Pages Router）的做法是把数据一起放进页面里，右键看网页源码，除了生成的 HTML，底部还会附带一份序列化好的 JSON：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;div id=&amp;quot;__next&amp;quot;&amp;gt;
+  &amp;lt;h1&amp;gt;SSR 的二十年&amp;lt;/h1&amp;gt;
+  &amp;lt;button&amp;gt;收藏 (42)&amp;lt;/button&amp;gt;
+&amp;lt;/div&amp;gt;
+&amp;lt;script id=&amp;quot;__NEXT_DATA__&amp;quot; type=&amp;quot;application/json&amp;quot;&amp;gt;
+  {&amp;quot;props&amp;quot;:{&amp;quot;pageProps&amp;quot;:{&amp;quot;title&amp;quot;:&amp;quot;SSR 的二十年&amp;quot;,&amp;quot;count&amp;quot;:42}}}
+&amp;lt;/script&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;比如一个文章详情页，正文已经被渲染进 HTML 了，底部的 &lt;code&gt;__NEXT_DATA__&lt;/code&gt; 里可能还存着一份原始数据。文章越长，这部分额外的体积就越明显。&lt;/p&gt;
+&lt;p&gt;HTML 渲染出来后，如果脚本还没下载执行完，按钮就在眼前却点不动。Chrome 团队在 2019 年把这段「看得见、点不动」的空窗期叫做恐怖谷（Uncanny Valley）。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://web.archive.org/web/20190206191613/https://developers.google.com/web/updates/2019/02/rendering-on-the-web&quot;&gt;Google Developers：Rendering on the Web（2019 年 Web Archive 存档）&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;2017 年 10 月，Netflix 改造桌面端未登录首页时，服务端照旧用 React 生成 HTML，把客户端 React 和相关依赖全删了，简单交互改用原生 JavaScript。砍掉这 200 KB 以上的脚本和水合过程后，首页的可交互时间（TTI）缩短了一半以上。但这种做法只对几乎没状态的页面管用，换到复杂业务页，客户端框架根本删不掉。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9&quot;&gt;Addy Osmani：A Netflix Web Performance Case Study&lt;/a&gt; / &lt;a href=&quot;https://jakearchibald.com/2017/netflix-and-react/&quot;&gt;Jake Archibald：Netflix functions without client-side React&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;react-18-的流式渲染与选择性水合&quot;&gt;React 18 的流式渲染与选择性水合&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-804e-b14a-d4970bc03584.CL5_n9gr.webp&quot; alt=&quot;&quot; width=&quot;2511&quot; height=&quot;581&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;服务端要等最慢的接口返回、把整棵组件树渲染完才发 HTML。浏览器也要等全站脚本下完、从头到尾水合一遍，页面才能交互。&lt;/p&gt;
+&lt;p&gt;比如文章正文查库只要 20 毫秒，底下的评论区要 800 毫秒。按老做法，服务端要么干等 800 毫秒让用户盯着白屏，要么放弃评论区的服务端渲染，改回在浏览器发请求获取数据。&lt;/p&gt;
+&lt;p&gt;2021 年 6 月，Dan Abramov 在 React 18 工作组里提出了基于 &lt;code&gt;&amp;lt;Suspense&amp;gt;&lt;/code&gt; 的新 SSR 架构。次年 3 月 React 18 发布，正式带来服务端的 &lt;code&gt;renderToPipeableStream()&lt;/code&gt; 和客户端的 &lt;code&gt;hydrateRoot()&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/reactwg/react-18/discussions/37&quot;&gt;React 18 Working Group #37：New Suspense SSR Architecture in React 18&lt;/a&gt; / &lt;a href=&quot;https://react.dev/blog/2022/03/29/react-v18&quot;&gt;React 官方博客：React v18.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;在支持 Suspense 数据获取的框架中，把评论区包进 &lt;code&gt;&amp;lt;Suspense fallback={&amp;lt;p&amp;gt;评论加载中...&amp;lt;/p&amp;gt;}&amp;gt;&lt;/code&gt; 后，服务端就不用再等评论接口返回，直接先把导航、正文和占位符流式发给浏览器。评论查完后，React 再沿同一条 HTTP 响应流追加 HTML 和一小段内联脚本，把页面上的占位符就地换掉，甚至不用等 React 主脚本加载完。&lt;/p&gt;
+&lt;p&gt;不过，流式渲染并没有让 Node.js 变成多线程。如果某个组件本身需要执行大量同步计算，它依然会阻塞主线程。&lt;/p&gt;
+&lt;p&gt;到了浏览器端，选择性水合可以按区块分别进行。搭配 &lt;code&gt;React.lazy&lt;/code&gt; 做代码分割后，哪怕评论区的脚本还没下完，正文和导航也能先水合响应。如果评论区正在水合，用户却点了脚本已经就绪的侧边栏，React 会在点击事件的捕获阶段优先把侧边栏同步水合完，响应这次点击，再继续处理其余区块。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-80ec-ac12-fc620d7a3988.CUUZ5FNu.webp&quot; alt=&quot;&quot; width=&quot;500&quot; height=&quot;823&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;不过还有个问题，文章正文这种渲染完就不再变化的内容，为什么还要在浏览器里再执行一遍组件代码？如果页面用到了 Markdown 解析库，传统同构 SSR 还可能把这个库一起打进客户端的 JavaScript 里。&lt;/p&gt;
+&lt;h2 id=&quot;孤岛架构可恢复性与-rsc&quot;&gt;孤岛架构、可恢复性与 RSC&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-8035-a39e-e3d7b85ab8e7.CRMOSC4b.webp&quot; alt=&quot;&quot; width=&quot;1600&quot; height=&quot;1355&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;2019 年，Etsy 前端架构师 Katie Sylor-Miller 提出「Component Islands」，次年 8 月 Preact 作者 Jason Miller 写了《Islands Architecture》把这套思路整理成文。2021 年 6 月 Astro 公开测试，直接按孤岛模式设计，组件默认只输出纯 HTML，下发给浏览器的 JS 是 0 KB。只有轮播图、搜索框这类需要交互的局部，才手动加上 &lt;code&gt;client:load&lt;/code&gt; 或 &lt;code&gt;client:visible&lt;/code&gt;。标了 &lt;code&gt;client:visible&lt;/code&gt; 的组件，用户没滚到视口里之前，连脚本都不会下载。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://jasonformat.com/islands-architecture/&quot;&gt;Jason Miller：Islands Architecture&lt;/a&gt; / &lt;a href=&quot;https://astro.build/blog/introducing-astro&quot;&gt;Astro 官方博客：Introducing Astro&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;这套按需局部水合后来也进了传统大框架。Angular 在 v19 推出增量水合（Incremental Hydration）预览，2025 年的 v20 正式稳定。模板里写上 &lt;code&gt;@defer (hydrate on viewport)&lt;/code&gt; 或 &lt;code&gt;@defer (hydrate on interaction)&lt;/code&gt;，就能指定某一块滚进视口或被点击时再下载脚本并水合，触发前先展示服务端 HTML，提前发生的点击会由 Event Replay 记录下来，等水合完成后重放。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://blog.angular.dev/announcing-angular-v20-b5c9c06cf301&quot;&gt;Angular 官方博客：Announcing Angular v20&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Angular 作者 Miško Hevery 后来做的 Qwik 提出了「可恢复性（Resumability）」。服务端渲染时既然已经确定了组件状态和事件绑定，Qwik 干脆跳过浏览器端的水合过程，直接把状态和事件入口序列化进 HTML 属性里。页面打开时几乎不跑业务脚本，等用户点击按钮，再按需加载对应的事件处理函数并执行。不过这套机制要靠专门的编译器拆分闭包，对代码写法和状态序列化限制很多，生态迁移成本高。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.builder.io/blog/resumability-vs-hydration&quot;&gt;Builder.io：Resumability vs Hydration&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;React 团队则把同一棵组件树拆到了服务端和浏览器两端。2020 年 12 月他们公布 React Server Components（RSC），2023 年 5 月 Next.js 13.4 把基于它的 App Router 标为稳定版并默认所有组件运行在服务端，2024 年 12 月 React 19 也把 RSC 纳入稳定版。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://react.dev/blog/2020/12/21/data-fetching-with-react-server-components&quot;&gt;React 官方博客：Introducing Zero-Bundle-Size React Server Components&lt;/a&gt; / &lt;a href=&quot;https://nextjs.org/blog/next-13-4&quot;&gt;Next.js 13.4 发布博客&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;在 RSC 模型里，一个页面可以拆成两层来写：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// Article.tsx（服务端组件）
+import { marked } from &amp;#39;marked&amp;#39;;
+import { db } from &amp;#39;./db&amp;#39;;
+import { Bookmark } from &amp;#39;./Bookmark&amp;#39;;
+
+export default async function Article({ slug }: { slug: string }) {
+  const post = await db.posts.findUnique({ where: { slug } });
+  const html = await marked.parse(post.markdown);
+
+  return (
+    &amp;lt;article&amp;gt;
+      &amp;lt;h1&amp;gt;{post.title}&amp;lt;/h1&amp;gt;
+      &amp;lt;div dangerouslySetInnerHTML={{ __html: html }} /&amp;gt;
+      &amp;lt;Bookmark slug={slug} /&amp;gt;
+    &amp;lt;/article&amp;gt;
+  );
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;传统 SSR 虽然在服务端生成了文章正文，但浏览器仍然需要下载对应的组件代码和 Markdown 解析库，再把组件执行一遍。换成 RSC 后，&lt;code&gt;Article&lt;/code&gt; 只在服务端运行，查库代码和 &lt;code&gt;marked&lt;/code&gt; 都不用打进客户端脚本。只有收藏按钮 &lt;code&gt;Bookmark&lt;/code&gt; 及其客户端依赖才需要下发代码并参与水合，数据库查出的冗余字段也不用全传给浏览器。&lt;/p&gt;
+&lt;p&gt;这也是 RSC 和 SSR 的区别。SSR 解决的是首屏 HTML 在哪里生成的问题，RSC 解决的是哪些组件根本没必要在浏览器里运行的问题。两者并不冲突，Next.js App Router 的首屏仍然会进行服务端渲染。&lt;/p&gt;
+&lt;h2 id=&quot;组件级的动静拆分server-islands-与-ppr&quot;&gt;组件级的动静拆分：Server Islands 与 PPR&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/430d8046-837b-80db-8774-fe7304283ee9.gz8iemAf.webp&quot; alt=&quot;&quot; width=&quot;1536&quot; height=&quot;507&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;假设一个电商网站的商品详情页基本都是静态内容，只有右上角的头像和购物车数量跟当前登录用户有关。&lt;/p&gt;
+&lt;p&gt;过去遇到这种需求，要么整张页面走动态 SSR，没法直接共享完整的 HTML 缓存；要么把头像和购物车交给客户端渲染，等浏览器加载完 JavaScript 再发请求获取数据。&lt;/p&gt;
+&lt;p&gt;其实我们只是想动态渲染一个头像和购物车，没必要因此让整个商品详情页都走 SSR。Astro 的 Server Islands 和 Next.js 的 PPR 就是为了解决这类问题。&lt;/p&gt;
+&lt;p&gt;2024 年 12 月，Astro 5.0 把 Server Islands 带入稳定版，思路和前面的客户端孤岛一致。页面主体照旧静态生成、交给 CDN 缓存，需要按用户动态渲染的组件加上 &lt;code&gt;server:defer&lt;/code&gt; 和占位符：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;Avatar server:defer&amp;gt;
+  &amp;lt;DefaultAvatar slot=&amp;quot;fallback&amp;quot; /&amp;gt;
+&amp;lt;/Avatar&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href=&quot;https://astro.build/blog/astro-5&quot;&gt;Astro 官方博客：Astro 5.0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;浏览器先从 CDN 拿到静态页和占位头像，附带的一小段脚本再去发一次独立的 HTTP 请求，拿到服务端动态生成的 &lt;code&gt;&amp;lt;Avatar&amp;gt;&lt;/code&gt; HTML 片段，替换掉占位符。拆成独立请求的好处很实在，不需要专门的流式网关，任何普通 CDN 都能直接缓存整张静态页。&lt;/p&gt;
+&lt;p&gt;React 和 Next.js 则选择了另一条路线，叫局部预渲染（Partial Prerendering，简称 PPR）。&lt;/p&gt;
+&lt;p&gt;2023 年 10 月，Next.js 14 提出了 PPR 的概念。后来 React 19 引入了 prerender()，React 19.2 又补齐了暂停后恢复渲染的能力。&lt;/p&gt;
+&lt;p&gt;还是拿刚才的头像举例。构建时先生成不包含用户头像的静态页面，并保存尚未完成的渲染状态。等用户真正访问页面时，再根据当前用户的登录状态继续渲染头像。&lt;/p&gt;
+&lt;p&gt;和 Astro 不同的是，浏览器不需要为了头像额外发一次 HTTP 请求。服务端可以先发送已经生成好的静态页面，再沿着同一条 HTTP 响应流追加动态生成的头像。&lt;/p&gt;
+&lt;p&gt;两者都实现了静态内容和动态内容的分离，只是 Astro 将动态部分拆成了独立请求，而 Next.js 将它们放在同一次流式响应中。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://react.dev/blog/2025/10/01/react-19-2&quot;&gt;React 官方博客：React 19.2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Next.js 16 将这套机制整合成了 Cache Components 模型。开启 cacheComponents 后，开发者可以通过 &amp;#39;use cache&amp;#39; 显式指定哪些内容可以缓存，再用 Suspense 包裹那些必须等到用户请求时才能渲染的部分。相比 App Router 早期的隐式缓存机制，静态和动态内容的边界变得更加明确。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://nextjs.org/blog/next-16&quot;&gt;Next.js 16 发布博客&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;server-actions-与-2025-年的分化&quot;&gt;Server Actions 与 2025 年的分化&lt;/h2&gt;
+&lt;p&gt;2023 年 10 月 Next.js 14 稳定了 Server Actions，2024 年 12 月的 React 19 把这套 &lt;code&gt;&amp;#39;use server&amp;#39;&lt;/code&gt; 机制定名为 Server Functions，绑定在表单 &lt;code&gt;action&lt;/code&gt;、&lt;code&gt;formAction&lt;/code&gt; 或 Transition 上时仍叫 Server Actions。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://react.dev/blog/2024/12/05/react-19&quot;&gt;React 官方博客：React v19&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;回到文章开头的收藏按钮。如果按照传统的前后端开发方式，我们需要先写一个修改收藏状态的接口，前端点击按钮后调用接口，成功后再修改本地状态。如果页面上还有其他地方显示收藏数量，也得考虑怎么同步更新。&lt;/p&gt;
+&lt;p&gt;Server Actions 将这套流程简化了。开发者可以直接定义一个运行在服务端的函数，构建时框架会处理跨端调用，浏览器拿到的只是一段函数引用。点击按钮时，底层依然会发起一次 HTTP POST 请求，并不是浏览器真的在执行 SQL。&lt;/p&gt;
+&lt;p&gt;服务端修改完数据后，配合 Next.js 的缓存更新机制，可以在同一次响应中返回更新后的 RSC Payload，浏览器再根据它更新界面，不需要整页刷新。&lt;/p&gt;
+&lt;p&gt;不过以前写接口的时候，页面上的数据没更新，我可以直接打开 Network 看看请求和响应有没有问题。现在用 Next.js，还得考虑这个组件运行在哪一端、数据有没有被缓存、缓存有没有失效。有时候排查一个数据没更新的问题，反而比以前麻烦。&lt;/p&gt;
+&lt;p&gt;以前由开发者处理的网络请求、数据同步和缓存更新，现在有一部分交给了框架。开发者需要理解服务端组件和客户端组件的边界，以及数据什么时候被缓存、什么时候重新获取。一旦出了问题，排查起来有时反而不如传统的 HTTP 接口直观。&lt;/p&gt;
+&lt;p&gt;到 2025 年，社区在这件事上走出了不同方向。Next.js 继续在编译器和组件级缓存上做深度整合。2025 年 9 月发布 v1 候选版的 TanStack Start 则保守一些，基于 Vite 默认走经典 SSR，配显式服务端函数和强类型路由，RSC 留到后续 1.x 再按需开启。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://tanstack.com/blog/announcing-tanstack-start-v1&quot;&gt;TanStack 博客：TanStack Start v1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;以前我们讨论 SSR 和 CSR，基本都是以整个页面为单位。现在再讨论这些东西，已经可以细化到一个组件了：它在哪里执行，什么时候渲染，需不需要水合，能不能缓存。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>ChatGPT 粘贴图片后直接发送是怎么实现的？</title><link>https://monchilin.github.io/posts/chatgpt-paste-image-instant-send/</link><guid isPermaLink="false">439d8046-837b-811f-bfff-fa27c07ab813</guid><description>拆解聊天应用「粘贴图片不等上传直接发送」的乐观更新实现思路，附 React 极简原型与常见边界问题。</description><pubDate>Tue, 23 Sep 2025 16:00:00 GMT</pubDate><content:encoded>&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/43ad8046-837b-808d-aa66-e31a0b96d09c.B5GzogtP.webp&quot; alt=&quot;&quot; width=&quot;2380&quot; height=&quot;1182&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;最近用 ChatGPT 发图的时候发现 Chatgpt 终于跟上 Claude 上线了&lt;strong&gt;乐观更新&lt;/strong&gt;的图片上传交互。&lt;/p&gt;
+&lt;p&gt;以前让 ChatGPT 教我东西,如果我要问的点比较多, 我都是先打开好几个窗口, 把图片粘贴进去并打好文字.  等每个窗口都操作完之后, 再回到第一个窗口依次点发送. 当我循环操作完回到第一个窗口时, 第一个窗口的内容也差不多输出好了.&lt;/p&gt;
+&lt;p&gt;现在则可以贴完图片直接按回车。即使图片还在上传，消息也会先发送到对话列表里。&lt;/p&gt;
+&lt;h2 id=&quot;为什么以前要等图片上传完&quot;&gt;为什么以前要等图片上传完？&lt;/h2&gt;
+&lt;p&gt;聊天应用一般不会直接把图片转成 Base64 塞进消息请求里：&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;除了体积会增加约 33%，文件存储和消息管理也会变得比较麻烦。&lt;/li&gt;&lt;li&gt;ChatGPT 使用无状态的HTTP请求，这意味着它每次请求都要把完整的聊天信息重发一次。&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;更常见的做法是分两步：&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;上传图片，获得服务端返回的 &lt;code&gt;fileId&lt;/code&gt;。&lt;/li&gt;&lt;li&gt;将文字和 &lt;code&gt;fileId&lt;/code&gt; 一起提交给对话接口。&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;很多项目会直接根据附件的上传状态控制发送按钮：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const isUploading = attachments.some(
+  item =&amp;gt; item.status === &amp;#39;uploading&amp;#39;
+)
+
+const canSend =
+  !isUploading &amp;amp;&amp;amp;
+  (text.trim().length &amp;gt; 0 || attachments.length &amp;gt; 0)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这样写没什么问题，只是网速不好或者图片比较大时，用户只能等着。&lt;/p&gt;
+&lt;p&gt;实际上，对话接口需要等图片上传完成，但用户点击发送这个动作并不需要。我在 2024 年帮助公司建立了一个客服网站. 在出版时期我们产品就提出，想要像微信一样可以直接发送图片之类的附件，并且在发送失败后有一个重发按钮当时的经历也为我写这篇文章提供了经验。&lt;/p&gt;
+&lt;h2 id=&quot;把上传和发送拆开&quot;&gt;把上传和发送拆开&lt;/h2&gt;
+&lt;p&gt;图片上传的时间省不掉，但可以让用户不用等。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;传统方案：
+
+粘贴图片 → 上传完成 → 点击发送 → 请求对话接口
+
+调整后：
+
+粘贴图片 → 后台上传 ──────────┐
+                             ↓
+          点击发送 → 消息上屏 → 等待上传完成 → 请求对话接口&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;用户点击发送时，先把消息插入对话列表，清空输入框，图片继续在后台上传。等所有附件拿到 &lt;code&gt;fileId&lt;/code&gt;，再真正发起对话请求。&lt;/p&gt;
+&lt;p&gt;这就是常见的乐观 UI 更新（Optimistic UI）。&lt;/p&gt;
+&lt;p&gt;当然，也可以在用户点击发送后锁住输入框，等上传完成再自动发送。这种方式改造成本更低，不过体验上还是不如直接把消息放进对话列表。&lt;/p&gt;
+&lt;h2 id=&quot;上传任务不能跟着输入框走&quot;&gt;上传任务不能跟着输入框走&lt;/h2&gt;
+&lt;p&gt;实现乐观上屏时，需要注意附件的生命周期。&lt;/p&gt;
+&lt;p&gt;假如图片上传、预览地址都由输入框组件管理，那么点击发送并清空输入框时，很容易顺带取消正在进行的上传，或者释放图片的本地预览地址，导致消息气泡里的图片无法显示。&lt;/p&gt;
+&lt;p&gt;可以把每张图片封装成一个独立的上传任务。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;type UploadStatus =
+  | &amp;#39;uploading&amp;#39;
+  | &amp;#39;uploaded&amp;#39;
+  | &amp;#39;failed&amp;#39;
+  | &amp;#39;aborted&amp;#39;
+
+interface UploadResult {
+  fileId: string
+  remoteUrl?: string
+}
+
+interface UploadTask {
+  localId: string
+  file: File
+  previewUrl: string
+  status: UploadStatus
+  progress: number
+  fileId?: string
+  remoteUrl?: string
+  controller: AbortController
+  promise: Promise&amp;lt;UploadResult&amp;gt;
+}
+
+type MessageStatus =
+  | &amp;#39;waiting_uploads&amp;#39;
+  | &amp;#39;sending&amp;#39;
+  | &amp;#39;sent&amp;#39;
+  | &amp;#39;failed&amp;#39;
+  | &amp;#39;cancelled&amp;#39;
+
+interface ChatMessage {
+  id: string
+  text: string
+  attachments: UploadTask[]
+  status: MessageStatus
+  failReason?: &amp;#39;upload_failed&amp;#39; | &amp;#39;send_failed&amp;#39;
+  sendController?: AbortController
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;UploadTask&lt;/code&gt; 管单张图片的上传，&lt;code&gt;ChatMessage&lt;/code&gt; 管整条消息的发送。&lt;/p&gt;
+&lt;p&gt;输入框只持有上传任务的引用。点击发送后，把这些引用交给消息对象即可，清空输入框不会影响后台任务。&lt;/p&gt;
+&lt;h2 id=&quot;具体实现&quot;&gt;具体实现&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/43ad8046-837b-81d6-92d3-fe996d99182c.CzcICKMh.webp&quot; alt=&quot;&quot; width=&quot;1592&quot; height=&quot;2116&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;具体实现可以看下面最新 mvp, 代码都在里面了&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://stackblitz.com/edit/react-aon3j7sf?embed=1&amp;amp;file=src%2FApp.tsx&amp;amp;view=preview&amp;amp;hideNavigation=1&amp;amp;hidedevtools=1&amp;amp;hideExplorer=1&amp;amp;showSidebar=0&amp;amp;theme=light&quot;&gt;https://stackblitz.com/edit/react-aon3j7sf?embed=1&amp;amp;file=src%2FApp.tsx&amp;amp;view=preview&amp;amp;hideNavigation=1&amp;amp;hidedevtools=1&amp;amp;hideExplorer=1&amp;amp;showSidebar=0&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;几个容易踩坑的点&quot;&gt;几个容易踩坑的点&lt;/h2&gt;
+&lt;h3 id=&quot;1-剪切板图片处理&quot;&gt;1. 剪切板图片处理&lt;/h3&gt;
+&lt;ol&gt;&lt;li&gt;如果要在输入框监听 &lt;code&gt;paste&lt;/code&gt; 事件,然后处理粘贴图片这种逻辑,可以优化一下不要只处理图片,因为用户可能同时复制了图片和文本&lt;/li&gt;&lt;li&gt;对于拿到的图片,尽量再进行一次重命名.&lt;br&gt;因为很多截图软件会把剪贴板的图片都命名为 image.png,如果直接用这个当文件名,可能会跟别的图片重名.&lt;/li&gt;&lt;li&gt;拿到图片之后,还要在输入框上面做一个预览效果.&lt;br&gt;为了让预览看起来更舒服,就要提前把图片相关的信息读出来,然后算好  &lt;code&gt;aspect-ratio&lt;/code&gt;&lt;/li&gt;&lt;/ol&gt;
+&lt;h3 id=&quot;2-多张图里有一张上传失败&quot;&gt;2. 多张图里有一张上传失败&lt;/h3&gt;
+&lt;p&gt;考虑到图片上传可能会失败,所以虽然推荐在一个批次上传多个图片,也就是用 &lt;code&gt;Promise.allSettled()&lt;/code&gt; 来等待结果, 最好做状态判断,这样的话就可以对单独的人物进行上传重试。&lt;/p&gt;
+&lt;h3 id=&quot;3-连续发送导致消息乱序&quot;&gt;3. 连续发送导致消息乱序&lt;/h3&gt;
+&lt;p&gt;虽然 ChatGPT 不允许发送一条消息后,在没有回应之前直接跟进一条消息(不是说那种会打断的情况.如果把之前的消息等待打断了,再发一条消息,那就有可能导致我现在说的这种情况)&lt;/p&gt;
+&lt;p&gt;加入消息 A 带了 8MB 大图要传 4 秒，消息 B 是纯文本，各发各的会导致 B 先到达服务端。做法是上传继续并行，只让真正调用 &lt;code&gt;/api/chat&lt;/code&gt; 的发送动作按顺序过一遍 FIFO 队列（用一条 &lt;code&gt;Promise&lt;/code&gt; 链串起来即可）；&lt;code&gt;AbortController&lt;/code&gt; 要在入队前创建，排队中的消息也能取消。&lt;/p&gt;
+&lt;p&gt;对强依赖上下文的 AI 对话，还得考虑前一条失败后要不要暂停后续消息，以及是否等待上一轮流式回复结束。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;let queue = Promise.resolve()
+
+function enqueue(job: () =&amp;gt; Promise&amp;lt;void&amp;gt;) {
+  // 把新任务接在上一条任务的 .then 后面，自然就按先后顺序执行了
+  queue = queue.then(job).catch(() =&amp;gt; {})
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;4-图片闪烁与-blob-url-释放&quot;&gt;4. 图片闪烁与 blob URL 释放&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;URL.createObjectURL()&lt;/code&gt; 生成的 &lt;code&gt;blob:&lt;/code&gt; 地址不会随组件卸载自动释放，但也不能在清空输入框时立刻 &lt;code&gt;URL.revokeObjectURL()&lt;/code&gt;，因为消息气泡还在用。上传成功后不必急着把 &lt;code&gt;src&lt;/code&gt; 换成远程 URL，重新拉图容易闪烁，当前会话继续用本地预览即可。如果后端做了压缩必须切换，先用 &lt;code&gt;new Image()&lt;/code&gt; 预加载完、界面切换且无其他引用后再释放；长会话里确认不再重传也要释放原始 &lt;code&gt;File&lt;/code&gt; 引用。&lt;/p&gt;
+&lt;h3 id=&quot;5-没传完就离开刷新页面-无引用文件&quot;&gt;5. 没传完就离开/刷新页面 &amp;amp; 无引用文件&lt;/h3&gt;
+&lt;p&gt;乐观更新容易让用户误以为已经发完。存在未完成发送任务时可以临时监听 &lt;code&gt;beforeunload&lt;/code&gt; 弹提示，任务结束立刻移除，别一直挂着影响浏览器的 &lt;code&gt;bfcache&lt;/code&gt;（浏览器往返缓存）；但移动端并不可靠，业务不能接受丢消息还是得落到 IndexedDB，刷新后恢复发送。&lt;/p&gt;
+&lt;p&gt;服务端也有对应的清理问题：粘贴即上传会导致用户删图或直接关页后留下没被引用的文件。可以在上传时先标为临时文件，等消息正式引用后再转正，过期的用定时任务清理。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>流畅输入体验</title><link>https://monchilin.github.io/posts/smooth-web-text-input/</link><guid isPermaLink="false">425d8046-837b-80f0-9223-f2727f303c53</guid><description>实现类似 VS Code 的平滑光标</description><pubDate>Fri, 11 Apr 2025 16:00:00 GMT</pubDate><content:encoded>&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/42cd8046-837b-8129-bb14-c61afc3d1155.BoZUSFFa.webp&quot; alt=&quot;&quot; width=&quot;800&quot; height=&quot;295&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;我平时都是用 IDEA 做 IDE，搭配 VS Code 改普通文件，某次看到朋友用到 VS Code 的平滑光标功能觉得挺有意思的就去翻了它的源码。&lt;/p&gt;
+&lt;h2 id=&quot;定位源码&quot;&gt;定位源码&lt;/h2&gt;
+&lt;p&gt;在 VS Code 设置里找到平滑光标开关，复制设置 ID &lt;code&gt;editor.cursorSmoothCaretAnimation&lt;/code&gt;。&lt;/p&gt;&lt;div class=&quot;children&quot;&gt;&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/42ed8046-837b-80ab-b5bf-e0a6de4499e0.B7fMhqnH.webp&quot; alt=&quot;&quot; width=&quot;1600&quot; height=&quot;784&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;&lt;/div&gt;
+&lt;p&gt;用 &lt;code&gt;cursorSmoothCaretAnimation&lt;/code&gt; 在 &lt;code&gt;microsoft/vscode&lt;/code&gt; 仓库搜可以看起 &lt;code&gt;viewCursors.ts&lt;/code&gt;给光标层加上了 &lt;code&gt;cursor-smooth-caret-animation&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;再搜这个类名就定位到了 &lt;code&gt;viewCursors.css&lt;/code&gt;&lt;/p&gt;&lt;div class=&quot;children&quot;&gt;&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/42ed8046-837b-805e-8b5d-fcb8184aab99.OME6qaiE.webp&quot; alt=&quot;&quot; width=&quot;1680&quot; height=&quot;984&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;&lt;/div&gt;
+&lt;p&gt;VS Code 的做法很简单，直接放弃掉浏览器原生的 cursor&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;.monaco-editor .inputarea {
+  color: transparent;
+  background-color: transparent;
+  z-index: -10;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;在 &lt;code&gt;viewCursor.ts&lt;/code&gt; 里建了一个绝对定位的 &lt;code&gt;.cursor&lt;/code&gt; 节点，每次光标换位置，JS 就重新计算 &lt;code&gt;top&lt;/code&gt; 和 &lt;code&gt;left&lt;/code&gt; ，再靠 &lt;code&gt;transition: all 80ms&lt;/code&gt; 让它产生动画效果。&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;为什么不指定 &lt;code&gt;transform&lt;/code&gt; 或者 &lt;code&gt;left&lt;/code&gt; &lt;code&gt;top&lt;/code&gt; 而是使用 &lt;code&gt;all&lt;/code&gt; ?&lt;/summary&gt;&lt;p&gt;首先 vscode 代码更新的是 left 和 top 所以不用 &lt;code&gt;transform&lt;/code&gt; &lt;/p&gt;
+&lt;p&gt;其次当光标从窄字符移动到出宽字符后光标的宽度会发生变化&lt;/p&gt;&lt;/details&gt;
+&lt;p&gt;那么实现方式就确定了 —— 只要控制原生 cursor 的位置就行了.&lt;/p&gt;
+&lt;p&gt;但是! 但是! &lt;code&gt;HTMLTextAreaElement&lt;/code&gt; 只暴露了字符下标（&lt;code&gt;selectionStart&lt;/code&gt; / &lt;code&gt;selectionEnd&lt;/code&gt; / &lt;code&gt;selectionDirection&lt;/code&gt;）并没有获取光标位置的方法. 为了实现这个功能开发者需要&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;div // 记录文本和光标的位置, 字体、字号、行高、内边距、换行规则全都要 textarea 一模一样
+	textarea // 输入框, 用 `caret-color: transparent` 隐藏默认光标
+		div // 用于渲染光标的容器, 从最外层 div 中获取光标的位置&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;实现原型&quot;&gt;实现原型&lt;/h2&gt;
+&lt;p&gt;照这个思路写出来大概就几十行代码，原型如下&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://stackblitz.com/edit/d2g4tfvr-q8gc8epn?embed=1&amp;amp;view=preview&amp;amp;hideNavigation=1&amp;amp;hidedevtools=1&amp;amp;hideExplorer=1&amp;amp;showSidebar=0&amp;amp;theme=light&quot;&gt;https://stackblitz.com/edit/d2g4tfvr-q8gc8epn?embed=1&amp;amp;view=preview&amp;amp;hideNavigation=1&amp;amp;hidedevtools=1&amp;amp;hideExplorer=1&amp;amp;showSidebar=0&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2025年02月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2025-02/</link><guid isPermaLink="false">432d8046-837b-817d-8004-c38c64e614b8</guid><description>2025 年 2 月开发随笔，记录 Vite 打包后无关 chunk hash 级联变动排查、input type=&quot;number&quot; 的默认行为边界，以及几个实用的 Chrome DevTools 技巧。</description><pubDate>Tue, 25 Feb 2025 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;vite-打包-hash-排查&quot;&gt;Vite 打包 Hash 排查&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [Vite, Rollup]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;两次 &lt;code&gt;vite build&lt;/code&gt; 产物，只动了一个边缘的工具文件，入口 &lt;code&gt;index-xxxx.js&lt;/code&gt; 连带几个没改过的 chunk，文件名 hash 全变了。&lt;/p&gt;
+&lt;p&gt;Vite 底层用的是 Rollup，打出来的模块直接拿带 hash 的文件名互相导入：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;// index-B9a1c2.js
+import { formatPrice } from &amp;#39;./price-A1b2c3.js&amp;#39;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;改 &lt;code&gt;price.ts&lt;/code&gt; 里的一个字符，&lt;code&gt;price&lt;/code&gt; 文件名就从 &lt;code&gt;price-A1b2c3.js&lt;/code&gt; 变成 &lt;code&gt;price-D4e5f6.js&lt;/code&gt;。引用它的 &lt;code&gt;index.js&lt;/code&gt; 里 &lt;code&gt;import&lt;/code&gt; 路径跟着变，内容一变，hash 就重新算一遍。上游要是还有别的文件引了它，或者 Vite 注入的预加载表（&lt;code&gt;__vite__mapDeps&lt;/code&gt;）里记了这些文件名，hash 变动就会顺着依赖图一路往上传。&lt;/p&gt;
+&lt;p&gt;搜了下，Vite 仓库早就有对应的 Issue（&lt;a href=&quot;https://github.com/vitejs/vite/issues/6773&quot;&gt;#6773&lt;/a&gt;），一般叫级联 hash 失效。肯定不可能因为这个换打包工具，正确的解决方案是把体积大、不太变的公共依赖用 &lt;code&gt;build.rollupOptions.output.manualChunks&lt;/code&gt; 单独拆出来，直接固定名称。&lt;/p&gt;
+&lt;h2 id=&quot;为什么金额和验证码别用-input-typenumber&quot;&gt;为什么金额和验证码别用 &lt;code&gt;&amp;lt;input type=&amp;quot;number&amp;quot;&amp;gt;&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [HTML, 表单]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写金额和验证码表单时，直接用 &lt;code&gt;&amp;lt;input type=&amp;quot;number&amp;quot;&amp;gt;&lt;/code&gt; 坑还挺多的：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;光标还在框里时滚动页面，页面没滚动，反倒是输入框里的数跟着变化了，没留意就直接提交错数。&lt;/li&gt;&lt;li&gt;框里照样能敲进 &lt;code&gt;e&lt;/code&gt;、&lt;code&gt;E&lt;/code&gt; 和正负号（因为规范支持科学计数法，比如 &lt;code&gt;1e5&lt;/code&gt;），可业务表单根本用不着。&lt;/li&gt;&lt;li&gt;有些 iOS 版本下 &lt;code&gt;type=&amp;quot;number&amp;quot;&lt;/code&gt; 弹出来的键盘只有整数，连小数点都不带。&lt;/li&gt;&lt;li&gt;输手机号、验证码这类纯数字编号时，浏览器会把前面的 &lt;code&gt;0&lt;/code&gt; 抹掉，超过安全整数范围的长数字还会丢精度。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;英国政府设计系统团队 2020 年专门写过一篇&lt;a href=&quot;https://technology.blog.gov.uk/2020/02/24/why-the-gov-uk-design-system-team-changed-the-input-type-for-numbers/&quot;&gt;文章&lt;/a&gt;，解释为什么把数字输入退回成了 &lt;code&gt;type=&amp;quot;text&amp;quot;&lt;/code&gt;。现在碰到金额或验证码，我一般直接用 &lt;code&gt;type=&amp;quot;text&amp;quot;&lt;/code&gt; 配 &lt;code&gt;inputmode&lt;/code&gt; 唤起数字键盘，允许输什么自己拿校验函数控：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;!-- 金额 / 小数输入 --&amp;gt;
+&amp;lt;input type=&amp;quot;text&amp;quot; inputmode=&amp;quot;decimal&amp;quot; autocomplete=&amp;quot;off&amp;quot; /&amp;gt;
+
+&amp;lt;!-- 验证码 / 纯数字编号 --&amp;gt;
+&amp;lt;input type=&amp;quot;text&amp;quot; inputmode=&amp;quot;numeric&amp;quot; pattern=&amp;quot;[0-9]*&amp;quot; /&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;chrome-devtools-几个小功能&quot;&gt;Chrome DevTools 几个小功能&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [Chrome, 调试]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;ul&gt;&lt;li&gt;&lt;code&gt;Emulate a focused page&lt;/code&gt;：调下拉菜单或者日期选择器这种一失焦就收起的浮层，以前要在 Console 输入 &lt;code&gt;setTimeout(() =&amp;gt; { debugger }, 3000)&lt;/code&gt;。其实在 Elements → Styles 里点 &lt;code&gt;:hov&lt;/code&gt;，勾上 &lt;code&gt;Emulate a focused page&lt;/code&gt;（Rendering 面板里也有），鼠标失焦点 DevTools 时浮层也不会消失。&lt;/li&gt;&lt;li&gt;Network 本地覆写（&lt;code&gt;Override content&lt;/code&gt; / &lt;code&gt;Override headers&lt;/code&gt;）：临时想测接口返回异常字段或者改个 CORS 头，不用专门开代理，Network 面板右键请求直接覆写，授权个本地目录就能改，刷新依然走本地文件。&lt;/li&gt;&lt;li&gt;Logpoint：看第三方库或压缩代码里的变量值，不想改源码触发热重载，在 Sources 行号上右键选 &lt;code&gt;Add logpoint&lt;/code&gt; 写表达式，跑到这行只打日志，不暂停执行。&lt;/li&gt;&lt;li&gt;&lt;code&gt;Show Changes&lt;/code&gt;：在 Styles 里连着调了一堆边距和色值忘了改过哪几处，用 &lt;code&gt;Cmd/Ctrl + Shift + P&lt;/code&gt; 搜 &lt;code&gt;Show Changes&lt;/code&gt; 可以直接看 diff 并复制改过的 CSS。&lt;/li&gt;&lt;li&gt;&lt;code&gt;Capture node screenshot&lt;/code&gt;：Elements 里右键选中节点直接导原尺寸 PNG，超出屏幕高度的长容器也能整张截下来。&lt;/li&gt;&lt;/ul&gt;</content:encoded><category>Coding</category></item><item><title>2025年01月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2025-01/</link><guid isPermaLink="false">436d8046-837b-81c7-b31f-e847cb503381</guid><description>2025 年 1 月开发随笔，记录用 AbortSignal.timeout 与 AbortSignal.any 合并超时和取消、Safari 中文输入法 isComposing 失效排查，以及 Nuxt 3 的 SSR 上下文污染与水合异常。</description><pubDate>Thu, 23 Jan 2025 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;🎉 新年快乐 🎉&lt;/p&gt;
+&lt;h2 id=&quot;用-abortsignaltimeout-和-abortsignalany-合并请求超时与手动取消&quot;&gt;用 &lt;code&gt;AbortSignal.timeout()&lt;/code&gt; 和 &lt;code&gt;AbortSignal.any()&lt;/code&gt; 合并请求超时与手动取消&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript, Web API]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;以前给 &lt;code&gt;fetch&lt;/code&gt; 同时加超时和手动取消，得自己配 &lt;code&gt;AbortController&lt;/code&gt; 和 &lt;code&gt;setTimeout&lt;/code&gt;，还要在 &lt;code&gt;finally&lt;/code&gt; 里清定时器。现在直接用 &lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal/timeout_static&quot;&gt;&lt;code&gt;AbortSignal.timeout()&lt;/code&gt;&lt;/a&gt; 和 &lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal/any_static&quot;&gt;&lt;code&gt;AbortSignal.any()&lt;/code&gt;&lt;/a&gt; 合并就行：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const controller = new AbortController()
+
+try {
+  const res = await fetch(&amp;#39;/api/search&amp;#39;, {
+    signal: AbortSignal.any([
+      controller.signal,
+      AbortSignal.timeout(5000),
+    ]),
+  })
+  const data = await res.json()
+} catch (err) {
+  if (controller.signal.aborted) {
+    // 主动取消，直接忽略
+    return
+  }
+  if (err instanceof DOMException &amp;amp;&amp;amp; err.name === &amp;#39;TimeoutError&amp;#39;) {
+    // 请求超时，提示重试
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;任意一个信号触发都会中断请求，按规范超时抛 &lt;code&gt;TimeoutError&lt;/code&gt;，手动 &lt;code&gt;abort()&lt;/code&gt; 抛 &lt;code&gt;AbortError&lt;/code&gt;。先判一层 &lt;code&gt;controller.signal.aborted&lt;/code&gt; 是为了兼容早期 Chromium（超时也抛 &lt;code&gt;AbortError&lt;/code&gt;）。&lt;code&gt;AbortSignal.any()&lt;/code&gt; 去年主流浏览器才全部支持，要兼容旧版 Safari 或 WebView 还是得手写转发。&lt;/p&gt;
+&lt;h2 id=&quot;中文输入法按回车误提交iscomposing-在-safari-上不生效&quot;&gt;中文输入法按回车误提交：&lt;code&gt;isComposing&lt;/code&gt; 在 Safari 上不生效&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript, Safari]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;聊天框监听 &lt;code&gt;Enter&lt;/code&gt; 发送时，中文输入法按回车把拼音上屏容易直接误发。加上 &lt;code&gt;e.isComposing&lt;/code&gt; 后 Chrome 和 Firefox 正常了，但是 macOS Safari 照样触发。&lt;/p&gt;
+&lt;p&gt;这是 Safari 的事件顺序 bug（&lt;a href=&quot;https://bugs.webkit.org/show_bug.cgi?id=165004&quot;&gt;WebKit Bug #165004&lt;/a&gt;）。按规范拼写确认会先发 &lt;code&gt;keydown&lt;/code&gt;（&lt;code&gt;isComposing: true&lt;/code&gt;）再发 &lt;code&gt;compositionend&lt;/code&gt;，Safari 反过来先发 &lt;code&gt;compositionend&lt;/code&gt;，到 &lt;code&gt;keydown&lt;/code&gt; 时 &lt;code&gt;isComposing&lt;/code&gt; 已经变回 &lt;code&gt;false&lt;/code&gt;。虽然 &lt;code&gt;keyCode&lt;/code&gt; 废弃了，目前最稳的兼容写法还是补一层 &lt;code&gt;e.keyCode === 229&lt;/code&gt;：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;input.addEventListener(&amp;#39;keydown&amp;#39;, (e) =&amp;gt; {
+  if (e.isComposing || e.keyCode === 229) return
+
+  if (e.key === &amp;#39;Enter&amp;#39; &amp;amp;&amp;amp; !e.shiftKey) {
+    e.preventDefault()
+    submit()
+  }
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;如果 ESLint 禁了 &lt;code&gt;keyCode&lt;/code&gt;，可以在 &lt;code&gt;compositionstart&lt;/code&gt; / &lt;code&gt;compositionend&lt;/code&gt; 里自己记标志位，并在 &lt;code&gt;compositionend&lt;/code&gt; 用 &lt;code&gt;setTimeout(..., 0)&lt;/code&gt; 延迟复位，避免后续触发 &lt;code&gt;keydown&lt;/code&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;nuxt-3-的-ssr-上下文污染与水合异常&quot;&gt;Nuxt 3 的 SSR 上下文污染与水合异常&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [Nuxt, Vue, Web3]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;Nuxt 3 接钱包状态时，服务端没有 &lt;code&gt;window.ethereum&lt;/code&gt; 也读不到 &lt;code&gt;localStorage&lt;/code&gt;，SSR 只能渲染成未连接。到了浏览器如果 SDK 同步恢复了上次的连接地址，首帧直接变成 &lt;code&gt;0x...&lt;/code&gt;，控制台就会报 &lt;code&gt;Hydration mismatch&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;按 &lt;a href=&quot;https://wagmi.sh/vue/guides/ssr&quot;&gt;&lt;code&gt;@wagmi/vue&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://wagmi.sh/vue/guides/ssr&quot;&gt; 的 SSR 文档&lt;/a&gt;开了 &lt;code&gt;ssr: true&lt;/code&gt;、改用 &lt;code&gt;cookieStorage&lt;/code&gt;，在插件里把请求头 Cookie 转成 &lt;code&gt;initialState&lt;/code&gt; 传给 &lt;code&gt;WagmiPlugin&lt;/code&gt;，双端确实能同步状态。&lt;/p&gt;
+&lt;p&gt;但是新的问题又出来了：如果照官方文档把 &lt;code&gt;createConfig()&lt;/code&gt; 直接写在文件最外层导出，浏览器里一人一个标签页没问题，放到服务端就会出事。这个文件在 Node 启动后只会加载一次，所有用户进页面用的都是&lt;strong&gt;同一个 &lt;/strong&gt;&lt;code&gt;&lt;strong&gt;config&lt;/strong&gt;&lt;/code&gt;&lt;strong&gt; 对象&lt;/strong&gt;：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// config/wagmi.ts（错误写法：服务端所有用户共用这一个 config）
+export const config = createConfig({
+  chains: [mainnet],
+  ssr: true,
+  storage: createStorage({ storage: cookieStorage }),
+  transports: { [mainnet.id]: http() },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;翻 &lt;a href=&quot;https://github.com/wevm/wagmi/blob/32fcb4a31dde6b0206961d8ffe9c651f8a459c67/packages/core/src/hydrate.ts&quot;&gt;&lt;code&gt;@wagmi/core&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://github.com/wevm/wagmi/blob/32fcb4a31dde6b0206961d8ffe9c651f8a459c67/packages/core/src/hydrate.ts&quot;&gt; 的 &lt;/a&gt;&lt;a href=&quot;https://github.com/wevm/wagmi/blob/32fcb4a31dde6b0206961d8ffe9c651f8a459c67/packages/core/src/hydrate.ts&quot;&gt;&lt;code&gt;hydrate.ts&lt;/code&gt;&lt;/a&gt; 可以看到，传入 &lt;code&gt;initialState&lt;/code&gt; 后它会直接调用 &lt;code&gt;config.setState()&lt;/code&gt;，把 Cookie 里的钱包地址写进 &lt;code&gt;config&lt;/code&gt; 内部保存。&lt;/p&gt;
+&lt;p&gt;结果就是用户 A 访问完，他的地址还留在这个共用的 &lt;code&gt;config&lt;/code&gt; 里。紧接着没连钱包的用户 B 进来，服务端直接把 A 的地址渲染进了 B 的页面，到了浏览器一水合又会报错。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/436d8046-837b-802b-b4eb-e51001e336ad.BO0-p8vo.webp&quot; alt=&quot;&quot; width=&quot;1929&quot; height=&quot;1084&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;另外 &lt;a href=&quot;https://github.com/wevm/wagmi/blob/32fcb4a31dde6b0206961d8ffe9c651f8a459c67/packages/vue/src/plugin.ts&quot;&gt;&lt;code&gt;@wagmi/vue&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://github.com/wevm/wagmi/blob/32fcb4a31dde6b0206961d8ffe9c651f8a459c67/packages/vue/src/plugin.ts&quot;&gt; 的 &lt;/a&gt;&lt;a href=&quot;https://github.com/wevm/wagmi/blob/32fcb4a31dde6b0206961d8ffe9c651f8a459c67/packages/vue/src/plugin.ts&quot;&gt;&lt;code&gt;plugin.ts&lt;/code&gt;&lt;/a&gt; 里还留着一条 &lt;code&gt;// TODO: check this works in SSR env.&lt;/code&gt;，插件在服务端照样会直接执行 &lt;code&gt;onMount()&lt;/code&gt;，并没有跳过重连逻辑。&lt;/p&gt;
+&lt;p&gt;顶栏钱包按钮一般不需要 SEO，最省事的做法是把 &lt;code&gt;WagmiPlugin&lt;/code&gt; 挪到 &lt;code&gt;plugins/wagmi.client.ts&lt;/code&gt; 只在浏览器跑，模板里用 &lt;code&gt;&amp;lt;ClientOnly&amp;gt;&lt;/code&gt; 占个位。如果真要靠 Cookie 在服务端直出已连接状态，就别在文件最外层直接导出 &lt;code&gt;config&lt;/code&gt;，把它包成一个函数放进 &lt;code&gt;defineNuxtPlugin()&lt;/code&gt; 里调用。&lt;/p&gt;
+&lt;p&gt;Nuxt 每收到一个新请求都会重跑插件，每个用户各建一份新的 &lt;code&gt;config&lt;/code&gt;，就不会互相串数据了：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// plugins/wagmi.ts
+export default defineNuxtPlugin((nuxtApp) =&amp;gt; {
+  const config = createWagmiConfig()
+  const cookie = import.meta.server
+    ? useRequestHeaders([&amp;#39;cookie&amp;#39;]).cookie
+    : document.cookie
+
+  nuxtApp.vueApp.use(WagmiPlugin, {
+    config,
+    initialState: cookieToInitialState(config, cookie),
+  })
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;</content:encoded><category>Coding</category></item><item><title>2024年10月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2024-10/</link><guid isPermaLink="false">432d8046-837b-8149-82e1-e16faa22f154</guid><description>2024 年 10 月开发随笔，记录 position: sticky 失效与 overflow: clip 的区别、移动端 100vh 与 dvh/svh 取舍、URLSearchParams 解析加号变空格，以及 Debounce 的词源。</description><pubDate>Mon, 28 Oct 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;position-sticky-失效排查改用-overflow-clip&quot;&gt;&lt;code&gt;position: sticky&lt;/code&gt; 失效排查，改用 &lt;code&gt;overflow: clip&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [CSS]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;给详情页的侧边目录加了 &lt;code&gt;position: sticky; top: 24px;&lt;/code&gt;，滚页面时目录还是跟着跑上去了。先排除了漏写 &lt;code&gt;top&lt;/code&gt; 和父容器高度不够，往外层 DOM 派差查，发现最外层元素上声明了 &lt;code&gt;overflow-x: hidden&lt;/code&gt;（之前为了防移动端卡片撑出横向滚动条加的）。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;overflow: hidden&lt;/code&gt; 虽然不显示滚动条，但它本身还是个滚动容器，JS 照样能改它的 &lt;code&gt;scrollTop&lt;/code&gt;。CSS 规定 &lt;code&gt;sticky&lt;/code&gt; 只认最近的滚动容器，结果页面实际是在 &lt;code&gt;window&lt;/code&gt; 上滚的，吸顶自然就失效了。&lt;/p&gt;
+&lt;p&gt;只是想裁掉溢出、不需要脚本去滚它的话，换成 &lt;code&gt;overflow-x: clip&lt;/code&gt; 就不会创建滚动容器：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.page-shell {
+  overflow-x: clip;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;现在主流浏览器基本都支持 &lt;code&gt;overflow: clip&lt;/code&gt; 了。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/432d8046-837b-803b-be1b-d12e2b2c41f8.RUnsWIWs.webp&quot; alt=&quot;&quot; width=&quot;1920&quot; height=&quot;1050&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;移动端-100vh-遮住底部按钮改用-100svh&quot;&gt;移动端 &lt;code&gt;100vh&lt;/code&gt; 遮住底部按钮，改用 &lt;code&gt;100svh&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [CSS, Safari]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写移动端 H5 全屏页时图省事写了 &lt;code&gt;height: 100vh&lt;/code&gt;，桌面模拟器里没问题，但是一上 iPhone Safari 真机，底部的确认按钮直接被工具栏盖住一半。移动端浏览器算 &lt;code&gt;100vh&lt;/code&gt; 是按工具栏收起后的最大高度来的，刚进页面时工具栏还展开着，实际能看到的高度比 &lt;code&gt;100vh&lt;/code&gt; 矮了一截。&lt;/p&gt;
+&lt;p&gt;后来知道新出了 &lt;code&gt;svh&lt;/code&gt;（工具栏展开时的最小视口高度）、&lt;code&gt;lvh&lt;/code&gt;（工具栏收起后的最大高度）和 &lt;code&gt;dvh&lt;/code&gt;（随工具栏实时变化的动态高度）。一开始图省事把 &lt;code&gt;100vh&lt;/code&gt; 全换成了 &lt;code&gt;100dvh&lt;/code&gt;，结果真机上下滑时地址栏一伸缩，容器高度跟着实时重排，首屏背景和底部按钮一直在晃。&lt;/p&gt;
+&lt;p&gt;只是想让首屏打开时完整露出底部按钮，用 &lt;code&gt;min-height: 100svh&lt;/code&gt; 就行，&lt;code&gt;dvh&lt;/code&gt; 更适合聊天页或者编辑器这种锁死整屏、内部滚动的页面。前面多写一行 &lt;code&gt;100vh&lt;/code&gt; 给老浏览器兜底：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.hero-screen {
+  min-height: 100vh;
+  min-height: 100svh;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;urlsearchparams-把-url-里的-号解析成了空格&quot;&gt;&lt;code&gt;URLSearchParams&lt;/code&gt; 把 URL 里的 &lt;code&gt;+&lt;/code&gt; 号解析成了空格&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript, Web API]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;对接一个回调链接时签名校验怎么都过不了，把前端解析出来的参数打印到日志后发现，原本 Base64 里的 &lt;code&gt;+&lt;/code&gt; 全变成空格了：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const params = new URLSearchParams(&amp;#39;?token=abc+def&amp;amp;tz=+08:00&amp;#39;)
+
+params.get(&amp;#39;token&amp;#39;) // &amp;#39;abc def&amp;#39;
+params.get(&amp;#39;tz&amp;#39;)    // &amp;#39; 08:00&amp;#39;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;URLSearchParams&lt;/code&gt; 按 HTML 表单的 &lt;code&gt;application/x-www-form-urlencoded&lt;/code&gt; 规则解析，&lt;code&gt;+&lt;/code&gt; 会被当成空格。&lt;/p&gt;
+&lt;p&gt;上游要是直接把没转义的 &lt;code&gt;+&lt;/code&gt; 拼进 query，读出来就全变空格了。&lt;code&gt;encodeURIComponent&lt;/code&gt; 不一样，它会把 &lt;code&gt;+&lt;/code&gt; 编成 &lt;code&gt;%2B&lt;/code&gt;、空格编成 &lt;code&gt;%20&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;拼链接的时候统一走 &lt;code&gt;new URLSearchParams(obj).toString()&lt;/code&gt;，或者手动拼接时给每个值调一遍 &lt;code&gt;encodeURIComponent&lt;/code&gt;，两边才能保持一致。&lt;/p&gt;
+&lt;h2 id=&quot;debounce-为什么叫防抖&quot;&gt;&lt;code&gt;Debounce&lt;/code&gt; 为什么叫「防抖」&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [英语, 术语]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写前端天天用 &lt;code&gt;debounce&lt;/code&gt;（防抖）和 &lt;code&gt;throttle&lt;/code&gt;（节流）。&lt;code&gt;throttle&lt;/code&gt; 本身就是节流阀，字面很好理解，但 &lt;code&gt;debounce&lt;/code&gt; 里的 &lt;code&gt;bounce&lt;/code&gt; 明明是弹跳，之前一直没细想过它怎么翻成了「防抖」。&lt;/p&gt;
+&lt;p&gt;查了下词源，原来是从硬件电路借过来的词。按下机械开关的那一瞬间，里面的金属弹片不会一下子贴紧，会在几毫秒内反复弹跳通断好几次（contact bounce），单片机直接读电平就会把按一下当成连按好几次。硬件上靠 RC 滤波电路，或者固件里等电平稳住几十毫秒再算有效触发，滤掉这阵弹片抖动就叫 &lt;strong&gt;debounce&lt;/strong&gt;，放到前端防高频触发里意思一下子就通了。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>Nuxt 3 + Nitro 缓存不生效排查记录</title><link>https://monchilin.github.io/posts/nuxt3-nitro-cache/</link><guid isPermaLink="false">436d8046-837b-8174-9280-ca07671a6ce9</guid><description>梳理海外 SSR 站点的两层缓存实践，覆盖 Cloudflare CDN 缓存规则、SWR 响应头冲突、Set-Cookie 与推广参数细节，以及 Nitro 服务端缓存 Key 与并发处理。</description><pubDate>Sat, 17 Aug 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;项目背景&quot;&gt;项目背景&lt;/h2&gt;
+&lt;p&gt;如果 Nuxt 项目采用 SSR，服务器又只部署在新加坡，那么美国用户每次打开商品详情页，都得跨洲请求一次源站，等服务端渲染完再拿到 HTML。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;美国用户 → 新加坡服务器 → SSR 渲染 → 返回 HTML&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;对于商品详情这类公开内容，不同用户看到的页面基本一致，没必要每次都重新渲染。接入 Cloudflare CDN 后，可以把生成好的 HTML 缓存在离用户更近的节点上：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;美国用户 → 美国 Cloudflare 节点 → 直接返回缓存&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;cloudflare-cdn-缓存&quot;&gt;Cloudflare CDN 缓存&lt;/h2&gt;
+&lt;h3 id=&quot;一哪些资源需要缓存&quot;&gt;一、哪些资源需要缓存？&lt;/h3&gt;
+&lt;p&gt;Nuxt 项目里的资源大致可以分成四类：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;资源&lt;/th&gt;&lt;th&gt;例子&lt;/th&gt;&lt;th&gt;缓存策略&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;打包后的静态资源&lt;/td&gt;&lt;td&gt;JS、CSS&lt;/td&gt;&lt;td&gt;长期缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;普通静态文件&lt;/td&gt;&lt;td&gt;&lt;code&gt;favicon.ico&lt;/code&gt;、&lt;code&gt;robots.txt&lt;/code&gt;、&lt;code&gt;logo.png&lt;/code&gt;&lt;/td&gt;&lt;td&gt;按更新频率缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;公开页面和接口&lt;/td&gt;&lt;td&gt;商品详情页、公开商品接口&lt;/td&gt;&lt;td&gt;短期缓存、SWR&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;用户私有页面和接口&lt;/td&gt;&lt;td&gt;购物车、订单、个人中心&lt;/td&gt;&lt;td&gt;禁止公共缓存&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h4 id=&quot;1-打包后的-js-和-css&quot;&gt;1. 打包后的 JS 和 CSS&lt;/h4&gt;
+&lt;p&gt;Nuxt 打包出来的 JS 和 CSS 文件名自带内容哈希，比如 &lt;code&gt;/_nuxt/index.a8f2c1.js&lt;/code&gt;、&lt;code&gt;/_nuxt/product.b7e3d2.css&lt;/code&gt;。常规生产部署中，Nuxt 默认会给这类资源带上：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Cache-Control: public, max-age=31536000, immutable&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这类带内容哈希的文件可以放心做长缓存，内容变了，文件名也会变。Nuxt 默认已经处理好了，一般不用额外配置。&lt;/p&gt;
+&lt;h4 id=&quot;2-public-目录里的文件&quot;&gt;2. &lt;code&gt;public/&lt;/code&gt; 目录里的文件&lt;/h4&gt;
+&lt;p&gt;&lt;code&gt;public/favicon.ico&lt;/code&gt;、&lt;code&gt;public/robots.txt&lt;/code&gt;、&lt;code&gt;public/logo.png&lt;/code&gt; 不经过构建打包，访问路径是固定的（&lt;code&gt;/favicon.ico&lt;/code&gt;、&lt;code&gt;/robots.txt&lt;/code&gt;、&lt;code&gt;/logo.png&lt;/code&gt;）。如果修改了 &lt;code&gt;logo.png&lt;/code&gt;，路径没变但内容变了，之前配了一年缓存的话，用户很长时间内看到的还是旧图。&lt;/p&gt;
+&lt;p&gt;这类文件按实际更新频率单独配缓存时间更稳妥（Cloudflare 默认会按后缀缓 &lt;code&gt;.ico&lt;/code&gt;、&lt;code&gt;.png&lt;/code&gt;，不缓 &lt;code&gt;.txt&lt;/code&gt;，显式配好更好控制）：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;export default defineNuxtConfig({
+  routeRules: {
+    &amp;#39;/favicon.ico&amp;#39;: {
+      headers: {
+        &amp;#39;cache-control&amp;#39;: &amp;#39;public, max-age=86400&amp;#39;,
+      },
+    },
+    &amp;#39;/robots.txt&amp;#39;: {
+      headers: {
+        &amp;#39;cache-control&amp;#39;: &amp;#39;public, max-age=3600&amp;#39;,
+      },
+    },
+  },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这里让网站图标缓一天，&lt;code&gt;robots.txt&lt;/code&gt; 缓一小时。&lt;/p&gt;
+&lt;h4 id=&quot;3-html-页面和接口&quot;&gt;3. HTML 页面和接口&lt;/h4&gt;
+&lt;p&gt;HTML 和 API 需要根据内容分别设置缓存策略，例如：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;/products/42
+/account/profile
+/api/products/42
+/api/user/cart&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;商品详情属于公开数据，可以让多个用户共享缓存；个人中心和购物车属于用户私有数据，绝不能进公共缓存，否则会把一个人的信息缓给别人。在 &lt;code&gt;nuxt.config.ts&lt;/code&gt; 里可以用 &lt;code&gt;routeRules&lt;/code&gt; 把两类路径分开：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// nuxt.config.ts
+export default defineNuxtConfig({
+  routeRules: {
+    // 公开商品页
+    &amp;#39;/products/**&amp;#39;: {
+      cache: {
+        swr: true,
+        maxAge: 300,
+        staleMaxAge: 600,
+      },
+    },
+
+    // 个人中心
+    &amp;#39;/account/**&amp;#39;: {
+      cache: false,
+      headers: {
+        &amp;#39;cache-control&amp;#39;: &amp;#39;private, no-store&amp;#39;,
+      },
+    },
+
+    // 用户私有接口
+    &amp;#39;/api/user/**&amp;#39;: {
+      cache: false,
+      headers: {
+        &amp;#39;cache-control&amp;#39;: &amp;#39;private, no-store&amp;#39;,
+      },
+    },
+  },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;注意，这里的 &lt;code&gt;cache&lt;/code&gt; 选项首先控制的是 Nitro 自己的服务端缓存，并不代表 Cloudflare 就会自动缓存这些页面。&lt;/p&gt;
+&lt;h3 id=&quot;二为什么-cloudflare-默认不缓-html&quot;&gt;二、为什么 Cloudflare 默认不缓 HTML？&lt;/h3&gt;
+&lt;p&gt;配完 Nuxt 打开商品详情页，响应头里已经能看到：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Cache-Control: s-maxage=300, stale-while-revalidate=600&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;但在浏览器开发者工具里看 Cloudflare 返回的状态，无论刷多少次都是：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;CF-Cache-Status: DYNAMIC&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这是因为 &lt;a href=&quot;https://developers.cloudflare.com/cache/concepts/default-cache-behavior/&quot;&gt;Cloudflare 默认不缓存 HTML 和 JSON 响应&lt;/a&gt;。它默认按 URL 文件后缀决定是否缓存：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;请求路径&lt;/th&gt;&lt;th&gt;默认是否属于可缓存类型&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/app.js&lt;/code&gt;&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/style.css&lt;/code&gt;&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/logo.png&lt;/code&gt;&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/index.html&lt;/code&gt;&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/products/42&lt;/code&gt;&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/api/products/42&lt;/code&gt;&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;所以光在 Nuxt 里设置 Cache-Control 还不够，还得在 Cloudflare 里配置 Cache Rules，将公开页面设为 Eligible for cache。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/436d8046-837b-8187-8cb1-f2b047f8118d.DYiAse0s.webp&quot; alt=&quot;&quot; width=&quot;1370&quot; height=&quot;1365&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h4 id=&quot;解决办法配置-cache-rules&quot;&gt;解决办法：配置 Cache Rules&lt;/h4&gt;
+&lt;p&gt;打开 Cloudflare 控制台进入 &lt;code&gt;Caching → Cache Rules → Create rule&lt;/code&gt;（或通过 Terraform 配置），建一条规则只放行公开商品路径，例如匹配 &lt;code&gt;/products/*&lt;/code&gt;：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;配置项&lt;/th&gt;&lt;th&gt;设置&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cache eligibility&lt;/td&gt;&lt;td&gt;Eligible for cache&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Edge TTL&lt;/td&gt;&lt;td&gt;遵循源服务器响应头&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Browser TTL&lt;/td&gt;&lt;td&gt;Respect origin&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;同时排除携带登录 Cookie 或 &lt;code&gt;Authorization&lt;/code&gt; 头的请求，确保账号、购物车、订单等私有路径不参与公共缓存。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/436d8046-837b-80e0-9c27-efd2ebb978fb.mv-w0zkf.webp&quot; alt=&quot;&quot; width=&quot;1200&quot; height=&quot;696&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;配好之后，首次访问 &lt;code&gt;/products/42&lt;/code&gt; 会看到 &lt;code&gt;CF-Cache-Status: MISS&lt;/code&gt;（边缘没有缓存，回源拉取并写入），再次访问变成 &lt;code&gt;CF-Cache-Status: HIT&lt;/code&gt;（直接由边缘节点返回）。&lt;/p&gt;
+&lt;h3 id=&quot;三为什么开启了-swrcloudflare-却没生效&quot;&gt;三、为什么开启了 SWR，Cloudflare 却没生效？&lt;/h3&gt;
+&lt;p&gt;现在 Cloudflare 已经能缓 HTML 了，但缓存过期时用户仍然可能需要等待回源，这时候就需要 SWR（&lt;code&gt;stale-while-revalidate&lt;/code&gt;）。&lt;/p&gt;
+&lt;h4 id=&quot;1-swr-想解决什么问题&quot;&gt;1. SWR 想解决什么问题？&lt;/h4&gt;
+&lt;p&gt;如果美国用户访问新加坡源站从回源到 SSR 渲染需要 1～2 秒，没有 SWR 时缓存一旦过期，撞上过期的用户就要干等源站算完才能看到页面。但商品介绍不需要秒级实时，完全可以先展示上一版旧页面，同时在后台把新页面拉回来。&lt;/p&gt;
+&lt;p&gt;以标准响应头为例：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Cache-Control: max-age=300, stale-while-revalidate=600&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;含义很直接：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;前 300 秒直接命中缓存返回。&lt;/li&gt;&lt;li&gt;300 秒过期后，只要旧缓存还在且未超过 600 秒宽限期，可以先返回旧缓存，同时后台回源刷新。&lt;/li&gt;&lt;li&gt;后台一更新完成，后续请求就立刻切回新的缓存（600 秒是旧缓存的兜底上限，不是等 600 秒才刷新）。&lt;/li&gt;&lt;/ul&gt;
+&lt;h4 id=&quot;2-nuxt-开了-swr为什么-cloudflare-不认&quot;&gt;2. Nuxt 开了 SWR，为什么 Cloudflare 不认？&lt;/h4&gt;
+&lt;p&gt;前面在 &lt;code&gt;routeRules&lt;/code&gt; 里配了 &lt;code&gt;cache: { swr: true, maxAge: 300, staleMaxAge: 600 }&lt;/code&gt;，Nitro v2 底层（&lt;a href=&quot;https://github.com/unjs/nitro/blob/v2.9.7/src/runtime/cache.ts#L388-L403&quot;&gt;&lt;code&gt;cache.ts&lt;/code&gt;&lt;/a&gt;）组装 &lt;code&gt;Cache-Control&lt;/code&gt; 的逻辑如下：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const cacheControl = []
+if (opts.swr) {
+  if (opts.maxAge) {
+    cacheControl.push(`s-maxage=${opts.maxAge}`)
+  }
+  if (opts.staleMaxAge) {
+    cacheControl.push(`stale-while-revalidate=${opts.staleMaxAge}`)
+  } else {
+    // 不传 staleMaxAge 时，连秒数都不会拼
+    cacheControl.push(&amp;#39;stale-while-revalidate&amp;#39;)
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这里有两个坑：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;简写成 &lt;code&gt;swr: 300&lt;/code&gt;、漏传 &lt;code&gt;staleMaxAge&lt;/code&gt; 时，发出来的 &lt;code&gt;stale-while-revalidate&lt;/code&gt; 后面连秒数都没有，Cloudflare 会直接忽略。&lt;/li&gt;&lt;li&gt;就算配齐 &lt;code&gt;maxAge&lt;/code&gt; 和 &lt;code&gt;staleMaxAge&lt;/code&gt;，Nitro 发出来的响应头依然带着 &lt;code&gt;s-maxage=300&lt;/code&gt;：&lt;/li&gt;&lt;/ul&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Cache-Control: s-maxage=300, stale-while-revalidate=600&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;很多人以为 &lt;code&gt;s-maxage&lt;/code&gt; 只是单独给 CDN 设过期时间，但按 HTTP 规范和 &lt;a href=&quot;https://developers.cloudflare.com/cache/concepts/cache-control/&quot;&gt;Cloudflare Cache-Control 文档&lt;/a&gt;，它还隐含了一条要求——&lt;strong&gt;共享缓存过期后必须先回源验证，不能直接返回旧数据&lt;/strong&gt;：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;指令&lt;/th&gt;&lt;th&gt;对 Cloudflare 的要求&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;s-maxage=300&lt;/code&gt;&lt;/td&gt;&lt;td&gt;过期后先回源验证，再返回数据&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;stale-while-revalidate=600&lt;/code&gt;&lt;/td&gt;&lt;td&gt;过期后先返回旧数据，同时后台验证&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;问题就出在 Nitro 生成的 &lt;code&gt;s-maxage&lt;/code&gt; 上。Cloudflare 开启 Origin Cache Control 时，这个指令会导致 SWR 失效。结果缓存一过期，哪怕有并发请求同时进来也拿不到 &lt;code&gt;UPDATING&lt;/code&gt;，响应头清一色落回 &lt;code&gt;EXPIRED&lt;/code&gt; 或 &lt;code&gt;REVALIDATED&lt;/code&gt;（这不代表 Nitro 自己的服务端 SWR 失效，只是 Cloudflare 这一层没有按 SWR 处理）。&lt;/p&gt;
+&lt;h4 id=&quot;3-为什么不能直接把-s-maxage-换成-max-age&quot;&gt;3. 为什么不能直接把 &lt;code&gt;s-maxage&lt;/code&gt; 换成 &lt;code&gt;max-age&lt;/code&gt;？&lt;/h4&gt;
+&lt;p&gt;把响应头改成 &lt;code&gt;Cache-Control: public, max-age=300, stale-while-revalidate=600&lt;/code&gt; 确实能解开 Cloudflare 的冲突，但会引入新问题：&lt;code&gt;max-age&lt;/code&gt; 同时对浏览器生效。用户的浏览器也会把商品 HTML 死缓 300 秒，运营改完价格、清了 Cloudflare 缓存，用户不强刷看到的还是本地旧页面。&lt;/p&gt;
+&lt;p&gt;理想的分层是把浏览器和 CDN 拆开管：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;缓存位置&lt;/th&gt;&lt;th&gt;期望行为&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;浏览器&lt;/td&gt;&lt;td&gt;每次使用前重新验证&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cloudflare&lt;/td&gt;&lt;td&gt;缓存 300 秒，允许 SWR&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nitro&lt;/td&gt;&lt;td&gt;按业务需要决定是否缓存&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;四使用专门控制-cdn-的响应头&quot;&gt;四、使用专门控制 CDN 的响应头&lt;/h3&gt;
+&lt;p&gt;除了通用 &lt;code&gt;Cache-Control&lt;/code&gt;，Cloudflare 支持两个专门给 CDN 看的响应头（&lt;a href=&quot;https://developers.cloudflare.com/cache/concepts/cdn-cache-control/&quot;&gt;&lt;code&gt;CDN-Cache-Control&lt;/code&gt;&lt;/a&gt; 和 &lt;code&gt;Cloudflare-CDN-Cache-Control&lt;/code&gt;）：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;响应头&lt;/th&gt;&lt;th&gt;作用对象&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;Cache-Control&lt;/code&gt;&lt;/td&gt;&lt;td&gt;浏览器及共享缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CDN-Cache-Control&lt;/code&gt;&lt;/td&gt;&lt;td&gt;支持该标准的 CDN&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;Cloudflare-CDN-Cache-Control&lt;/code&gt;&lt;/td&gt;&lt;td&gt;仅 Cloudflare&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;如果只用 Cloudflare，可以让源站返回：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Cache-Control: public, max-age=0
+Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=600&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;浏览器只看 &lt;code&gt;Cache-Control&lt;/code&gt;（每次先重新验证）；Cloudflare 优先按 &lt;code&gt;Cloudflare-CDN-Cache-Control&lt;/code&gt; 缓存 300 秒并支持 SWR，且这个头里没有 &lt;code&gt;s-maxage&lt;/code&gt;、也不会转发给浏览器，两层互不干扰。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/436d8046-837b-817f-b56a-ec7def816c41.Cv2F-sUs.webp&quot; alt=&quot;&quot; width=&quot;1920&quot; height=&quot;880&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h4 id=&quot;在-nuxt-中怎么配置&quot;&gt;在 Nuxt 中怎么配置？&lt;/h4&gt;
+&lt;p&gt;如果只为了解决海外延迟、不需要 Nitro 自己再缓一层完整 HTML，直接把页面级 &lt;code&gt;cache&lt;/code&gt; 关掉、只输出响应头最干净：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;export default defineNuxtConfig({
+  routeRules: {
+    &amp;#39;/products/**&amp;#39;: {
+      cache: false,
+      headers: {
+        &amp;#39;cache-control&amp;#39;: &amp;#39;public, max-age=0&amp;#39;,
+        &amp;#39;Cloudflare-CDN-Cache-Control&amp;#39;:
+          &amp;#39;public, max-age=300, stale-while-revalidate=600&amp;#39;,
+      },
+    },
+  },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这样只有 Cloudflare 缓整份商品 HTML，Nuxt 收到回源请求时正常做 SSR，更新可控。&lt;/p&gt;
+&lt;p&gt;如果希望同时保留 Nitro 自己的页面 SWR，也可以在原有 &lt;code&gt;cache&lt;/code&gt; 配置上追加 &lt;code&gt;headers&lt;/code&gt;：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;export default defineNuxtConfig({
+  routeRules: {
+    &amp;#39;/products/**&amp;#39;: {
+      cache: {
+        swr: true,
+        maxAge: 300,
+        staleMaxAge: 600,
+      },
+      headers: {
+        &amp;#39;Cloudflare-CDN-Cache-Control&amp;#39;:
+          &amp;#39;public, max-age=300, stale-while-revalidate=600&amp;#39;,
+      },
+    },
+  },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;即使 Nitro 仍会把普通 &lt;code&gt;Cache-Control&lt;/code&gt; 写成 &lt;code&gt;s-maxage=300, stale-while-revalidate=600&lt;/code&gt;，Cloudflare 也会优先按 &lt;code&gt;Cloudflare-CDN-Cache-Control&lt;/code&gt; 处理。不过如果同时需要严格限制浏览器每次都重新验证，要留意普通 &lt;code&gt;Cache-Control&lt;/code&gt; 是否被 Nitro 覆写。&lt;/p&gt;
+&lt;h3 id=&quot;五为什么不建议一开始就使用两层-html-缓存&quot;&gt;五、为什么不建议一开始就使用两层 HTML 缓存？&lt;/h3&gt;
+&lt;p&gt;如果同时给 Cloudflare 和 Nitro 都开了 300 秒页面 SWR，链路变成 &lt;code&gt;浏览器 → Cloudflare 缓存 → Nitro 缓存 → SSR&lt;/code&gt;，很容易撞上「旧缓存套旧缓存」：&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;第 301 秒，Cloudflare 缓存过期，向 Nitro 请求更新。&lt;/li&gt;&lt;li&gt;此时 Nitro 里的缓存刚好也过期了，Nitro 按自己的 SWR 规则把旧 HTML 先吐给 Cloudflare，自己再在后台重渲染。&lt;/li&gt;&lt;li&gt;Cloudflare 把 Nitro 返回的这份旧 HTML 当成新版本，重新存上 300 秒。&lt;/li&gt;&lt;li&gt;随后 Nitro 自己完成了更新，但用户接下来几分钟从 Cloudflare 拿到的依然是旧页面。&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;更好维护的分工是让两层各管各的：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;浏览器
+  ↓
+Cloudflare：缓存完整 HTML
+  ↓
+Nuxt SSR：正常渲染页面
+  ↓
+Nitro：按需缓存公开 API 或函数结果
+  ↓
+后端服务 / 数据库&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;我的建议是先只让 Cloudflare 缓存 HTML，Nitro 按需缓存接口和函数结果。否则后面排查页面数据为什么没更新，还得同时检查两层缓存。&lt;/p&gt;
+&lt;h3 id=&quot;六验证缓存是否生效&quot;&gt;六、验证缓存是否生效&lt;/h3&gt;
+&lt;p&gt;配完之后，打开 Network 看一下实际的响应头。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/43ad8046-837b-80db-9ee9-f84cb2655423.xQluEppb.webp&quot; alt=&quot;&quot; width=&quot;771&quot; height=&quot;422&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;主要看这三个响应头：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;响应头或状态&lt;/th&gt;&lt;th&gt;含义&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;Cache-Control&lt;/code&gt;&lt;/td&gt;&lt;td&gt;普通 HTTP 缓存策略&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;Age&lt;/code&gt;&lt;/td&gt;&lt;td&gt;当前共享缓存已经存放的秒数&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: DYNAMIC&lt;/code&gt;&lt;/td&gt;&lt;td&gt;当前请求没进 Cloudflare 缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: MISS&lt;/code&gt;&lt;/td&gt;&lt;td&gt;边缘未命中，回源后写入缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: HIT&lt;/code&gt;&lt;/td&gt;&lt;td&gt;直接由边缘缓存返回&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: EXPIRED&lt;/code&gt;&lt;/td&gt;&lt;td&gt;缓存过期，回源拉取新版本&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: REVALIDATED&lt;/code&gt;&lt;/td&gt;&lt;td&gt;回源确认内容没变，继续用旧副本&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: UPDATING&lt;/code&gt;&lt;/td&gt;&lt;td&gt;后台刷新期间直接返回旧缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;CF-Cache-Status: BYPASS&lt;/code&gt;&lt;/td&gt;&lt;td&gt;被响应头或规则阻止缓存&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;调试时可以把有效期临时改短（比如 &lt;code&gt;Cloudflare-CDN-Cache-Control: public, max-age=10, stale-while-revalidate=30&lt;/code&gt;）方便连续测状态变化。注意两点：&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;Cloudflare 在 2026 年 2 月更新了 SWR 的实现。以前缓存过期后的第一个请求需要等待回源，现在第一个请求也可以直接拿到旧缓存，响应状态为 UPDATING。&lt;/li&gt;&lt;li&gt;&lt;code&gt;Cloudflare-CDN-Cache-Control&lt;/code&gt; 不会转发给浏览器，要确认源站有没有正确输出，需要直接请求源站检查。&lt;/li&gt;&lt;/ol&gt;
+&lt;h2 id=&quot;两个容易被忽略的缓存问题cookie-和-url-参数&quot;&gt;两个容易被忽略的缓存问题：Cookie 和 URL 参数&lt;/h2&gt;
+&lt;h3 id=&quot;一为什么公共缓存页面不能随便设置-cookie&quot;&gt;一、为什么公共缓存页面不能随便设置 Cookie？&lt;/h3&gt;
+&lt;p&gt;2015 年圣诞节，Steam 因为错误地缓存了登录用户的页面，导致部分玩家打开 Steam 后，看到了其他玩家的账户信息，包括购买记录、邮箱和账单地址。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/43ad8046-837b-8032-9f17-fcaa3a929998.D1aZgoM4.webp&quot; alt=&quot;&quot; width=&quot;1600&quot; height=&quot;900&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;大约 &lt;strong&gt;3.4&lt;/strong&gt; 万名用户的个人信息可能被其他用户看到。&lt;/p&gt;
+&lt;h4 id=&quot;回到我们的电商项目&quot;&gt;回到我们的电商项目&lt;/h4&gt;
+&lt;p&gt;假设商品详情页的 HTML 中包含两个部分：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;商品名称、价格、图片。&lt;/li&gt;&lt;li&gt;当前登录用户的昵称、购物车数量。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;第一部分所有用户都可以看到，第二部分则是用户私有的数据。&lt;/p&gt;
+&lt;p&gt;如果直接缓存整个 HTML，就可能导致其他用户看到前一个用户的昵称和购物车。&lt;/p&gt;
+&lt;p&gt;Cookie 也存在类似的问题。&lt;/p&gt;
+&lt;p&gt;假设服务器返回了一个响应头：&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;Set-Cookie: visitor_id=abc123&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;如果 CDN 将这个响应头也缓存下来，再返回给其他用户，那么多个用户就可能被设置成相同的访客 ID，造成身份识别或数据统计错误。&lt;/p&gt;
+&lt;p&gt;Cloudflare 为了避免这类问题，在开启 Eligible for cache 且没有强制覆盖 Edge TTL 时，遇到 Set-Cookie 会保留 Cookie，但不缓存响应。&lt;/p&gt;
+&lt;p&gt;结果就是：你明明配置了缓存，每次访问却都是 MISS，每次都需要请求源服务器。&lt;/p&gt;
+&lt;p&gt;如果你强制要求 Cloudflare 缓存，它可能直接删除 Set-Cookie 响应头。但这样又可能导致 Cookie 设置失败，而且 HTML 中的私有数据仍然可能被缓存。&lt;/p&gt;
+&lt;h4 id=&quot;正确的做法&quot;&gt;正确的做法&lt;/h4&gt;
+&lt;p&gt;将公开数据和私有数据拆开。&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;内容&lt;/th&gt;&lt;th&gt;获取方式&lt;/th&gt;&lt;th&gt;是否使用公共缓存&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;商品名称、图片、介绍&lt;/td&gt;&lt;td&gt;SSR&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;当前登录用户信息&lt;/td&gt;&lt;td&gt;独立 API&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;购物车数量&lt;/td&gt;&lt;td&gt;独立 API&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;登录 Session、访客 ID 初始化&lt;/td&gt;&lt;td&gt;独立接口&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;这样，商品页面可以放心地被 Cloudflare 和 Nitro 缓存。页面加载后，浏览器再单独请求用户信息。&lt;/p&gt;
+&lt;p&gt;同时，还需要检查 Nuxt 的全局中间件，避免它在公共缓存页面中设置用户专属的 Cookie。&lt;/p&gt;
+&lt;h3 id=&quot;二为什么广告推广链接会降低缓存命中率&quot;&gt;二、为什么广告推广链接会降低缓存命中率？&lt;/h3&gt;
+&lt;p&gt;Shopify 商家在 Facebook、Instagram 等平台投放广告时，通常会在链接后面添加 UTM 参数，用于统计用户来自哪个广告渠道。&lt;/p&gt;
+&lt;p&gt;例如，下面是两种典型的推广链接写法：&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/products/shoes?utm_source=facebook&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/products/shoes?utm_source=instagram&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;两个链接打开的是同一件商品，只是用户的来源渠道不同。&lt;/p&gt;
+&lt;p&gt;但是 Cloudflare 默认会根据完整 URL（包括查询参数）区分缓存。&lt;/p&gt;
+&lt;p&gt;假设我们分别访问以下三个地址：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;URL&lt;/th&gt;&lt;th&gt;Cloudflare 的缓存&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/products/shoes&lt;/code&gt;&lt;/td&gt;&lt;td&gt;缓存 A&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/products/shoes?utm_source=facebook&lt;/code&gt;&lt;/td&gt;&lt;td&gt;缓存 B&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;/products/shoes?utm_source=instagram&lt;/code&gt;&lt;/td&gt;&lt;td&gt;缓存 C&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;明明是完全相同的商品页面，Cloudflare 却需要分别缓存三份。&lt;/p&gt;
+&lt;p&gt;而且 Facebook、Google Ads 等广告平台还会使用点击追踪参数，例如 fbclid、gclid。&lt;/p&gt;
+&lt;p&gt;如果大量用户携带不同的点击标识访问同一个商品，就可能导致大量重复回源。&lt;/p&gt;
+&lt;h4 id=&quot;正确的做法-1&quot;&gt;正确的做法&lt;/h4&gt;
+&lt;p&gt;如果这些推广参数不影响页面内容，就可以考虑将它们从缓存 Key 中排除。&lt;/p&gt;
+&lt;p&gt;这样，无论用户来自 Facebook、Instagram，还是直接打开网站，都可以共享同一份商品页面缓存。&lt;/p&gt;
+&lt;p&gt;Cloudflare 提供了两种解决方式：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Transform Rules：在 Cloudflare 内部重写请求 URL，删除指定的推广参数。免费套餐也支持。&lt;/li&gt;&lt;li&gt;Custom Cache Key：保留请求参数，但不让指定参数参与缓存键的计算。指定参数的排除功能需要 Enterprise 套餐。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;不过，不是所有参数都可以忽略。&lt;/p&gt;
+&lt;p&gt;例如：&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/products/shoes?currency=USD&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;/products/shoes?currency=CNY&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;如果页面根据 currency 参数显示不同币种的价格，那么这两个地址就必须区分缓存。&lt;/p&gt;
+&lt;p&gt;另外，如果后端依赖 UTM 参数统计广告来源，直接删除参数可能影响统计功能，需要提前确认。&lt;/p&gt;
+&lt;h2 id=&quot;nitro-服务端缓存&quot;&gt;Nitro 服务端缓存&lt;/h2&gt;
+&lt;p&gt;Cloudflare 没命中缓存时，请求还是会到 Nuxt。这里可以再利用 Nitro 的缓存，避免每次 SSR 都去请求后端接口。&lt;/p&gt;
+&lt;p&gt;整个请求链路就变成了：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;浏览器 → Cloudflare → Nitro → 后端服务 → 数据库&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;Cloudflare 缓存的是 HTTP 响应，Nitro 则可以缓存接口响应，也可以单独缓存某个函数的执行结果。&lt;/p&gt;
+&lt;h3 id=&quot;一给接口增加缓存&quot;&gt;一、给接口增加缓存&lt;/h3&gt;
+&lt;p&gt;假设我们有一个获取商品详情的接口：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;// server/api/products/[id].get.ts
+
+export default defineEventHandler(async (event) =&amp;gt; {
+  const id = getRouterParam(event, &amp;#39;id&amp;#39;)
+  return await fetchProductDetail(id)
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;商品详情更新得没那么频繁，可以直接换成 Nitro 提供的 &lt;code&gt;defineCachedEventHandler&lt;/code&gt;：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;export default defineCachedEventHandler(
+  async (event) =&amp;gt; {
+    const id = getRouterParam(event, &amp;#39;id&amp;#39;)
+    return await fetchProductDetail(id)
+  },
+  {
+    maxAge: 300,
+    swr: true,
+  },
+)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;同一个缓存 Key 在 300 秒内可以直接复用缓存。开启 SWR 后，缓存过期时还可以先返回旧数据，在后台更新。&lt;/p&gt;
+&lt;p&gt;即使没有 Cloudflare，这套机制也可以独立工作。&lt;/p&gt;
+&lt;h3 id=&quot;二自定义缓存-key&quot;&gt;二、自定义缓存 Key&lt;/h3&gt;
+&lt;p&gt;Nitro v2 默认会根据请求 URL 生成缓存 Key，查询参数也会参与计算。这就遇到了和 Cloudflare 一样的问题：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;/api/products/42
+/api/products/42?utm_source=twitter
+/api/products/42?utm_source=facebook&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;明明查询的是同一个商品，Nitro 却可能生成三个不同的缓存 Key，保存三份完全相同的数据。&lt;/p&gt;
+&lt;p&gt;这就和前面 Cloudflare 遇到的推广参数问题一样。&lt;/p&gt;
+&lt;p&gt;除此之外，还有一个更麻烦的问题：如何主动删除缓存？&lt;/p&gt;
+&lt;p&gt;假设运营人员修改了 42 号商品的价格，我们希望立即清除这个商品的缓存。&lt;/p&gt;
+&lt;p&gt;如果缓存 Key 是 Nitro 根据整个 URL 计算出来的哈希值，我们就很难仅凭商品 ID 找出所有相关缓存。&lt;/p&gt;
+&lt;p&gt;解决办法是自己指定缓存 Key：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;export default defineCachedEventHandler(
+  async (event) =&amp;gt; {
+    const id = getRouterParam(event, &amp;#39;id&amp;#39;)
+    return await fetchProductDetail(id)
+  },
+  {
+    group: &amp;#39;api&amp;#39;,
+    name: &amp;#39;product&amp;#39;,
+    maxAge: 300,
+    swr: true,
+    getKey: (event) =&amp;gt; {
+      const id = getRouterParam(event, &amp;#39;id&amp;#39;)
+      return `id_${id}`
+    },
+  },
+)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这里假设商品 ID 是已经校验过的数字，并且商品详情不会因为其他查询参数而发生变化。&lt;/p&gt;
+&lt;p&gt;现在，无论用户携带什么推广参数，只要访问的是 42 号商品，就会共享同一份 Nitro 缓存。&lt;/p&gt;
+&lt;h3 id=&quot;三如何主动删除缓存&quot;&gt;三、如何主动删除缓存？&lt;/h3&gt;
+&lt;p&gt;Nitro v2 会将上面的配置组合成一个完整的存储键：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;group:name:key.json&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;对应到我们的商品接口：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;api:product:id_42.json&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;假设运营人员修改了 42 号商品的价格。&lt;/p&gt;
+&lt;p&gt;后端可以在商品更新成功后，通过 Webhook 通知 Nuxt 清除缓存：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;await useStorage(&amp;#39;cache&amp;#39;).removeItem(
+  &amp;#39;api:product:id_42.json&amp;#39;,
+)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这样，下一次到达 Nitro 的商品详情请求，就需要重新向后端获取商品数据。&lt;/p&gt;
+&lt;p&gt;如果外面还有 Cloudflare，也需要清除对应的 CDN 缓存，否则用户仍然可能收到 Cloudflare 保存的旧数据。&lt;/p&gt;
+&lt;p&gt;Webhook 接口本身需要进行身份验证，不能允许任意用户清除缓存。&lt;/p&gt;
+&lt;h4 id=&quot;注意nitro-会修改缓存-key&quot;&gt;注意：Nitro 会修改缓存 Key&lt;/h4&gt;
+&lt;p&gt;在 Nitro 中，自定义 Key 会经过 &lt;code&gt;escapeKey()&lt;/code&gt; 处理。&lt;/p&gt;
+&lt;p&gt;例如：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;你设置的 Key&lt;/th&gt;&lt;th&gt;处理后的 Key&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;product:42&lt;/td&gt;&lt;td&gt;product42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;product-42&lt;/td&gt;&lt;td&gt;product42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;product/42&lt;/td&gt;&lt;td&gt;product42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;product_42&lt;/td&gt;&lt;td&gt;product_42&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;如果你按照原来的名字删除缓存，就可能找不到对应的数据。&lt;/p&gt;
+&lt;p&gt;更麻烦的是，原本不同的 Key 还可能变成相同的 Key。&lt;/p&gt;
+&lt;p&gt;因此，对于数字类型的商品 ID，直接使用 &lt;code&gt;product_42&lt;/code&gt; 这样的命名方式就可以了。如果业务 ID 本身含有特殊字符，则需要使用不会产生冲突的编码或哈希方案。&lt;/p&gt;
+&lt;h3 id=&quot;四如果不同用户看到的内容不一样怎么办&quot;&gt;四、如果不同用户看到的内容不一样怎么办？&lt;/h3&gt;
+&lt;p&gt;假设我们的电商网站支持中文和英文。&lt;/p&gt;
+&lt;p&gt;两个用户访问的是同一个商品接口：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;GET /api/products/42
+Accept-Language: zh-CN&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;GET /api/products/42
+Accept-Language: en-US&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;第一个用户应该收到中文商品介绍，第二个用户应该收到英文商品介绍。&lt;/p&gt;
+&lt;p&gt;但如果他们共享同一份缓存，就可能出现英文用户看到中文介绍的问题。&lt;/p&gt;
+&lt;p&gt;Nitro 提供了 &lt;code&gt;varies&lt;/code&gt; 选项，可以让指定的请求头参与缓存区分。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;{
+  maxAge: 300,
+  swr: true,
+  varies: [&amp;#39;accept-language&amp;#39;],
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;在使用默认缓存 Key 时，Nitro 会根据 &lt;code&gt;Accept-Language&lt;/code&gt; 的不同保存不同版本的缓存。&lt;/p&gt;
+&lt;p&gt;如果使用了自定义 &lt;code&gt;getKey&lt;/code&gt;，最好同时显式将语言加入自己的 Key，例如：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;id_42_zh
+id_42_en&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这样就能保证中文和英文各自使用独立的缓存。&lt;/p&gt;
+&lt;p&gt;不过，实际开发中更简单的方案是直接将语言放进 URL：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;/api/zh/products/42
+/api/en/products/42&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这样 Cloudflare 和 Nitro 都更容易正确区分缓存。&lt;/p&gt;
+&lt;p&gt;Nitro 默认会过滤没有声明在 &lt;code&gt;varies&lt;/code&gt; 中的请求头，但这不代表接口一定安全。如果全局中间件提前把用户信息放进了 &lt;code&gt;event.context&lt;/code&gt;，缓存接口仍然可能读取并错误地共享这些信息。&lt;/p&gt;
+&lt;p&gt;所以公共缓存接口仍然应该只返回公开数据。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&quot;高并发情况下的缓存问题&quot;&gt;高并发情况下的缓存问题&lt;/h2&gt;
+&lt;h3 id=&quot;一缓存过期时1000-个用户同时访问怎么办&quot;&gt;一、缓存过期时，1000 个用户同时访问怎么办？&lt;/h3&gt;
+&lt;p&gt;热门商品的缓存刚好过期时，如果同时进来 1000 个请求，就可能出现 1000 次重复的后端查询，也就是缓存击穿。&lt;/p&gt;
+&lt;p&gt;Nitro 内部有一个请求合并机制，可以避免同一个缓存 Key 被同时重复更新。&lt;/p&gt;
+&lt;p&gt;例如：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;用户 A → 发起后端请求
+用户 B → 等待 A 的请求结果
+用户 C → 等待 A 的请求结果&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;最终，多个用户共享同一次后端请求的结果。&lt;/p&gt;
+&lt;p&gt;如果开启了 SWR，并且旧缓存还可以使用，那么这些用户还可以直接获得旧数据，不必等待后台更新完成。&lt;/p&gt;
+&lt;h4 id=&quot;部署多台服务器后会怎样&quot;&gt;部署多台服务器后会怎样？&lt;/h4&gt;
+&lt;p&gt;假设随着网站流量增长，我们部署了 3 个 Nuxt 服务实例：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;                  ┌─ Nitro 实例 A
+负载均衡服务器 ────┼─ Nitro 实例 B
+                  └─ Nitro 实例 C&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;Nitro 的请求合并机制只在当前进程内生效。&lt;/p&gt;
+&lt;p&gt;因此，当多个实例同时遇到缓存未命中时：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;服务实例&lt;/th&gt;&lt;th&gt;行为&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nitro A&lt;/td&gt;&lt;td&gt;请求一次后端&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nitro B&lt;/td&gt;&lt;td&gt;请求一次后端&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nitro C&lt;/td&gt;&lt;td&gt;请求一次后端&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;原来单进程只需要请求一次，现在可能需要请求三次。&lt;/p&gt;
+&lt;p&gt;生产环境中，可以使用 Redis 作为共享缓存，让所有 Nitro 实例读取和写入同一份缓存。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;// nuxt.config.ts
+
+export default defineNuxtConfig({
+  nitro: {
+    storage: {
+      cache: {
+        driver: &amp;#39;redis&amp;#39;,
+        url: process.env.REDIS_URL,
+      },
+    },
+  },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;不过，共享 Redis 缓存不等于自动拥有跨进程的请求合并能力。&lt;/p&gt;
+&lt;p&gt;如果多个实例同时发现 Redis 中没有缓存，它们仍然可能同时请求后端。&lt;/p&gt;
+&lt;p&gt;对于普通商品介绍、新闻、博客等内容，使用 SWR 通常可以缓解更新期间的压力。&lt;/p&gt;
+&lt;p&gt;如果某个接口计算成本非常高，就可以进一步使用 Redis 分布式锁，让多个服务实例之间也能做到只有一个实例负责更新缓存。&lt;/p&gt;
+&lt;h3 id=&quot;二为什么不存在的商品也需要缓存&quot;&gt;二、为什么不存在的商品也需要缓存？&lt;/h3&gt;
+&lt;p&gt;还有一个 Nitro 的缓存细节：v2 的 &lt;code&gt;defineCachedEventHandler&lt;/code&gt; 默认不会缓存状态码大于等于 400 的响应。&lt;/p&gt;
+&lt;p&gt;这意味着，如果有人反复请求一个不存在的商品 ID，Nitro 每次都可能去查数据库。&lt;/p&gt;
+&lt;p&gt;可以将「商品不存在」这个查询结果也短暂缓存起来，也就是负缓存。不过这里不能直接使用接口缓存，而是需要换成函数级缓存。&lt;/p&gt;
+&lt;h4 id=&quot;在-nitro-中如何实现&quot;&gt;在 Nitro 中如何实现？&lt;/h4&gt;
+&lt;p&gt;之前使用的 &lt;code&gt;defineCachedEventHandler&lt;/code&gt; 缓存的是整个 HTTP 响应，所以默认不会保存 404 响应。&lt;/p&gt;
+&lt;p&gt;但 Nitro 还提供了另一个 API：&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;defineCachedFunction&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;它缓存的是函数返回值，而不是 HTTP 响应。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;const getProduct = defineCachedFunction(
+  async (id: string) =&amp;gt; {
+    const product = await fetchProductDetail(id)
+
+    if (!product) {
+      return { found: false }
+    }
+
+    return { found: true, product }
+  },
+  {
+    group: &amp;#39;api&amp;#39;,
+    name: &amp;#39;product_lookup&amp;#39;,
+    getKey: (id) =&amp;gt; `id_${id}`,
+    maxAge: 30,
+    swr: false,
+  },
+)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这里假设 &lt;code&gt;fetchProductDetail&lt;/code&gt; 在确认商品不存在时返回空值，而网络故障、数据库故障等异常仍然正常抛出。&lt;/p&gt;
+&lt;p&gt;无论商品是否存在，函数都返回一个可以缓存的普通对象。&lt;/p&gt;
+&lt;p&gt;然后在接口中处理 HTTP 状态码：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;export default defineEventHandler(async (event) =&amp;gt; {
+  const id = getRouterParam(event, &amp;#39;id&amp;#39;)!
+  const result = await getProduct(id)
+
+  if (!result.found) {
+    throw createError({
+      statusCode: 404,
+      statusMessage: &amp;#39;Product not found&amp;#39;,
+    })
+  }
+
+  return result.product
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;最终效果是：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;请求&lt;/th&gt;&lt;th&gt;是否查询数据库&lt;/th&gt;&lt;th&gt;HTTP 响应&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;第一次查询不存在的商品&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;404&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5 秒后再次查询&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;404&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;20 秒后再次查询&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;404&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;30 秒后再次查询&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;根据最新数据返回&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;这样，即使客户端收到的是 404，Nitro 内部仍然可以利用函数缓存避免重复查询数据库。&lt;/p&gt;
+&lt;p&gt;为了简化演示，这里将正常结果和不存在的结果都缓存 30 秒。实际生产中，可以将负缓存单独管理，让正常商品缓存更久。&lt;/p&gt;
+&lt;p&gt;另外，负缓存只能解决同一个不存在的 ID 被反复访问的问题。如果请求每次都使用不同的随机 ID，仍然需要参数校验、限流以及 WAF 等措施。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&quot;总结&quot;&gt;总结&lt;/h2&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;问题&lt;/th&gt;&lt;th&gt;解决办法&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;后端被重复请求&lt;/td&gt;&lt;td&gt;Nitro 服务端缓存&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;推广参数导致重复缓存&lt;/td&gt;&lt;td&gt;自定义 getKey&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;商品更新后需要立即清缓存&lt;/td&gt;&lt;td&gt;removeItem&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;不同语言的内容被错误共享&lt;/td&gt;&lt;td&gt;varies 或语言路由&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;大量用户同时请求过期缓存&lt;/td&gt;&lt;td&gt;请求合并、SWR&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;多个服务实例同时更新缓存&lt;/td&gt;&lt;td&gt;共享 Redis、分布式锁&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;反复查询不存在的数据&lt;/td&gt;&lt;td&gt;负缓存&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</content:encoded><category>Coding</category></item><item><title>2024年06月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2024-06/</link><guid isPermaLink="false">432d8046-837b-81f2-a77e-c7193fe70f59</guid><description>2024 年 6 月开发随笔，记录 React Native Linking.canOpenURL 双端白名单限制、BigInt 传入 JSON.stringify 抛错的原因，以及在 React 中通过修改 key 重置子组件状态。</description><pubDate>Thu, 27 Jun 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;rn-里-linkingcanopenurl-明明装了目标-app-却返回-false&quot;&gt;RN 里 &lt;code&gt;Linking.canOpenURL&lt;/code&gt; 明明装了目标 App 却返回 &lt;code&gt;false&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React Native, Expo]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;做跳转第三方 App 的入口，先调 &lt;code&gt;Linking.canOpenURL(&amp;#39;xxx://&amp;#39;)&lt;/code&gt; 检查手机里装没装，真机上明明装了对应 App，返回的还是 &lt;code&gt;false&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;翻了下 &lt;a href=&quot;https://reactnative.dev/docs/linking#canopenurl&quot;&gt;React Native 文档&lt;/a&gt;才知道，双端对这种探测都有白名单限制，需要开发者在原生配置文件中配置没配就会直接返回 &lt;code&gt;false&lt;/code&gt;，连报错都没有。&lt;/p&gt;
+&lt;p&gt;iOS 要把想探测的 scheme 写进 &lt;code&gt;Info.plist&lt;/code&gt; 的 &lt;code&gt;LSApplicationQueriesSchemes&lt;/code&gt;（&lt;a href=&quot;https://developer.apple.com/documentation/uikit/uiapplication/1622952-canopenurl&quot;&gt;官方文档&lt;/a&gt;写了上限 50 条，多出来的直接忽略）。Android 这边从 Android 11 起也得在 &lt;code&gt;AndroidManifest.xml&lt;/code&gt; 的 &lt;code&gt;&amp;lt;queries&amp;gt;&lt;/code&gt; 里把要查的 scheme 或包名声明出来。&lt;/p&gt;
+&lt;p&gt;用 Expo 的话，iOS 这边直接配在 &lt;code&gt;app.config.ts&lt;/code&gt; 的 &lt;code&gt;ios.infoPlist&lt;/code&gt; 里，Android 则需要 Config Plugin 往 &lt;code&gt;AndroidManifest.xml&lt;/code&gt; 注入 &lt;code&gt;&amp;lt;queries&amp;gt;&lt;/code&gt;：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;// app.config.ts（iOS 侧）
+export default {
+  ios: {
+    infoPlist: {
+      LSApplicationQueriesSchemes: [&amp;#39;weixin&amp;#39;, &amp;#39;metamask&amp;#39;],
+    },
+  },
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-xml&quot;&gt;&amp;lt;!-- AndroidManifest.xml --&amp;gt;
+&amp;lt;queries&amp;gt;
+  &amp;lt;intent&amp;gt;
+    &amp;lt;action android:name=&amp;quot;android.intent.action.VIEW&amp;quot; /&amp;gt;
+    &amp;lt;data android:scheme=&amp;quot;weixin&amp;quot; /&amp;gt;
+  &amp;lt;/intent&amp;gt;
+&amp;lt;/queries&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;把-bigint-传进-jsonstringify-直接抛-typeerror&quot;&gt;把 &lt;code&gt;BigInt&lt;/code&gt; 传进 &lt;code&gt;JSON.stringify&lt;/code&gt; 直接抛 &lt;code&gt;TypeError&lt;/code&gt;&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写缓存和日志上报时遇到个报错：&lt;code&gt;TypeError: Do not know how to serialize a BigInt&lt;/code&gt;，查下来是对象里带了个 &lt;code&gt;BigInt&lt;/code&gt; 字段，传给 &lt;code&gt;JSON.stringify&lt;/code&gt; 就直接抛错。&lt;/p&gt;
+&lt;p&gt;同样是 JSON 原生不支持的值，&lt;code&gt;undefined&lt;/code&gt; 和函数会被跳过，&lt;code&gt;NaN&lt;/code&gt; 和 &lt;code&gt;Infinity&lt;/code&gt; 会转成 &lt;code&gt;null&lt;/code&gt;，偏偏 &lt;code&gt;BigInt&lt;/code&gt; 会直接抛异常。&lt;/p&gt;
+&lt;p&gt;翻了下 &lt;a href=&quot;https://github.com/tc39/proposal-bigint&quot;&gt;TC39 BigInt 提案仓库&lt;/a&gt;，规范就是故意这么定的。如果默认把 &lt;code&gt;BigInt&lt;/code&gt; 尝试转成 JSON 数字，超过 &lt;code&gt;Number.MAX_SAFE_INTEGER&lt;/code&gt; 的值在另一端 &lt;code&gt;JSON.parse&lt;/code&gt; 时会丢精度，默认编成字符串解回来类型又对不上，所以干脆直接抛错让调用方自己处理。&lt;/p&gt;
+&lt;p&gt;真要序列化，传个 &lt;code&gt;replacer&lt;/code&gt; 转成字符串就行：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;const text = JSON.stringify(payload, (_key, value) =&amp;gt;
+  typeof value === &amp;#39;bigint&amp;#39; ? value.toString() : value
+)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;网上不少人直接往 &lt;code&gt;BigInt.prototype&lt;/code&gt; 上加 &lt;code&gt;toJSON&lt;/code&gt;（&lt;code&gt;BigInt.prototype.toJSON = function () { return this.toString() }&lt;/code&gt;），这种猴子补丁改会影响所有第三方库，万一哪个库依赖原来的抛错行为或者有自己的序列化格式就容易踩坑，老老实实传 &lt;code&gt;replacer&lt;/code&gt; 或自己包个函数就行。&lt;/p&gt;
+&lt;h2 id=&quot;react-通过-key-prop-重置子组件状态&quot;&gt;React 通过 &lt;code&gt;key&lt;/code&gt; prop 重置子组件状态&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;列表里点 A 记录打开编辑表单，改到一半没提交，直接切去点 B 记录输入框里还留着 A 的草稿。&lt;/p&gt;
+&lt;p&gt;以前碰到这种情况，常见的解决方案是在子组件里写个 &lt;code&gt;useEffect&lt;/code&gt; 盯 &lt;code&gt;recordId&lt;/code&gt;，把几个状态依次处理。麻烦在于以后每次多加一个状态，都得记得加一行重置代码，而且切过去的时候组件还会先拿旧数据渲染一帧，等 &lt;code&gt;useEffect&lt;/code&gt; 跑完再刷一遍。&lt;/p&gt;
+&lt;p&gt;翻 &lt;a href=&quot;https://react.dev/learn/you-might-not-need-an-effect#resetting-all-state-when-a-prop-changes&quot;&gt;React 官方文档&lt;/a&gt; 才发现有更省事的写法，直接给子组件传一个跟着数据变的 &lt;code&gt;key&lt;/code&gt;，&lt;code&gt;key&lt;/code&gt; 一变 React 就会把旧实例卸载掉重新挂载：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;function RecordPage({ recordId }: { recordId: string }) {
+  return &amp;lt;RecordEditor key={recordId} recordId={recordId} /&amp;gt;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;子组件里一行重置代码都不用写，也不会闪旧状态。如果外层还有状态想留着，只把需要重置的那块表单提升到父组件。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>2024年02月 开发小计</title><link>https://monchilin.github.io/posts/dev-notes-2024-02/</link><guid isPermaLink="false">432d8046-837b-8109-8588-fb56557a60e3</guid><description>2024 年 2 月开发随笔，记录 React Native Android 端 TextInput 额外留白排查、全局正则复用触发 lastIndex 状态偏移，以及用 tabular-nums 解决数字刷新抖动。</description><pubDate>Mon, 26 Feb 2024 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;android-上-rn-textinput-设了-padding-0-文字还是偏下&quot;&gt;Android 上 RN &lt;code&gt;&amp;lt;TextInput&amp;gt;&lt;/code&gt; 设了 &lt;code&gt;padding: 0&lt;/code&gt; 文字还是偏下&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;写移动端表单时即使把 &lt;code&gt;&amp;lt;TextInput&amp;gt;&lt;/code&gt; 的 &lt;code&gt;padding&lt;/code&gt; 和 &lt;code&gt;paddingVertical&lt;/code&gt; 覆盖成了 &lt;code&gt;0&lt;/code&gt;，iOS 上文字正常居中，Android 真机上还是往下偏移，视觉高度也比 iOS 多出几像素。&lt;/p&gt;
+&lt;p&gt;改半天 &lt;code&gt;lineHeight&lt;/code&gt; 没用，翻了下 &lt;a href=&quot;https://reactnative.dev/docs/text-style-props&quot;&gt;Text Style Props 文档&lt;/a&gt;才看到 Android 有个专属属性 &lt;code&gt;includeFontPadding&lt;/code&gt;。底层原生的 &lt;code&gt;EditText&lt;/code&gt; 默认开着这个开关，会在文字上下额外多留一段空白，而且上下还不对称，放进定高输入框里就容易偏。&lt;/p&gt;
+&lt;p&gt;补上这两行就能对齐，普通 &lt;code&gt;&amp;lt;Text&amp;gt;&lt;/code&gt; 做小标签或者角标对不齐大多也是这个原因：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;&amp;lt;TextInput
+  style={{
+    height: 40,
+    paddingVertical: 0,
+    includeFontPadding: false,
+    textAlignVertical: &amp;#39;center&amp;#39;,
+  }}
+/&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;带-g-标志的正则复用时同一个字符串测两次结果不同&quot;&gt;带 &lt;code&gt;g&lt;/code&gt; 标志的正则复用时，同一个字符串测两次结果不同&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [JavaScript]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;重构时把一个带 &lt;code&gt;g&lt;/code&gt; 的校验正则提成了常量，结果拿同一个合法字符串连测几次，返回值一直在 &lt;code&gt;true&lt;/code&gt; 和 &lt;code&gt;false&lt;/code&gt; 之间来回跳：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const RE = /^[a-z0-9]+$/g
+
+RE.test(&amp;#39;abc123&amp;#39;) // true
+RE.test(&amp;#39;abc123&amp;#39;) // false
+RE.test(&amp;#39;abc123&amp;#39;) // true&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;带 &lt;code&gt;g&lt;/code&gt; 或 &lt;code&gt;y&lt;/code&gt; 的正则对象内部会存状态。第一次 &lt;code&gt;test&lt;/code&gt; 匹配完，&lt;code&gt;RE.lastIndex&lt;/code&gt; 停在了 &lt;code&gt;6&lt;/code&gt;，第二次接着从 &lt;code&gt;6&lt;/code&gt; 往后找，后面没字符了就返回 &lt;code&gt;false&lt;/code&gt; 顺便把 &lt;code&gt;lastIndex&lt;/code&gt; 重置回 &lt;code&gt;0&lt;/code&gt;，第三次又从头开始，于是又变回 &lt;code&gt;true&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;只做格式校验把 &lt;code&gt;g&lt;/code&gt; 删掉就行。真要全局提取，改用 &lt;code&gt;str.matchAll(re)&lt;/code&gt;，或者每次 &lt;code&gt;exec&lt;/code&gt; 前手动把 &lt;code&gt;re.lastIndex&lt;/code&gt; 归 &lt;code&gt;0&lt;/code&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;用-font-variant-numeric-tabular-nums-解决数字刷新抖动&quot;&gt;用 &lt;code&gt;font-variant-numeric: tabular-nums&lt;/code&gt; 解决数字刷新抖动&lt;/h2&gt;
+&lt;blockquote&gt;&lt;p&gt;tag: [CSS, React Native]&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;倒计时、进度百分比或者实时价格每秒刷新时，数字后面紧挨着的单位和文字经常跟着左右晃。&lt;/p&gt;
+&lt;p&gt;多数 UI 字体默认是比例数字，&lt;code&gt;1&lt;/code&gt; 比 &lt;code&gt;8&lt;/code&gt; 和 &lt;code&gt;0&lt;/code&gt; 窄一截，数字一换整段宽度就跟着变。整段换成等宽字体又太突兀，CSS 的 &lt;code&gt;tabular-nums&lt;/code&gt; 可以只让 &lt;code&gt;0&lt;/code&gt; 到 &lt;code&gt;9&lt;/code&gt; 等宽，其他字符不变：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.price,
+.countdown {
+  font-variant-numeric: tabular-nums;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;加上之后数字刷新时旁边文字就不会左右跳了，表格里的多行金额也能顺带对齐。&lt;/p&gt;
+&lt;p&gt;另外留意两点：字体文件本身得带 OpenType 的 &lt;code&gt;tnum&lt;/code&gt; 表，裁剪过子集的 WebFont 或不少老中文字体没有这张表，写了也不会生效（可以在 DevTools 的 Computed 里看实际回落到了哪个字体）。RN 里写法是 &lt;code&gt;fontVariant: [&amp;#39;tabular-nums&amp;#39;]&lt;/code&gt;，iOS 默认的 San Francisco 直接支持，Android 同样看字体有没有 &lt;code&gt;tnum&lt;/code&gt; 表。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://snack.expo.dev/embedded/5gz1Wu82zcTTfUHVq1zG7?preview=true&amp;amp;platform=web&amp;amp;theme=light&quot;&gt;https://snack.expo.dev/embedded/5gz1Wu82zcTTfUHVq1zG7?preview=true&amp;amp;platform=web&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>[2023] 开发 RN(Expo) App 的技术小节</title><link>https://monchilin.github.io/posts/2023-react-native-expo-app-notes/</link><guid isPermaLink="false">429d8046-837b-81d1-8592-da1c7deb91cf</guid><description>2023 年底复盘基于 React Native 与 Expo 开发 App 的实战经验，涵盖生态组件选型、弃用清单、Monorepo 组织、热更新方案与常见坑点。</description><pubDate>Thu, 19 Oct 2023 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;📢 &lt;a href=&quot;https://monchilin.github.io/posts/expo-react-native-app-dev-notes/&quot;&gt;基于 Expo 的 App 开发小计&lt;/a&gt; 是我在 2021 年左右发布的, 如今部分内容已经过时了, 恰逢年底, 正好在做一个开发 React Native(Expo 框架) 应用的总结.&lt;/p&gt;
+&lt;h2 id=&quot;技术选型&quot;&gt;技术选型&lt;/h2&gt;
+&lt;h3 id=&quot;组件功能&quot;&gt;组件/功能&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;🔥&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;这里是笔者使用的在 React Naitve/JS/Expo 生态中最好的库/组件.&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;功能说明&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/localization/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/localization/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;获取用户设备本地化信息, 例如设备使用的语言, 设备使用的文字方向&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/bar-code-scanner/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/bar-code-scanner/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;扫码/从图片中识别条形码&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/clipboard/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/clipboard/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;读取和写入剪切板&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/sharing/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/sharing/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;唤醒系统的分享&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/local-authentication/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/local-authentication/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对生物识别(指纹/FaceId/TouchID) 封装&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/filesystem/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/filesystem/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对文件系统的封装, 例如获取缓存位置, 写入本地文件, 读取本地文件…&lt;/td&gt;&lt;td&gt;如果你不使用 Expo, 更推荐使用 &lt;a href=&quot;https://github.com/itinance/react-native-fs&quot;&gt;https://github.com/itinance/react-native-fs&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/imagepicker/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/imagepicker/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;图片选择器, 调用系统图片选择, 并且系统裁剪功能&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/media-library/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/media-library/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;图库选择器, 和上面不同的是, 它还支持选择视频, 以及读取图库, 基于这个库你可以开发一个自定义的图库选择器&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/intent-launcher/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/intent-launcher/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现 Intent 功能, 方便打开系统配置.&lt;/td&gt;&lt;td&gt;当你想要开启 App 设置时很有用, 例如用户未授予 App 相机权限, 使用这个库可以直接跳转到 App 设置&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/notifications/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/notifications/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现创建通知/撤销通知/管理小红点(badge) 等通知相关的处理&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/application/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/application/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;获取 App 的信息, 例如包名/版本号等信息&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/webbrowser/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/webbrowser/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;打开系统浏览器&lt;/td&gt;&lt;td&gt;当你想要打开一个超链接, 但是不想调用系统浏览器时可以使用这个库, 调用后会在 App 里面直接打开网页, 不用跳转第三方浏览器.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/linear-gradient/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/linear-gradient/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;线性渐变实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/dohooo/react-native-reanimated-carousel&quot;&gt;https://github.com/dohooo/react-native-reanimated-carousel&lt;/a&gt;&lt;/td&gt;&lt;td&gt;走马灯/轮播&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/fnando/i18n-js&quot;&gt;https://github.com/fnando/i18n-js&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现 I18N&lt;/td&gt;&lt;td&gt;笔者的架构有些复杂, 我更推荐  , 它可以更好的和 react 结合.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/guides/icons/&quot;&gt;https://docs.expo.dev/guides/icons/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对 &lt;a href=&quot;https://github.com/oblador/react-native-vector-icons&quot;&gt;https://github.com/oblador/react-native-vector-icons&lt;/a&gt; 的封装, 提供更多友好的 api&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/tokkozhin/react-native-qrcode-styled&quot;&gt;https://github.com/tokkozhin/react-native-qrcode-styled&lt;/a&gt;&lt;/td&gt;&lt;td&gt;生成二维码, 提供更多样式支持.&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/mrousavy/react-native-mmkv&quot;&gt;https://github.com/mrousavy/react-native-mmkv&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供持久化存储支持, 类似浏览器中的 LocalStorage&lt;/td&gt;&lt;td&gt;另一个替代品, 性能没那么好 &lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/async-storage/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/async-storage/&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://www.npmjs.com/package/react-native-webview&quot;&gt;https://www.npmjs.com/package/react-native-webview&lt;/a&gt;&lt;/td&gt;&lt;td&gt;Webview 支持, 同时还支持双向通信, 注入 JS 代码…&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;&lt;/td&gt;&lt;td&gt;弹出层实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/deanhet/react-native-text-ticker&quot;&gt;https://github.com/deanhet/react-native-text-ticker&lt;/a&gt;&lt;/td&gt;&lt;td&gt;文字滚动/marquee/ticker&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/tutorial/screenshot/&quot;&gt;https://docs.expo.dev/tutorial/screenshot/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;将 React 节点绘制成图片, 相当于 React Native 的 html2canvas&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/netinfo/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/netinfo/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;获取设备的网络信息&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/numandev1/react-native-compressor&quot;&gt;https://github.com/numandev1/react-native-compressor&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供图片/视频/音频的压缩&lt;/td&gt;&lt;td&gt;如果你有图片的需求, 请使用这个库, 而不是 expo-image-manipulator 因为 expo-image-manipulator 很差&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;基础组件&quot;&gt;基础组件&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;⚙&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;这里列出由 React Native 社区精心维护, 为 React Native 查漏补缺, 完善 React Native 官方没有做好的基础功能的库/组件.&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;功能说明&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/wix-incubator/react-native-keyboard-aware-scrollview&quot;&gt;https://github.com/wix-incubator/react-native-keyboard-aware-scrollview&lt;/a&gt;&lt;/td&gt;&lt;td&gt;对于可滚动视图中, 弹出键盘的逻辑处理&lt;/td&gt;&lt;td&gt;更多细节: &lt;a href=&quot;https://monchilin.github.io/posts/react-native-keyboard-avoiding-guide/&quot;&gt;Untitled&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/DylanVann/react-native-fast-image&quot;&gt;https://github.com/DylanVann/react-native-fast-image&lt;/a&gt;&lt;/td&gt;&lt;td&gt;高性能的图片渲染组件, 可完美替代 RN 的 Image 组件&lt;/td&gt;&lt;td&gt;另一个替代品 &lt;a href=&quot;https://docs.expo.dev/versions/latest/sdk/image/&quot;&gt;https://docs.expo.dev/versions/latest/sdk/image/&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/margelo/react-native-graph&quot;&gt;https://github.com/margelo/react-native-graph&lt;/a&gt;&lt;/td&gt;&lt;td&gt;高性能的图表组件&lt;/td&gt;&lt;td&gt;依赖 &lt;a href=&quot;https://github.com/Shopify/react-native-skia&quot;&gt;https://github.com/Shopify/react-native-skia&lt;/a&gt;, 只要你有图表需求, 并且对性能要求比较高, 请选择这个库. 注意 skia 会显著增加包大小.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/software-mansion/react-native-svg&quot;&gt;https://github.com/software-mansion/react-native-svg&lt;/a&gt;&lt;/td&gt;&lt;td&gt;实现 SVG 渲染&lt;/td&gt;&lt;td&gt;很多库都依赖它, 无脑安装.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/software-mansion/react-native-reanimated&quot;&gt;https://github.com/software-mansion/react-native-reanimated&lt;/a&gt;&lt;/td&gt;&lt;td&gt;高性能动画实现&lt;/td&gt;&lt;td&gt;很多库都依赖它, 无脑安装.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt;&lt;/td&gt;&lt;td&gt;手势支持&lt;/td&gt;&lt;td&gt;很多库都依赖它, 无脑安装.&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;polyfill垫片&quot;&gt;Polyfill/垫片&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;🛠&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;这里是列出常见 Polyfill&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;功能说明&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/charpeni/react-native-url-polyfill&quot;&gt;https://github.com/charpeni/react-native-url-polyfill&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供 React Native URL 对象的实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/browserify/stream-browserify&quot;&gt;https://github.com/browserify/stream-browserify&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供 Nodejs stream 模块实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/sindresorhus/query-string&quot;&gt;https://github.com/sindresorhus/query-string&lt;/a&gt;&lt;/td&gt;&lt;td&gt;提供 Nodejs querystring 模块实现&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Base64&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在 RN 中, &lt;code&gt;atob&lt;/code&gt; 和 &lt;code&gt;btoa&lt;/code&gt; 是没有被引擎实现, 这就意味着开发者要自行实现或引入 Polyfill, 在 Google &lt;code&gt;React Native base64 polyfill&lt;/code&gt; 后 &lt;a href=&quot;https://stackoverflow.com/questions/42829838/react-native-atob-btoa-not-working-without-remote-js-debugging&quot;&gt;最热门的 Stackoverflow 回答贴&lt;/a&gt; 是建议开发者使用 &lt;a href=&quot;https://github.com/mathiasbynens/base64&quot;&gt;base64&lt;/a&gt; 作为 Polyfill, 实际上这不是一个好主意, 特别是当你要处理加密货币相关的逻辑时, 性能过于羸弱, 这里强烈建议使用 &lt;a href=&quot;https://github.com/craftzdog/react-native-quick-base64&quot;&gt;react-native-quick-base64&lt;/a&gt; 作为 Polyfill, 它由 &lt;code&gt;C++&lt;/code&gt; 实现, 在我的测试中, 同一个函数, 使用 &lt;a href=&quot;https://github.com/mathiasbynens/base64&quot;&gt;base64&lt;/a&gt; 要执行 &lt;code&gt;≈2000ms&lt;/code&gt; 而使用 &lt;a href=&quot;https://github.com/craftzdog/react-native-quick-base64&quot;&gt;react-native-quick-base64&lt;/a&gt; 时仅 &lt;code&gt;≈100ms&lt;/code&gt; 就能执行完成&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Crypto&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在 RN 中, global.crypto 是未实现的, 和 base64 一样, 它的 Polyfill 有很多(&lt;a href=&quot;https://github.com/brix/crypto-js&quot;&gt;crypto-js&lt;/a&gt;, &lt;a href=&quot;https://www.npmjs.com/package/crypto-browserify&quot;&gt;crypto-browserify&lt;/a&gt;), 如果对性能有要求, 请使用 &lt;a href=&quot;https://github.com/margelo/react-native-quick-crypto&quot;&gt;react-native-quick-crypto&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Buffer&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;在 RN 中, global.buffer 是未实现的, 和 base64 一样, 它的 Polyfill 有很多(&lt;a href=&quot;https://github.com/feross/buffer&quot;&gt;buffer&lt;/a&gt;, &lt;a href=&quot;https://www.npmjs.com/package/safe-buffer&quot;&gt;safe-buffer&lt;/a&gt;), 如果对性能有要求, 请使用 &lt;a href=&quot;https://github.com/craftzdog/react-native-buffer&quot;&gt;react-native-buffer&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;应该自己实现组件&quot;&gt;应该自己实现组件&lt;/h3&gt;
+&lt;aside class=&quot;callout&quot; data-color=&quot;gray_background&quot;&gt;&lt;span class=&quot;icon&quot;&gt;👉&lt;/span&gt;&lt;div class=&quot;body&quot;&gt;&lt;p&gt;在 App 开发中, 我们程序员(苦逼)往往要根据产品和 UI 完成最终样式,  这使得 App 不像传统的 Web 后台一样使用 Element/Antd 之类一把梭, 笔者也尝试使用 Navi Base/React Native Elements, 效果并不好, 所以还是要对基础组件进行具体的操作和样式封装, 这里笔者列出常见的组件的实现方法, 当然这部分主要面向于有开发经验的程序员, 如果你刚刚入门, 笔者建议使用 Navi Base/React Native Elements 组件库.&lt;/p&gt;&lt;/div&gt;&lt;/aside&gt;
+&lt;p&gt;底部弹出框/Action Sheet: 使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;react-native-modal&lt;/a&gt; + &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;react-native-gesture-handler&lt;/a&gt; 封装&lt;/p&gt;
+&lt;p&gt;CheckBox/CheckBoxGroup: 参考 &lt;a href=&quot;https://github.com/react-native-checkbox/react-native-checkbox&quot;&gt;react-native-checkbox&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;LightBox/图片预览: 使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;react-native-modal&lt;/a&gt; + &lt;a href=&quot;https://github.com/dohooo/react-native-reanimated-carousel&quot;&gt;react-native-reanimated-carousel&lt;/a&gt; 封装&lt;/p&gt;
+&lt;h3 id=&quot;我弃用了哪些组件库&quot;&gt;我弃用了哪些组件/库&lt;/h3&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;名称&lt;/th&gt;&lt;th&gt;原因&lt;/th&gt;&lt;th&gt;替代品&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://react-native-async-storage.github.io/async-storage/docs/usage/&quot;&gt;https://react-native-async-storage.github.io/async-storage/docs/usage/&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能原因&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/mrousavy/react-native-mmkv&quot;&gt;https://github.com/mrousavy/react-native-mmkv&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/gorhom/react-native-bottom-sheet&quot;&gt;https://github.com/gorhom/react-native-bottom-sheet&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;  • &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt; 封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/expo/react-native-action-sheet&quot;&gt;https://github.com/expo/react-native-action-sheet&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;  • &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt; 封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/kcotias/react-native-gesture-bottom-sheet&quot;&gt;https://github.com/kcotias/react-native-gesture-bottom-sheet&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;使用 &lt;a href=&quot;https://github.com/react-native-modal/react-native-modal&quot;&gt;https://github.com/react-native-modal/react-native-modal&lt;/a&gt;  • &lt;a href=&quot;https://github.com/software-mansion/react-native-gesture-handler&quot;&gt;https://github.com/software-mansion/react-native-gesture-handler&lt;/a&gt; 封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://tvke.github.io/react-native-tailwindcss/index.html&quot;&gt;https://tvke.github.io/react-native-tailwindcss/index.html&lt;/a&gt;&lt;/td&gt;&lt;td&gt;可读性差&lt;/td&gt;&lt;td&gt;使用传统 StyleSheet 代替&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/react-native-elements/react-native-elements&quot;&gt;https://github.com/react-native-elements/react-native-elements&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;自行封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/arnnis/react-native-toast-notifications&quot;&gt;https://github.com/arnnis/react-native-toast-notifications&lt;/a&gt;&lt;/td&gt;&lt;td&gt;维护原因&lt;/td&gt;&lt;td&gt;自行封装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/leecade/react-native-swiper&quot;&gt;https://github.com/leecade/react-native-swiper&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能和使用&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/dohooo/react-native-reanimated-carousel&quot;&gt;https://github.com/dohooo/react-native-reanimated-carousel&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/awesomejerry/react-native-qrcode-svg&quot;&gt;https://github.com/awesomejerry/react-native-qrcode-svg&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能和更多样式支持&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/tokkozhin/react-native-qrcode-styled&quot;&gt;https://github.com/tokkozhin/react-native-qrcode-styled&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;node-libs-expo&lt;/td&gt;&lt;td&gt;参考 polyfill 部分, 不在需要这个库&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/indiespirit/react-native-chart-kit&quot;&gt;https://github.com/indiespirit/react-native-chart-kit&lt;/a&gt;&lt;/td&gt;&lt;td&gt;性能原因, 当我在页面上渲染超过五个图表时, 设备发热和卡顿异常明显.&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://github.com/margelo/react-native-graph&quot;&gt;https://github.com/margelo/react-native-graph&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2 id=&quot;monorepo&quot;&gt;Monorepo&lt;/h2&gt;
+&lt;p&gt;monorepo 在之前的文章中已经总结过, 并且内容也没有过时, 请参考: &lt;a href=&quot;https://monchilin.github.io/posts/expo-react-native-app-dev-notes/&quot;&gt;基于 Expo 的 App 开发小计&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;热更新&quot;&gt;热更新&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;https://monchilin.github.io/posts/expo-private-ota-updates-server/&quot;&gt;开发基于 Expo 的 App 并搭建私有热更新服务&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://monchilin.github.io/posts/app-ota-update-system-design-guide/&quot;&gt;App (热)更新系统设计指南&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;注意事项坑&quot;&gt;注意事项/坑&lt;/h3&gt;
+&lt;ol&gt;&lt;li&gt;在 &lt;code&gt;miui&lt;/code&gt; 的部分版本中, 文字可能无法完整显示, 这里推荐的做法是封装 &lt;code&gt;Text&lt;/code&gt; 组件, 然后指定一个默认字体.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import { Text, TextProps } from &amp;quot;react-native&amp;quot;;
+
+export function YourText(props: TextProps) {
+  return &amp;lt;Text
+    {...props}
+    allowFontScaling={false}
+    style={[props.style, {fontFamily: props.style.fontFamily || &amp;quot;roboto&amp;quot;}]}
+  /&amp;gt;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;如果你在使用 &lt;code&gt;firebase-messaging&lt;/code&gt; 和 &lt;code&gt;expo&lt;/code&gt; 时, 请注意在 Android 上通知图标可能是没有的, 这是因为如果你没有指定通知图标, Android 将使用你的应用图标作为通知图标, 但是大多数应用图标都不能作为通知图标(通知图标要求背景透明, 图标纯色), 更多细节可以看笔者为 &lt;code&gt;react-native-firebase&lt;/code&gt; 的 &lt;a href=&quot;https://github.com/invertase/react-native-firebase/pull/7369&quot;&gt;PR&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;在 Expo 49 SDK 中, &lt;code&gt;usesCleartextTraffic&lt;/code&gt; 由系统决定, 这个选项意味着应用程序是否可以访问 &lt;code&gt;http&lt;/code&gt; 资源, 开发者可以通过 &lt;code&gt;expo-build-propertites&lt;/code&gt; 配置.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;[
+  &amp;quot;expo-build-properties&amp;quot;,
+  {
+    android: {
+      // false 则不允许 http 资源
+      usesCleartextTraffic: false,
+    },
+  },
+];&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;iOS 应用的审核要求用户拒绝授予某项权限后为用户提供一个友好的跳转, 例如: 用户点击拍照后拒绝授权相机, 开发人员必须提示 &lt;code&gt;用户未授权&lt;/code&gt; 的字眼, 并且提供指向 &lt;code&gt;设置&lt;/code&gt; 的按钮, 下面是一个简单的跳转到设置的实现.&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import { Linking, Platform } from &amp;quot;react-native&amp;quot;;
+import * as IntentLauncher from &amp;quot;expo-intent-launcher&amp;quot;;
+import * as Application from &amp;quot;expo-application&amp;quot;;
+
+export namespace Camera {
+  export const goAppSetting = () =&amp;gt; {
+    if (Platform.OS === &amp;#39;ios&amp;#39;) {
+      Linking.openURL(`app-settings:`);
+    } else {
+      const activityAction = IntentLauncher.ActivityAction.APPLICATION_DETAILS_SETTINGS;
+      const options = {
+        data: `package:${Application.applicationId}`,
+      };
+
+      IntentLauncher.startActivityAsync(activityAction, options);
+    }
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;ol&gt;&lt;li&gt;&lt;code&gt;@expo/vector-icons&lt;/code&gt; 不显示图标, 这个是一个相对冷门的问题, 在 &lt;code&gt;monorepo&lt;/code&gt; 中, 如果在 App 仓库外引用 &lt;code&gt;@expo/vector-icons&lt;/code&gt; 则会导致图标不显示, 解决方式时将所有涉及到 &lt;code&gt;@expo/vector-icons&lt;/code&gt; 的代码移动到 App 里面, 笔者的复现方式如下&lt;/li&gt;&lt;/ol&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;Root
+  apps
+    app1 // App
+  shared
+    组件库 // 如果在这里引用 @expo/vector-icons 就会导致图标无法显示&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;</content:encoded><category>Coding</category></item><item><title>实现 Telegram 切换主题的动效</title><link>https://monchilin.github.io/posts/telegram-theme-switch-animation/</link><guid isPermaLink="false">429d8046-837b-810b-a0f4-c1523642fec1</guid><description>剖析 Telegram 圆形扩散/收缩切换深浅色主题的实现思路，基于 dom-to-image 截屏与 Canvas globalCompositeOperation 在网页端复刻同款动效。</description><pubDate>Thu, 12 Oct 2023 16:00:00 GMT</pubDate><content:encoded>&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-8137-b54c-ee2c435af2c0.BRaJ27at.webp&quot; alt=&quot;&quot; width=&quot;306&quot; height=&quot;431&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;在线预览: &lt;a href=&quot;https://tg-switch-themes.vercel.app/&quot;&gt;Walter White&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Telegram 是一款设计相当精良且体验良好的 App, 应用的美观度和流畅度都是业界的天花板, 前几天突发奇想想实现下 Telegram 的主题切换动效, 这篇文章主要是记录我的实现思路和过程.&lt;/p&gt;
+&lt;h2 id=&quot;分析&quot;&gt;分析&lt;/h2&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81a0-8759-fc12a67f8598.C8_BQb_k.webp&quot; alt=&quot;&quot; width=&quot;600&quot; height=&quot;1302&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;首先先分析 TG 的动画效果, 通过点击右上角的切换按钮&lt;/p&gt;
+&lt;p&gt;如果要切换到深色(dark)模式, 程序会在点击位置渲染一个圆, 圆初始很小, 随着时间流动逐渐放大, 直到占满整个屏幕, 并且被圆覆盖的部分会显示夜间模式的效果, 从而完成一个用户友好的主题切换效果.&lt;/p&gt;
+&lt;p&gt;如果要切换到亮色(light)模式, 程序会渲染一个占满屏幕的圆, 圆初始很大, 随着时间流动逐渐缩小, 直到缩小到点击的位置, 并且没有被圆覆盖的部分会显示亮色模式的效果, 从而完成一个用户友好的主题切换效果.&lt;/p&gt;
+&lt;p&gt;笔者一开始的思路是用 css + js 画一个圆, 然后动态计算圆位置, 给页面变化主题, 从而实现仅被圆覆盖的部分变换主题, 实现的时候发现思路完全是错误的, 因为 TG 的实现里圆可以仅遮盖一部分文字, 仅让文字的一部分变成新主题的颜色.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81ad-89a7-c5db852bb6e9.EvP2YWAT.webp&quot; alt=&quot;&quot; width=&quot;200&quot; height=&quot;196&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;只好 Google 一下, 然后就发现了&lt;a href=&quot;https://www.reddit.com/r/androiddev/comments/eltrvl/how_did_telegram_implement_this_theme_change/&quot;&gt;这篇帖子&lt;/a&gt;, 重点是最后一个评论, 一位叫做 &lt;code&gt;rezaiyan&lt;/code&gt; 的用户一针见血的指明了重点:&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;Don&amp;#39;t think it is complex, It takes a screenshot of the screen and shows on the screen and does a reveal animation on it and meanwhile he changes the theme of activity.&lt;br&gt;The following image shows you what happens.&lt;br&gt;&lt;a href=&quot;https://i.imgur.com/qfUiEgy.jpg&quot;&gt;Imgur&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;机翻下:&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&lt;strong&gt;不要认为它很复杂，它会截取屏幕截图并显示在屏幕上，并在其上显示动画，同时他更改活动的主题。&lt;br&gt;下图向您展示了发生的情况。&lt;/strong&gt;&lt;br&gt;&lt;a href=&quot;https://i.imgur.com/qfUiEgy.jpg&quot;&gt;Imgur&lt;/a&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;思路瞬间打开了, 这不就是笔者之前做过的刮刮乐嘛, 接下来就是实现了.&lt;/p&gt;
+&lt;h2 id=&quot;实现&quot;&gt;实现&lt;/h2&gt;
+&lt;ol&gt;&lt;li&gt;点击切换主题时截图(利用 &lt;code&gt;dom-to-image&lt;/code&gt; 实现), 然后将图片写入到 canvas 里面&lt;/li&gt;&lt;li&gt;将 canvas 添加到 html 中, 并且占满整个屏幕&lt;/li&gt;&lt;li&gt;切换主题, 此时真实的页面已经被 canvas 遮挡了, 所以切换主题后用户并不会察觉到&lt;/li&gt;&lt;li&gt;利用 &lt;a href=&quot;https://www.w3schools.com/jsref/canvas_globalcompositeoperation.asp&quot;&gt;globalCompositeOperation&lt;/a&gt; 的特性在 canvas 上进行绘制圆形.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;至此, 就实现了完整的效果, 完整代码可以至 &lt;a href=&quot;https://github.com/MonchiLin/modern-magic/tree/master/tg-switch-themes&quot;&gt;tg-switch-themes&lt;/a&gt; 下载.&lt;/p&gt;
+&lt;p&gt;如果大家觉得有意思不妨给 Github 仓库点一个小星星, 满足一下笔者的虚荣心嘻嘻.&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>五分钟速通 AASA(apple-app-site-association)</title><link>https://monchilin.github.io/posts/quick-guide-to-aasa-universal-links/</link><guid isPermaLink="false">429d8046-837b-8143-b266-f69c81111038</guid><description>面向 Expo 开发者的 iOS Universal Links 速查笔记，梳理 app.config.json 配置、apple-app-site-association 文件格式、部署路径与生效验证方法。</description><pubDate>Tue, 11 Jul 2023 16:00:00 GMT</pubDate><content:encoded>&lt;ul&gt;&lt;li&gt;[keyword]: React Native, 教程, 前端, iOS, Expo&lt;/li&gt;&lt;/ul&gt;
+&lt;h2 id=&quot;前言&quot;&gt;前言&lt;/h2&gt;
+&lt;p&gt;本文非系统性讲解, 旨在记录流程关键点, 本文主要面向用户是 Expo 开发者, 如果你是 iOS 开发者, 请使用 “&lt;strong&gt;Universal Links 教程&lt;/strong&gt;” 之类的关键词.&lt;/p&gt;
+&lt;h2 id=&quot;appconfigjson-配置&quot;&gt;app.config.json 配置&lt;/h2&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;ios&amp;quot;: {
+		&amp;quot;associatedDomains&amp;quot;: [
+      &amp;quot;applinks:你的域名例如&amp;quot;,
+			&amp;quot;applinks:spotify.com&amp;quot;
+    ],
+	}
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;aasa-文件&quot;&gt;AASA 文件&lt;/h2&gt;
+&lt;p&gt;AASA 用途自行谷歌, 这里提供一个示例的格式, 然后在本地创建一个 &lt;code&gt;apple-app-site-association&lt;/code&gt; 文件, 确保不要有什么后缀.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+    &amp;quot;applinks&amp;quot;:{
+        &amp;quot;apps&amp;quot;:[],
+        &amp;quot;details&amp;quot;:[
+            {
+                &amp;quot;appID&amp;quot;:&amp;quot;TeamID.BundleID&amp;quot;,
+                &amp;quot;paths&amp;quot;:[&amp;quot;*&amp;quot;]
+            }
+        ]
+    }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;需要修改的有两个地方&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;appID: 由 TeamID + “.” + 包名组成, 例如 Spotify 这里填写是&lt;code&gt;8W66MEA7DD.com.spotify.client&lt;/code&gt;&lt;/li&gt;&lt;li&gt;paths: 这个文件将来要放在 associatedDomains 配置的域名根目录上, paths 表示 associatedDomains 配置的域名下那些路径可以打开 app, 这里我们配置为 “*”, 表示所有路径都行, 先跑起来再说.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;经过上面两处修改, 接下来要做的就是将文件放到域名的&lt;em&gt;&lt;strong&gt;根目录&lt;/strong&gt;&lt;/em&gt; 或者&lt;strong&gt;根目录/.well-known&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OK, 这时候你可能已经很急了, 但是你先别急, 先把这个文件校验一下, 看看 JSON 格式是否合法, 如果 JSON 不合法就不会被正确识别.&lt;/p&gt;
+&lt;h2 id=&quot;成功了吗&quot;&gt;成功了吗?&lt;/h2&gt;
+&lt;p&gt;如果你运气很好, 一次就成功了, 那么, 恭喜这个 B, 但是这个概率很低, 所以建议先自我校验.&lt;/p&gt;
+&lt;p&gt;如果你和笔者一样, 配置好之后还是无法打开, 可以尝试两种验证方法.&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;手动访问你服务器的 apple-app-site-association 文件&lt;div class=&quot;children&quot;&gt;&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://xn--6qqv7i7thbp4a.com/apple-app-site-association&quot;&gt;https://你的名字.com/apple-app-site-association&lt;/a&gt; 或者 &lt;a href=&quot;https://xn--6qqv7i7thbp4a.com/.well-known/apple-app-site-association&quot;&gt;https://你的名字.com/.well-known/apple-app-site-association&lt;/a&gt; 看看是否正确返回文件&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;访问 &lt;a href=&quot;https://app-site-association.cdn-apple.com/a/v1/spotify.com&quot;&gt;app-site-association.cdn-apple.com/a/v1/spotify.com&lt;/a&gt; , 把 &lt;a href=&quot;http://spotify.com/&quot;&gt;spotify.com&lt;/a&gt; 部分换成你自己的域名, 测试是否正确返回 apple-app-site-association 的内容&lt;/li&gt;&lt;li&gt;使用 &lt;a href=&quot;https://yurl.chayev.com/&quot;&gt;yURL: Universal Links / App Links Validator (chayev.com)&lt;/a&gt; 验证, 例如 &lt;a href=&quot;http://spotify.com/&quot;&gt;spotify.com&lt;/a&gt; 的验证结果为 &lt;a href=&quot;https://yurl.chayev.com/ios-results?url=spotify.com&amp;amp;prefix=&amp;amp;bundle=&quot;&gt;yURL: Universal Links Validator (chayev.com)&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;如果你在验证过程中发现问题, 并且进行修正后 &lt;a href=&quot;https://app-site-association.cdn-apple.com/a/v1/spotify.com&quot;&gt;app-site-association.cdn-apple.com/a/v1/&lt;/a&gt;&lt;a href=&quot;http://xn--6qqv7i7thbp4a.com/&quot;&gt;你的名字.com&lt;/a&gt; 还是没有正确返回结果, 别着急, 这是 apple 的问题, 你要做的就是耐心等待 3-4 小时, 等待 apple 刷新缓存.&lt;/p&gt;
+&lt;p&gt;OK, 到这里就结束了, 祝大家码上开心.&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>什么是 DApp</title><link>https://monchilin.github.io/posts/what-is-a-dapp/</link><guid isPermaLink="false">426d8046-837b-805d-9389-f5bf322ca4f1</guid><description>从中心化转账与 Uniswap 的对比切入，拆解智能合约、JSON-RPC 读写链路、非对称加密签名，以及钱包与 EIP-1193 Provider 在 DApp 中的作用。</description><pubDate>Tue, 11 Apr 2023 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;用微信或者支付宝给朋友转 &lt;code&gt;100&lt;/code&gt; 元，中心化服务端链路：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;1. 客户端  →  带上登录态，发起 POST /api/transfer
+2. 服务端  →  校验身份，检查账户余额是否充足
+3. 数据库  →  在事务里把你的余额 -100、对方 +100&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;钱和账单都交由支付公司管理。一旦服务器宕机或者账号受限，转账就无法使用。&lt;/p&gt;
+&lt;p&gt;打开以太坊上的去中心化交易所 &lt;a href=&quot;https://app.uniswap.org/&quot;&gt;Uniswap&lt;/a&gt; 把 &lt;code&gt;100 USDC&lt;/code&gt; 换成 &lt;code&gt;ETH&lt;/code&gt;，前端都是纯静态 HTML 和 JavaScript 文件。它的前端仓库完全开源，每次发版都会构建出静态包发布到 IPFS 上，把代码克隆到本地用 &lt;code&gt;localhost&lt;/code&gt; 打开照样能发起真实交易。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Uniswap/interface/releases&quot;&gt;Uniswap 前端仓库：静态构建与 IPFS 发布记录&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;前端不链接业务后端和数据库，转账记录在哪里，转账和兑换逻辑又由谁来处理？&lt;/p&gt;
+&lt;h2 id=&quot;后端和数据库在哪&quot;&gt;后端和数据库在哪？&lt;/h2&gt;
+&lt;p&gt;区块链用&lt;strong&gt;智能合约（Smart Contract）&lt;/strong&gt;同时接管了这两件事。拿以太坊上的代币合约举例，转账逻辑简单到只有下面几行：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-solidity&quot;&gt;contract Token {
+    mapping(address =&amp;gt; uint256) public balances;
+
+    function transfer(address to, uint256 amount) external {
+        require(balances[msg.sender] &amp;gt;= amount, &amp;quot;Insufficient balance&amp;quot;);
+        balances[msg.sender] -= amount;
+        balances[to] += amount;
+    }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;balances&lt;/code&gt; 相当于记账的数据库表，&lt;code&gt;transfer()&lt;/code&gt; 则是修改余额的接口。&lt;/p&gt;
+&lt;p&gt;钱包 App 本身并不存币，你持有的 &lt;code&gt;100 USDC&lt;/code&gt; 一直记在链上 USDC 合约的 &lt;code&gt;balances&lt;/code&gt; 表里。&lt;/p&gt;
+&lt;p&gt;Uniswap 换币也是如此，它在链上部署了资金池和路由合约，收到请求后按池内储备算出汇率，直接调用代币合约修改你和资金池的余额。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/smart-contracts/&quot;&gt;以太坊文档：什么是智能合约&lt;/a&gt; · &lt;a href=&quot;https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48#code&quot;&gt;Etherscan：以太坊主网 USDC 合约代码&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;合约部署上链后会分到一个固定地址，由全网节点按代码执行并同步状态。没有哪家公司能单方面篡改它，前端和合约也随之解耦：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;官方静态网页 ─┐
+第三方聚合页 ─┼─→ 链上同一套合约（Uniswap 路由 / USDC）
+本地静态服务 ─┘&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;即便 &lt;code&gt;app.uniswap.org&lt;/code&gt; 关停，链上的合约和资产也不受影响，换任意一个前端都能继续调用同一套合约。像这样前端只管界面、核心逻辑和状态交给链上智能合约的应用，就叫 &lt;strong&gt;DApp（Decentralized Application，去中心化应用）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/dapps/&quot;&gt;以太坊文档：什么是 DApp&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;网页怎么和区块链通信&quot;&gt;网页怎么和区块链通信？&lt;/h2&gt;
+&lt;p&gt;同步完整账本的节点数据量往往超过 1 TB，不可能塞进浏览器标签页里跑。节点对外暴露了标准的 &lt;strong&gt;JSON-RPC&lt;/strong&gt; 接口，静态网页发普通的 HTTPS 请求，连上任意一台公开或商业 &lt;strong&gt;RPC 节点&lt;/strong&gt;就能通信，但「读」和「写」走的是两条路：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;读取状态  →  调单台节点 eth_call，免费且无需登录
+修改状态  →  广播链上交易，需付 Gas 并等区块确认&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;查余额或算报价不改数据，节点读本地的状态副本就能直接算出结果。转账 &lt;code&gt;100 USDC&lt;/code&gt; 或换币则要改动全网状态，单台节点说了不算，交易必须等出块节点打包进新区块、全网节点重跑一遍合约代码才算生效。为了防止死循环耗尽节点算力，发起方还要按计算量支付 &lt;strong&gt;Gas（手续费）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/apis/json-rpc/&quot;&gt;以太坊文档：JSON-RPC API&lt;/a&gt; · &lt;a href=&quot;https://ethereum.org/zh/developers/docs/transactions/&quot;&gt;以太坊文档：交易&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;没有账号密码怎么证明身份&quot;&gt;没有账号密码，怎么证明身份？&lt;/h2&gt;
+&lt;p&gt;RPC 节点完全公开，既没有用户表，也没有 Cookie 和 Session。区块链靠&lt;strong&gt;非对称加密&lt;/strong&gt;识别身份。创建账户时，本地先随机生成一把&lt;strong&gt;私钥&lt;/strong&gt;，再单向推导出公开的&lt;strong&gt;链上地址&lt;/strong&gt;（比如 &lt;code&gt;0x71C...&lt;/code&gt;，也就是 &lt;code&gt;balances&lt;/code&gt; 表里的那个键）。&lt;/p&gt;
+&lt;p&gt;发起交易时必须用私钥做数字签名，节点收到交易后从签名里反推出发送方地址，填进合约的 &lt;code&gt;msg.sender&lt;/code&gt;。没有私钥，谁也伪造不出指向你地址的签名。反过来，链上也没有「找回密码」，私钥一旦泄露，拿到它的人就能转走你名下的全部资产。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://ethereum.org/zh/developers/docs/accounts/&quot;&gt;以太坊文档：以太坊账户&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;在 Uniswap 网页上点「兑换」，发交易需要私钥签名，可一旦把私钥交给网页，脚本被劫持或混入恶意代码就会导致私钥泄露。为了隔离私钥，浏览器和区块链之间加了一层独立的&lt;strong&gt;钱包&lt;/strong&gt;（桌面端常见的是 MetaMask 扩展，移动端则是钱包 App 内置的 &lt;strong&gt;DApp 浏览器&lt;/strong&gt;）：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;1. 静态网页  →  拼好交易参数，向钱包发起签名请求
+2. 钱包应用  →  弹窗展示金额与 Gas，确认后用本地私钥签名
+3. 节点网络  →  接收钱包发来的已签名交易，广播并打包上链&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;以太坊的 EIP-1193 标准约定了网页与钱包的通信方式，网页直接调用 &lt;code&gt;window.ethereum.request()&lt;/code&gt; 发起请求：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const txHash = await window.ethereum.request({
+  method: &amp;#39;eth_sendTransaction&amp;#39;,
+  params: [transaction],
+});&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href=&quot;https://eips.ethereum.org/EIPS/eip-1193&quot;&gt;EIP-1193：以太坊 Provider JavaScript API&lt;/a&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>从 ChatGPT 的流式输出聊聊 SSE</title><link>https://monchilin.github.io/posts/openai-sse-streaming/</link><guid isPermaLink="false">437d8046-837b-817d-a515-d0b0179ab32d</guid><description>从 ChatGPT 的流式输出切入，梳理 SSE 协议格式、Express 服务端实现，以及用 fetch 和 fetch-event-source 替代原生 EventSource 的做法，覆盖分片解码、Nginx 缓冲、请求取消与 HTTP/2 并发等细节。</description><pubDate>Thu, 23 Mar 2023 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;2022 年底 ChatGPT 上线后，随着震惊世界的还有那个令人无语的流式输出（速度超慢, 而且刷新网页就要重新发提示词）。&lt;/p&gt;
+&lt;p&gt;当时用 WebSocket 用的比较多, 第一反应是也用的 WebSocket，后来才知道这是 SSE（Server-Sent Events）。&lt;/p&gt;
+&lt;p&gt;前段时间 OpenAI 开放了 GPT-3.5 Turbo API，越来越多人开始自己写 AI 对话页面，SSE 也跟着火了起来。&lt;/p&gt;
+&lt;p&gt;其实这并不是什么新技术，只是以前在业务开发中接触得比较少。过去遇到服务端主动推送数据的需求，很多开发者首先想到的都是 WebSocket。&lt;/p&gt;
+&lt;h2 id=&quot;为什么不用-websocket&quot;&gt;为什么不用 WebSocket？&lt;/h2&gt;
+&lt;p&gt;仔细想想，AI 对话其实没有太多双向通信的需求。&lt;/p&gt;
+&lt;p&gt;用户提交一个问题，服务器开始调用大模型，模型生成一点内容，服务器就往客户端发送一点内容，直到整段回答生成完毕。&lt;/p&gt;
+&lt;p&gt;整个过程中，除了最开始提交问题，基本都是服务端在向客户端发送数据。&lt;/p&gt;
+&lt;p&gt;而 WebSocket 更适合聊天室、多人游戏、协同编辑这类需要双方频繁交换数据的场景。&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;方案&lt;/th&gt;&lt;th&gt;工作方式&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;短轮询&lt;/td&gt;&lt;td&gt;客户端每隔一段时间请求一次服务器&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;长轮询&lt;/td&gt;&lt;td&gt;客户端发起请求，服务器等有数据了再返回&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;WebSocket&lt;/td&gt;&lt;td&gt;建立连接后，双方随时可以发送消息&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;SSE&lt;/td&gt;&lt;td&gt;客户端发起一次 HTTP 请求，服务端持续返回数据&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;对于普通的 AI 文本对话，SSE 已经够用了。&lt;/p&gt;
+&lt;p&gt;而且它本身就是 HTTP，不需要像传统 WebSocket 那样进行协议升级，原有的鉴权、网关、反向代理等基础设施也可以继续使用。&lt;/p&gt;
+&lt;h2 id=&quot;sse-到底是怎么传输数据的&quot;&gt;SSE 到底是怎么传输数据的？&lt;/h2&gt;
+&lt;p&gt;平时写后端接口，我们一般是等所有数据准备好之后，再一次性返回给客户端。&lt;/p&gt;
+&lt;p&gt;例如：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;res.json({
+  content: &amp;#39;你好，有什么可以帮你的吗？&amp;#39;,
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;但 HTTP 并没有规定服务器必须一次性返回完整的响应体。&lt;/p&gt;
+&lt;p&gt;服务器完全可以先返回一部分数据，过一会儿再返回另一部分，直到所有数据发送完毕。&lt;/p&gt;
+&lt;p&gt;SSE 就是利用了这一点，并在此基础上约定了一套文本格式。&lt;/p&gt;
+&lt;p&gt;直接用 curl 请求一次 OpenAI 的 Chat Completions API：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;curl -N https://api.openai.com/v1/chat/completions \
+  -H &amp;quot;Content-Type: application/json&amp;quot; \
+  -H &amp;quot;Authorization: Bearer $OPENAI_API_KEY&amp;quot; \
+  -d &amp;#39;{
+    &amp;quot;model&amp;quot;: &amp;quot;gpt-3.5-turbo&amp;quot;,
+    &amp;quot;stream&amp;quot;: true,
+    &amp;quot;messages&amp;quot;: [
+      {&amp;quot;role&amp;quot;: &amp;quot;user&amp;quot;, &amp;quot;content&amp;quot;: &amp;quot;用一句话打个招呼&amp;quot;}
+    ]
+  }&amp;#39;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;code&gt;stream: true&lt;/code&gt; 表示启用流式输出，&lt;code&gt;-N&lt;/code&gt; 则是关闭 curl 自身的输出缓冲，方便在终端观察数据是如何陆续到达的。&lt;/p&gt;
+&lt;p&gt;返回的数据大致是这样的（省略了一些与本文无关的字段）：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;data: {&amp;quot;choices&amp;quot;:[{&amp;quot;delta&amp;quot;:{&amp;quot;role&amp;quot;:&amp;quot;assistant&amp;quot;}}]}
+
+data: {&amp;quot;choices&amp;quot;:[{&amp;quot;delta&amp;quot;:{&amp;quot;content&amp;quot;:&amp;quot;你&amp;quot;}}]}
+
+data: {&amp;quot;choices&amp;quot;:[{&amp;quot;delta&amp;quot;:{&amp;quot;content&amp;quot;:&amp;quot;好！&amp;quot;}}]}
+
+data: {&amp;quot;choices&amp;quot;:[{&amp;quot;delta&amp;quot;:{&amp;quot;content&amp;quot;:&amp;quot;有什么可以帮你的吗？&amp;quot;}}]}
+
+data: {&amp;quot;choices&amp;quot;:[{&amp;quot;delta&amp;quot;:{},&amp;quot;finish_reason&amp;quot;:&amp;quot;stop&amp;quot;}]}
+
+data: [DONE]&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;可以看到，OpenAI 每次返回的并不是完整回答，而是新生成的那部分内容。前端取出 &lt;code&gt;choices[0].delta.content&lt;/code&gt;，不断追加到已有的字符串上就行了。&lt;/p&gt;
+&lt;p&gt;SSE 协议本身也很简单，消息由一行或多行文本组成，消息之间用空行隔开。&lt;/p&gt;
+&lt;p&gt;除了 &lt;code&gt;data&lt;/code&gt;，还有几个其他字段：&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;字段&lt;/th&gt;&lt;th&gt;作用&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;data&lt;/code&gt;&lt;/td&gt;&lt;td&gt;消息内容，可以是普通字符串，也可以是 JSON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;event&lt;/code&gt;&lt;/td&gt;&lt;td&gt;自定义事件名称&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;id&lt;/code&gt;&lt;/td&gt;&lt;td&gt;事件编号，可以用于断线续传&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;retry&lt;/code&gt;&lt;/td&gt;&lt;td&gt;建议客户端断线后多久重新连接，单位为毫秒&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;:&lt;/code&gt;&lt;/td&gt;&lt;td&gt;注释，通常用来发送心跳&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;比如一个文件处理服务，可以这样向前端推送任务进度：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;event: progress
+data: {&amp;quot;percent&amp;quot;:30}
+
+event: progress
+data: {&amp;quot;percent&amp;quot;:60}
+
+event: done
+data: {&amp;quot;percent&amp;quot;:100}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;OpenAI 返回的 &lt;code&gt;[DONE]&lt;/code&gt; 并不是 SSE 规定的格式，而是它自己约定的结束标记。&lt;/p&gt;
+&lt;p&gt;另外，SSE 不要求每次必须返回一个字。大模型可能一次返回几个字，也可能返回更长的一段内容。我们看到的打字机效果，有时候还经过了前端的二次处理。&lt;/p&gt;
+&lt;h2 id=&quot;自己实现一个-sse-接口&quot;&gt;自己实现一个 SSE 接口&lt;/h2&gt;
+&lt;p&gt;知道了数据格式，服务端实现起来其实没多少东西。&lt;/p&gt;
+&lt;p&gt;这里先不用接入真正的大模型，拿 Express 模拟一下逐步返回文字的过程。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import express from &amp;#39;express&amp;#39;
+
+const app = express()
+
+app.use(express.json())
+
+app.post(&amp;#39;/api/chat&amp;#39;, (req, res) =&amp;gt; {
+  res.setHeader(&amp;#39;Content-Type&amp;#39;, &amp;#39;text/event-stream; charset=utf-8&amp;#39;)
+  res.setHeader(&amp;#39;Cache-Control&amp;#39;, &amp;#39;no-store, no-transform&amp;#39;)
+  res.setHeader(&amp;#39;X-Accel-Buffering&amp;#39;, &amp;#39;no&amp;#39;)
+  res.flushHeaders()
+
+  const chunks = [&amp;#39;你&amp;#39;, &amp;#39;好&amp;#39;, &amp;#39;，&amp;#39;, &amp;#39;欢迎&amp;#39;, &amp;#39;使用&amp;#39;, &amp;#39; SSE&amp;#39;, &amp;#39;。&amp;#39;]
+  let index = 0
+
+  const timer = setInterval(() =&amp;gt; {
+    if (index &amp;gt;= chunks.length) {
+      clearInterval(timer)
+      res.write(&amp;#39;data: [DONE]\n\n&amp;#39;)
+      res.end()
+      return
+    }
+
+    const data = JSON.stringify({
+      choices: [
+        {
+          delta: {
+            content: chunks[index++],
+          },
+        },
+      ],
+    })
+
+    res.write(`data: ${data}\n\n`)
+  }, 150)
+
+  res.on(&amp;#39;close&amp;#39;, () =&amp;gt; {
+    clearInterval(timer)
+  })
+})
+
+app.listen(3000)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;和平时写接口最大的区别就是，这里没有直接调用 &lt;code&gt;res.json()&lt;/code&gt; 返回完整数据，而是通过 &lt;code&gt;res.write()&lt;/code&gt; 一点一点地写入响应体，最后再调用 &lt;code&gt;res.end()&lt;/code&gt; 结束响应。&lt;/p&gt;
+&lt;p&gt;其中 &lt;code&gt;flushHeaders()&lt;/code&gt; 是为了提前将响应头发给客户端。否则 Node.js 通常会等到第一次写入响应体时，才把响应头一起发出去。&lt;/p&gt;
+&lt;p&gt;实际接入 OpenAI 时，把这里的定时器换成对上游模型响应流的读取就行。&lt;/p&gt;
+&lt;p&gt;之所以需要自己的后端转发，而不是浏览器直接请求 OpenAI，除了避免暴露 API Key，通常还需要在这一层处理用户鉴权、额度限制和对话记录等业务逻辑。&lt;/p&gt;
+&lt;h2 id=&quot;为什么接-ai-接口时不直接用-eventsource&quot;&gt;为什么接 AI 接口时不直接用 EventSource？&lt;/h2&gt;
+&lt;p&gt;浏览器其实早就内置了一个专门接收 SSE 的 API。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;const es = new EventSource(&amp;#39;/api/stream&amp;#39;)
+
+es.onmessage = (event) =&amp;gt; {
+  console.log(event.data)
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;非常方便，连 SSE 格式解析和断线重连都帮你做好了。&lt;/p&gt;
+&lt;p&gt;但拿它来做 AI 对话，就会发现两个比较尴尬的问题。&lt;/p&gt;
+&lt;p&gt;首先，&lt;code&gt;EventSource&lt;/code&gt; 只能发 GET 请求。&lt;/p&gt;
+&lt;p&gt;大模型接口通常需要提交多轮聊天记录、系统提示词、模型名称等参数，显然不适合全部塞进 URL。&lt;/p&gt;
+&lt;p&gt;其次，&lt;code&gt;EventSource&lt;/code&gt; 不支持自定义请求头。如果项目使用 Bearer Token 鉴权，就没办法直接设置 &lt;code&gt;Authorization&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;当然，也可以先发一个 POST 请求创建生成任务，再用 EventSource 通过任务 ID 订阅生成结果。不过对于普通的 AI 对话页面，直接使用 &lt;code&gt;fetch&lt;/code&gt; 会更简单。&lt;/p&gt;
+&lt;p&gt;这里不要把 SSE 和 EventSource 混为一谈。前者是数据传输格式，后者只是浏览器提供的一种接收方式。&lt;/p&gt;
+&lt;h2 id=&quot;使用-fetch-接收-sse&quot;&gt;使用 fetch 接收 SSE&lt;/h2&gt;
+&lt;p&gt;平时我们使用 fetch 时，拿到响应之后一般会直接调用：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;const data = await response.json()&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;但是 &lt;code&gt;response.json()&lt;/code&gt; 要等整个响应体接收完成之后才能返回结果，这样就失去了流式输出的意义。&lt;/p&gt;
+&lt;p&gt;实际上，fetch 返回的 &lt;code&gt;response.body&lt;/code&gt; 是一个 &lt;code&gt;ReadableStream&lt;/code&gt;，可以通过 &lt;code&gt;getReader()&lt;/code&gt; 主动读取其中的数据。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const reader = response.body.getReader()
+
+while (true) {
+  const { done, value } = await reader.read()
+
+  if (done) break
+
+  console.log(value)
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;每次拿到的 &lt;code&gt;value&lt;/code&gt; 都是一段 &lt;code&gt;Uint8Array&lt;/code&gt;，需要先转换成字符串：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const decoder = new TextDecoder()
+
+const text = decoder.decode(value, { stream: true })&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;写到这里看起来已经差不多了，但真正接入接口之后，有两个很容易遇到的问题。&lt;/p&gt;
+&lt;h3 id=&quot;一次-read-不一定是一条完整的-sse-消息&quot;&gt;一次 read() 不一定是一条完整的 SSE 消息&lt;/h3&gt;
+&lt;p&gt;很多人第一次写 SSE 解析时，会很自然地这样处理：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;const text = decoder.decode(value)
+const data = JSON.parse(text.replace(&amp;#39;data: &amp;#39;, &amp;#39;&amp;#39;))&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;本地测试可能完全正常，但是上线之后，偶尔就会出现 JSON 解析错误。&lt;/p&gt;
+&lt;p&gt;因为服务端调用一次 &lt;code&gt;res.write()&lt;/code&gt;，并不意味着客户端也能通过一次 &lt;code&gt;reader.read()&lt;/code&gt; 完整接收到对应的数据。&lt;/p&gt;
+&lt;p&gt;例如，服务器发送的是：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;data: {&amp;quot;content&amp;quot;:&amp;quot;你好&amp;quot;}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;客户端却可能分两次收到：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;data: {&amp;quot;content&amp;quot;:&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;&amp;quot;你好&amp;quot;}\n\n&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;反过来也一样，两条甚至更多条 SSE 消息可能合并在一次读取中。&lt;/p&gt;
+&lt;p&gt;所以我们需要一个 buffer，把每次收到的数据先拼起来，等找到完整的消息边界之后再解析。&lt;/p&gt;
+&lt;h3 id=&quot;中文字符也可能被拆开&quot;&gt;中文字符也可能被拆开&lt;/h3&gt;
+&lt;p&gt;这个问题比 JSON 截断更细一点。&lt;/p&gt;
+&lt;p&gt;例如汉字「你」，UTF-8 编码是三个字节：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;E4 BD A0&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;网络传输过程中，第一次可能只读到 &lt;code&gt;E4 BD&lt;/code&gt;，第二次才读到剩下的 &lt;code&gt;A0&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;如果每次都独立调用 &lt;code&gt;decoder.decode()&lt;/code&gt;，解码器就可能认为当前字节是不完整的 UTF-8 字符，然后输出乱码。&lt;/p&gt;
+&lt;p&gt;这就是为什么前面的 &lt;code&gt;decode&lt;/code&gt; 要加上 &lt;code&gt;stream: true&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;它会将暂时不完整的字节留在内部，等下一批数据到达后继续解码。&lt;/p&gt;
+&lt;p&gt;这里实际上有两层缓冲：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;TextDecoder 负责解决字符被拆开的问题。&lt;/li&gt;&lt;li&gt;自己维护的 buffer 负责解决 SSE 消息被拆开的问题。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;搞明白这两点之后，就可以把整个读取过程封装起来了。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;async function streamChat(
+  messages: Array&amp;lt;{ role: string; content: string }&amp;gt;,
+  onDelta: (text: string) =&amp;gt; void,
+  signal?: AbortSignal,
+) {
+  const response = await fetch(&amp;#39;/api/chat&amp;#39;, {
+    method: &amp;#39;POST&amp;#39;,
+    headers: {
+      &amp;#39;Content-Type&amp;#39;: &amp;#39;application/json&amp;#39;,
+      Accept: &amp;#39;text/event-stream&amp;#39;,
+    },
+    body: JSON.stringify({ messages }),
+    signal,
+  })
+
+  if (!response.ok || !response.body) {
+    throw new Error(`请求失败：${response.status}`)
+  }
+
+  if (!response.headers.get(&amp;#39;content-type&amp;#39;)?.startsWith(&amp;#39;text/event-stream&amp;#39;)) {
+    throw new Error(&amp;#39;响应不是 SSE 数据流&amp;#39;)
+  }
+
+  const reader = response.body.getReader()
+  const decoder = new TextDecoder()
+
+  let buffer = &amp;#39;&amp;#39;
+  let dataLines: string[] = []
+
+  try {
+    while (true) {
+      const { done, value } = await reader.read()
+
+      buffer += done
+        ? decoder.decode()
+        : decoder.decode(value, { stream: true })
+
+      let index: number
+
+      while ((index = buffer.indexOf(&amp;#39;\n&amp;#39;)) !== -1) {
+        const line = buffer.slice(0, index).replace(/\r$/, &amp;#39;&amp;#39;)
+        buffer = buffer.slice(index + 1)
+
+        // 遇到空行，说明一条 SSE 消息接收完成
+        if (line === &amp;#39;&amp;#39;) {
+          if (!dataLines.length) continue
+
+          const data = dataLines.join(&amp;#39;\n&amp;#39;)
+          dataLines = []
+
+          if (data === &amp;#39;[DONE]&amp;#39;) return
+
+          const parsed = JSON.parse(data)
+          const text = parsed.choices?.[0]?.delta?.content
+
+          if (typeof text === &amp;#39;string&amp;#39;) {
+            onDelta(text)
+          }
+
+          continue
+        }
+
+        if (line.startsWith(&amp;#39;data:&amp;#39;)) {
+          dataLines.push(line.slice(5).replace(/^ /, &amp;#39;&amp;#39;))
+        }
+      }
+
+      if (done) {
+        throw new Error(&amp;#39;响应流意外结束&amp;#39;)
+      }
+    }
+  } finally {
+    await reader.cancel().catch(() =&amp;gt; {})
+    reader.releaseLock()
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这份代码只针对 OpenAI Chat Completions 的文本推流做了处理，没有实现完整的 SSE 协议。如果项目还需要自定义事件、事件 ID、断线续传等功能，没必要再继续手写解析器，直接使用现成的库更方便。&lt;/p&gt;
+&lt;h2 id=&quot;使用-fetch-event-source&quot;&gt;使用 fetch-event-source&lt;/h2&gt;
+&lt;p&gt;微软开源的 &lt;code&gt;@microsoft/fetch-event-source&lt;/code&gt; 就是一个基于 fetch 实现的 SSE 客户端。&lt;/p&gt;
+&lt;p&gt;它解决了原生 EventSource 无法发送 POST 和自定义请求头的问题，同时帮我们处理了数据流解析。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import { fetchEventSource } from &amp;#39;@microsoft/fetch-event-source&amp;#39;
+
+const controller = new AbortController()
+let finished = false
+
+await fetchEventSource(&amp;#39;/api/chat&amp;#39;, {
+  method: &amp;#39;POST&amp;#39;,
+  headers: {
+    &amp;#39;Content-Type&amp;#39;: &amp;#39;application/json&amp;#39;,
+  },
+  body: JSON.stringify({ messages }),
+  signal: controller.signal,
+
+  openWhenHidden: true,
+
+  async onopen(res) {
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`)
+    }
+
+    if (!res.headers.get(&amp;#39;content-type&amp;#39;)?.startsWith(&amp;#39;text/event-stream&amp;#39;)) {
+      throw new Error(&amp;#39;响应不是 SSE 数据流&amp;#39;)
+    }
+  },
+
+  onmessage(event) {
+    if (event.data === &amp;#39;[DONE]&amp;#39;) {
+      finished = true
+      return
+    }
+
+    if (!event.data) return
+
+    const data = JSON.parse(event.data)
+    const text = data.choices?.[0]?.delta?.content
+
+    if (typeof text === &amp;#39;string&amp;#39;) {
+      console.log(text)
+    }
+  },
+
+  onclose() {
+    if (!finished) {
+      throw new Error(&amp;#39;生成尚未完成，连接已关闭&amp;#39;)
+    }
+  },
+
+  onerror(error) {
+    throw error
+  },
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这个库用起来很方便，不过有两个默认行为放在 AI 对话场景中不太合适。&lt;/p&gt;
+&lt;h3 id=&quot;切换标签页可能导致重新生成&quot;&gt;切换标签页可能导致重新生成&lt;/h3&gt;
+&lt;p&gt; &lt;code&gt;@microsoft/fetch-event-source&lt;/code&gt; 的&lt;code&gt;openWhenHidden&lt;/code&gt; 默认是 &lt;code&gt;false&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;库内部会监听 &lt;code&gt;visibilitychange&lt;/code&gt; 事件，当用户切换到其他标签页时，主动关闭当前连接；切回来之后，再重新发起请求。&lt;/p&gt;
+&lt;p&gt;对于股票行情、消息通知这类实时订阅，这么做没什么问题。&lt;/p&gt;
+&lt;p&gt;但是 AI 对话不一样。用户可能只是切到另一个标签页查资料，回来之后却发现刚才的回答重新生成了一遍。&lt;/p&gt;
+&lt;p&gt;因为重新发送原来的 POST 请求，通常意味着重新调用一次大模型，而不是接着之前的进度继续生成。&lt;/p&gt;
+&lt;p&gt;所以这里要显式设置：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;openWhenHidden: true&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;请求失败后不应该随便重试&quot;&gt;请求失败后不应该随便重试&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;fetch-event-source&lt;/code&gt; 默认还会自动重试失败的请求。&lt;/p&gt;
+&lt;p&gt;例如，用户登录过期，接口返回了 401。如果没有在 &lt;code&gt;onerror&lt;/code&gt; 里抛出异常，客户端就可能不断发送相同的请求。&lt;/p&gt;
+&lt;p&gt;更麻烦的是，有时候请求失败并不代表后端没有执行。&lt;/p&gt;
+&lt;p&gt;可能是模型已经开始生成了，只是浏览器和后端之间的连接断了。此时重新发送请求，就有可能启动第二次生成任务。&lt;/p&gt;
+&lt;p&gt;所以在没有实现幂等和任务恢复机制之前，我更倾向于直接关闭自动重试：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;onerror(error) {
+  throw error
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;由用户主动决定是否重新生成。&lt;/p&gt;
+&lt;p&gt;如果想实现真正的断线续传，就需要在后端保存生成任务和已经输出的内容。客户端重连时，应该继续订阅原来的任务，而不是把原来的问题再提交一遍。&lt;/p&gt;
+&lt;h2 id=&quot;上线后为什么突然没有流式效果了&quot;&gt;上线后为什么突然没有流式效果了？&lt;/h2&gt;
+&lt;p&gt;还有一种比较典型的情况：本地开发时，文字都是陆续显示的，部署上线之后，却变成了等几秒钟再一次性显示整段回答。&lt;/p&gt;
+&lt;p&gt;如果前端代码没有变化，优先检查请求中间经过的代理。&lt;/p&gt;
+&lt;p&gt;比如：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;浏览器 → Nginx → Node.js → OpenAI&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;Node.js 每次都正常调用 &lt;code&gt;res.write()&lt;/code&gt;，但是 Nginx 默认开启了 &lt;code&gt;proxy_buffering&lt;/code&gt;，可能会先把上游返回的数据攒在缓冲区里，再向浏览器发送。&lt;/p&gt;
+&lt;p&gt;结果就是后端确实在流式输出，浏览器却没有及时收到。&lt;/p&gt;
+&lt;p&gt;可以在服务端返回下面这个响应头：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;X-Accel-Buffering: no&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;也可以直接在 Nginx 中针对 SSE 接口关闭缓冲：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;location /api/chat {
+    proxy_pass http://127.0.0.1:3000;
+    proxy_http_version 1.1;
+    proxy_set_header Connection &amp;quot;&amp;quot;;
+
+    proxy_buffering off;
+    proxy_cache off;
+    gzip off;
+
+    proxy_read_timeout 120s;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;除了 Nginx，还需要检查 Node.js 的 compression 中间件、CDN 和其他网关是否也对响应进行了缓冲或压缩。&lt;/p&gt;
+&lt;p&gt;排查这类问题时，可以先用 &lt;code&gt;curl -N&lt;/code&gt; 直接访问 Node.js 服务，再通过公网域名访问。如果前者正常推流，后者不正常，就有理由怀疑是中间代理的问题。&lt;/p&gt;
+&lt;h2 id=&quot;停止生成不是简单地停止渲染&quot;&gt;停止生成不是简单地停止渲染&lt;/h2&gt;
+&lt;p&gt;AI 对话页面一般都有一个「停止生成」按钮，前端通过 AbortController 就可以实现。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;const controller = new AbortController()
+
+streamChat(messages, onDelta, controller.signal)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;点击停止按钮：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;controller.abort()&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;但这里有一个容易忽略的问题。&lt;/p&gt;
+&lt;p&gt;浏览器取消的只是自己和后端之间的请求，而后端和 OpenAI 之间还有另一条请求。&lt;/p&gt;
+&lt;p&gt;如果后端没有处理，模型可能还在继续生成，只是用户已经收不到这些内容了。&lt;/p&gt;
+&lt;p&gt;因此，后端也需要监听响应连接的关闭事件，并将取消操作传递给上游。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;const upstreamController = new AbortController()
+
+res.on(&amp;#39;close&amp;#39;, () =&amp;gt; {
+  if (!res.writableEnded) {
+    upstreamController.abort()
+  }
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;后端调用模型接口时，再将 &lt;code&gt;upstreamController.signal&lt;/code&gt; 传进去。&lt;/p&gt;
+&lt;p&gt;这样可以尽量减少用户不再需要的生成任务，不过已经产生的计算和费用并不会因为取消请求而撤销。&lt;/p&gt;
+&lt;p&gt;前端也要区分主动取消和真正的网络错误。用户主动停止生成时，保留已经生成的内容就可以了，没必要再弹一个「请求失败」。&lt;/p&gt;
+&lt;h2 id=&quot;多个-sse-请求会占满浏览器连接吗&quot;&gt;多个 SSE 请求会占满浏览器连接吗？&lt;/h2&gt;
+&lt;p&gt;在 HTTP/1.1 下，浏览器对同一个域名通常只有 6 条并发连接，这个数量还是跨标签页共享的。&lt;/p&gt;
+&lt;p&gt;假设一个基于 HTTP/1.1 的 AI 站点（&lt;code&gt;https://chat.example.com&lt;/code&gt;），每个标签页打开后都会挂一条全局通知 SSE（&lt;code&gt;/api/notifications&lt;/code&gt;），同时用户还在好几个标签页里并行提问：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;Tab 1：/api/notifications（占 1 条） + /api/chat 生成中（占 1 条）
+Tab 2：/api/notifications（占 1 条） + /api/chat 生成中（占 1 条）
+Tab 3：/api/notifications（占 1 条） + /api/chat 生成中（占 1 条）
+--------------------------------------------------------------
+同域名 6 条 HTTP/1.1 连接已全部占满
+
+Tab 4：打开站点，请求 /api/conversations 或页面 HTML → 一直 Pending&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;普通 HTTP 接口很快就会结束，所以平时不太容易感受到这个限制。&lt;/p&gt;
+&lt;p&gt;但是 SSE 不一样，一次 AI 对话可能会持续几十秒。如果网站同时还有消息通知、任务进度等长时间存在的 SSE 连接，再多开几个标签页，就可能导致普通接口也开始排队。&lt;/p&gt;
+&lt;p&gt;HTTP/2 的多路复用可以很好地缓解这个问题。多个 HTTP 请求可以共享同一条底层连接，不需要为每个 SSE 请求单独占用一条 TCP 连接。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;HTTP/1.1：每个未结束的 SSE 独占 1 条 TCP 连接（同域名上限 6 条）
+  连接 1 → /api/chat (Tab 1)
+  连接 2 → /api/chat (Tab 2)
+  ...
+  连接 6 → /api/notifications (Tab 6)
+  第 7 个普通请求 /api/user → 排队等待
+
+HTTP/2：所有请求复用同 1 条 TCP 连接，各自作为独立 Stream 并发传输
+  连接 1（同一个 Connection ID）
+    ├─ Stream 1 → /api/chat (Tab 1)
+    ├─ Stream 3 → /api/chat (Tab 2)
+    ├─ Stream 5 → /api/notifications
+    └─ Stream 7 → /api/user（不受前面 SSE 阻塞，立刻返回）&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;总结&quot;&gt;总结&lt;/h2&gt;
+&lt;p&gt;SSE 本身没有太多复杂的东西，本质是服务器不直接结束 HTTP 响应，而是持续往响应体里写数据，再通过固定的文本格式告诉客户端哪里是一条完整的消息。&lt;/p&gt;
+&lt;p&gt;真正容易踩坑的是网络传输的分片、代理缓冲、自动重试，以及客户端和服务端之间的任务取消。&lt;/p&gt;
+&lt;p&gt;如果只是接入一个普通的 AI 对话接口，使用 &lt;code&gt;fetch-event-source&lt;/code&gt; 就已经能解决大部分问题。但还是值得自己写一次基于 fetch 和 ReadableStream 的实现，尤其是理解为什么一次 &lt;code&gt;reader.read()&lt;/code&gt; 不能直接当成一条完整的业务消息。&lt;/p&gt;
+&lt;h2 id=&quot;参考资料&quot;&gt;参考资料&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://html.spec.whatwg.org/multipage/server-sent-events.html&quot;&gt;WHATWG — Server-Sent Events&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://platform.openai.com/docs/api-reference/chat/create&quot;&gt;OpenAI — Chat API Reference&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events&quot;&gt;MDN — Using server-sent events&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Azure/fetch-event-source&quot;&gt;GitHub — Azure/fetch-event-source&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content:encoded><category>Coding</category></item><item><title>一些提升前端体验的方案</title><link>https://monchilin.github.io/posts/obscure-frontend-optimization-tips/</link><guid isPermaLink="false">193d8046-837b-8096-b483-c2d0d5dc8398</guid><description>提升前端体验的小众方法收集</description><pubDate>Sat, 11 Mar 2023 16:00:00 GMT</pubDate><content:encoded>&lt;blockquote&gt;&lt;p&gt;持续更新中… 最近更新: 2026年6 月12 日&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h2 id=&quot;网页更新提醒&quot;&gt;网页更新提醒&lt;/h2&gt;
+&lt;p&gt;做后台系统或工具类网页经常碰到修完 bug 发了版之后，用户运行的还是旧版本，因为用户标签页可能一直没刷新。&lt;/p&gt;
+&lt;p&gt;相较于App, 网页检测更新其实不用加接口。打包工具每次构建都会给 &lt;code&gt;index.html&lt;/code&gt; 里的入口 &lt;code&gt;&amp;lt;script&amp;gt;&lt;/code&gt; 换上新 hash，前端监听一下 &lt;code&gt;visibilitychange&lt;/code&gt;，等用户从别的标签页切回来时重新拉一遍 &lt;code&gt;index.html&lt;/code&gt;，对比脚本名有没有变化就行，比挂个定时器一直轮询还要方便。唯一要注意的是别缓存 &lt;code&gt;index.html&lt;/code&gt; ，服务端和 CDN 得给它配上 &lt;code&gt;Cache-Control: no-cache&lt;/code&gt;。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;let current = &amp;#39;&amp;#39;
+
+const getScripts = async () =&amp;gt; {
+  const html = await fetch(&amp;#39;/&amp;#39;, { cache: &amp;#39;no-store&amp;#39; }).then((r) =&amp;gt; r.text())
+  return [...html.matchAll(/&amp;lt;script[^&amp;gt;]+src=[&amp;quot;&amp;#39;]([^&amp;quot;&amp;#39;]+)[&amp;quot;&amp;#39;]/gi)]
+    .map((m) =&amp;gt; m[1])
+    .join(&amp;#39;,&amp;#39;)
+}
+
+getScripts().then((s) =&amp;gt; { current = s })
+
+document.addEventListener(&amp;#39;visibilitychange&amp;#39;, async () =&amp;gt; {
+  if (document.visibilityState !== &amp;#39;visible&amp;#39; || !current) return
+  if ((await getScripts()) !== current) {
+    // 弹提示，或者记个标记等下次切路由时整页跳转
+  }
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;检测到新版最好不要直接 &lt;code&gt;location.reload()&lt;/code&gt;，如果用户正在填表单会直接 &lt;code&gt;reload&lt;/code&gt;会把没保存的内容全清空。更好的办法是在角落弹个不挡操作的提示，让用户自己点刷新。&lt;/p&gt;
+&lt;p&gt;纯浏览或者查数据的页面甚至可以不弹窗，只在内存里记个标记，等用户下一次点菜单跳转时，在路由守卫里拦下来改成整页跳转，跳过去顺便就把新版加载出来了。&lt;/p&gt;
+&lt;h2 id=&quot;延迟展示-loading&quot;&gt;延迟展示 Loading&lt;/h2&gt;
+&lt;p&gt;很多页面发请求之前习惯立刻把 &lt;code&gt;loading&lt;/code&gt; 置为 &lt;code&gt;true&lt;/code&gt;，如果接口五六十毫秒就返回了，转圈图标或者骨架屏在屏幕上闪一下就没了，视觉上反而不舒服。&lt;/p&gt;
+&lt;p&gt;更好的做法是给 Loading 加个延迟，比如请求超过 150~200ms 还没回来再显示。这样大部分快接口直接出结果，用户根本看不到转圈。&lt;/p&gt;
+&lt;p&gt;不过光加延迟还不够。假如延迟设了 200ms，接口刚好在第 210ms 返回，Loading 出来晃了 10ms 又消失，照样会闪。所以通常还要配一个最小停留时长，只要 Loading 已经显示出来了，哪怕接口紧接着回来，也让它至少待够 300~500ms 再收起。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;async function withSmartLoading(task, setLoading, delay = 200, minShow = 400) {
+  let shownAt = 0
+  const timer = setTimeout(() =&amp;gt; {
+    shownAt = Date.now()
+    setLoading(true)
+  }, delay)
+
+  try {
+    return await task()
+  } finally {
+    clearTimeout(timer)
+    if (shownAt) {
+      const rest = minShow - (Date.now() - shownAt)
+      if (rest &amp;gt; 0) await new Promise((r) =&amp;gt; setTimeout(r, rest))
+      setLoading(false)
+    }
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;跨标签页状态同步&quot;&gt;跨标签页状态同步&lt;/h2&gt;
+&lt;p&gt;在用户同时开着两三个同站标签页的场景中。在 A 页点了退出登录、切了深色模式或者换了工作区，切回 B 页发现还是老状态，主题没跟着变虽然不是大事，但如果已经退出登录或切了租户，B 页继续操作很可能直接报错。&lt;/p&gt;
+&lt;p&gt;早年的解决方案是 &lt;code&gt;localStorage&lt;/code&gt; 配合 &lt;code&gt;storage&lt;/code&gt; 事件来做跨页通信，但它只能存字符串，写同样的值还不会触发事件。现在直接用原生的 &lt;code&gt;BroadcastChannel&lt;/code&gt; 就行，同源的标签页连上同一个频道名就能直接传对象，而且消息只推给其他标签页，当前页不会自己收到，省得防死循环。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const channel = new BroadcastChannel(&amp;#39;app-sync&amp;#39;)
+
+// 状态变更时广播出去
+function logout() {
+  clearToken()
+  channel.postMessage({ type: &amp;#39;logout&amp;#39; })
+}
+
+// 其他同源标签页实时收到
+channel.onmessage = ({ data }) =&amp;gt; {
+  if (data.type === &amp;#39;logout&amp;#39;) location.href = &amp;#39;/login&amp;#39;
+  if (data.type === &amp;#39;theme&amp;#39;) applyTheme(data.value)
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;主流浏览器早就都支持了，Safari 从 15.4 起也能直接用。不过 &lt;code&gt;BroadcastChannel&lt;/code&gt; 只管当前正开着的标签页，不会持久化历史消息，之后新开的页面还是得照旧从本地存储或接口读初始状态。如果是在局部组件里临时建的频道，组件销毁时记得调一下 &lt;code&gt;channel.close()&lt;/code&gt;。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/431d8046-837b-801d-ac09-fd752c423f3b.B-FOt7cM.webp&quot; alt=&quot;&quot; width=&quot;1286&quot; height=&quot;1119&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;防止滚动条让页面横跳&quot;&gt;防止滚动条让页面横跳&lt;/h2&gt;
+&lt;p&gt;在 Windows 上做居中布局经常会看到一个很影响观感的现象。从一页短内容切到长内容，或者打开弹窗给页面加上 &lt;code&gt;overflow: hidden&lt;/code&gt; 锁滚动时，右侧那条十几像素宽的经典滚动条一出现或一消失，整个页面的内容会跟着左右猛跳一下。Mac 上默认用悬浮滚动条不占宽度，很多用 Mac 开发的同学平时根本注意不到。&lt;/p&gt;
+&lt;p&gt;以前为了解决这个抖动，要么把 &lt;code&gt;overflow-y: scroll&lt;/code&gt; 写死让右侧永远挂着一条灰槽，要么开弹窗时用 JS 算 &lt;code&gt;window.innerWidth - document.documentElement.clientWidth&lt;/code&gt; 再给 &lt;code&gt;body&lt;/code&gt; 补一段 &lt;code&gt;padding-right&lt;/code&gt;。现在一行 CSS 就能解决，直接给滚动容器加上 &lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter&quot;&gt;&lt;code&gt;scrollbar-gutter: stable&lt;/code&gt;&lt;/a&gt;。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;html {
+  scrollbar-gutter: stable;
+}
+
+/* 如果页面严格要求视觉居中，可以两边对称预留 */
+.container {
+  overflow-y: auto;
+  scrollbar-gutter: stable both-edges;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;加上 &lt;code&gt;stable&lt;/code&gt; 之后，只要容器的 &lt;code&gt;overflow&lt;/code&gt; 是 &lt;code&gt;auto&lt;/code&gt;、&lt;code&gt;scroll&lt;/code&gt; 或 &lt;code&gt;hidden&lt;/code&gt;，在经典滚动条环境下都会提前把槽位留出来，开关弹窗和内容长短变化时页面就不会再晃。悬浮滚动条环境下它不会额外占空间，所以对 Mac 用户也没副作用。&lt;/p&gt;
+&lt;p&gt;不过如果项目里用了自带锁滚动逻辑的弹窗组件库，不少库默认还是会用 JS 往 &lt;code&gt;body&lt;/code&gt; 上补 &lt;code&gt;padding-right&lt;/code&gt;，和 &lt;code&gt;scrollbar-gutter: stable&lt;/code&gt; 叠在一起反而会往左多挤出一条空白，用之前留意把组件库自带的关掉或者二选一。&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/436d8046-837b-8043-a63f-cb5279c3e5ff.Bu_mUdMr.webp&quot; alt=&quot;&quot; width=&quot;1305&quot; height=&quot;706&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;点击前预加载&quot;&gt;点击前预加载&lt;/h2&gt;
+&lt;p&gt;点一个站内链接，通常要等松开鼠标触发 &lt;code&gt;click&lt;/code&gt;，页面才开始切路由、下载新页面的 JS(懒加载)，然后等组件挂载再调用接口获取数据。这一套流程跑下来，多少会影响一些用户体验。其实在 &lt;code&gt;click&lt;/code&gt; 真正触发之前有两段现成的时间差，鼠标移到链接上停顿准备点时一般有两三百毫秒，就算不悬停直接点，从 &lt;code&gt;pointerdown&lt;/code&gt; 按下到松开也有 60~150ms，前端可以做一个提前数据加载。&lt;/p&gt;
+&lt;p&gt;以前常见的做法是 &lt;code&gt;IntersectionObserver&lt;/code&gt; 做视口预加载，链接一滚进屏幕就把目标页全拉下来。链接少的文档站这么干没问题，可是换成商品列表或后台表格，一屏几十条链接同时发请求太费流量，还有可能没风控，而且光下完 JS 不调用接口，打开后等数据。更克制的办法是按交互意图触发，鼠标悬停五六十毫秒再拉，过滤掉随手扫过的情况，并且 &lt;code&gt;pointerdown&lt;/code&gt; 时直接触发，这样移动端也能兼容。以 Vue Router 4 为例，不用去改业务里一堆 &lt;code&gt;&amp;lt;router-link&amp;gt;&lt;/code&gt;，在 &lt;code&gt;document&lt;/code&gt; 上挂一层事件委托就行。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const loaded = new WeakSet()
+
+function preload(router, path) {
+  if (navigator.connection?.saveData) return
+  const resolved = router.resolve(path)
+  for (const record of resolved.matched) {
+    Object.values(record.components || {}).forEach((comp) =&amp;gt; {
+      if (typeof comp === &amp;#39;function&amp;#39; &amp;amp;&amp;amp; !loaded.has(comp)) {
+        loaded.add(comp)
+        comp().catch(() =&amp;gt; loaded.delete(comp))
+      }
+    })
+    record.meta?.preload?.(resolved)
+  }
+}
+
+let timer
+const getPath = (e) =&amp;gt; {
+  const a = e.target?.closest?.(&amp;#39;a[href]&amp;#39;)
+  if (!a || a.origin !== location.origin || a.target) return null
+  return a.pathname + a.search
+}
+
+document.addEventListener(&amp;#39;pointerover&amp;#39;, (e) =&amp;gt; {
+  clearTimeout(timer)
+  const path = getPath(e)
+  if (path) timer = setTimeout(() =&amp;gt; preload(router, path), 65)
+})
+
+document.addEventListener(&amp;#39;pointerdown&amp;#39;, (e) =&amp;gt; {
+  const path = getPath(e)
+  if (path) preload(router, path)
+})&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;这里借 &lt;code&gt;router.resolve(path).matched&lt;/code&gt; 拿到目标路由的匹配记录，把懒加载组件函数提前调一遍，连嵌套路由的父子 chunk 也会一起下进缓存。要是路由的 &lt;code&gt;meta&lt;/code&gt; 里挂了数据预取函数，配合 TanStack Query 的 &lt;code&gt;prefetchQuery&lt;/code&gt; 这类带缓存去重的请求层，就能把接口数据也提前获取到，悬停完再按下也不会重复发请求。&lt;/p&gt;
+&lt;p&gt;不少框架和路由库其实已经把这套逻辑内置好了。像 TanStack Router 配一句 &lt;code&gt;defaultPreload: &amp;#39;intent&amp;#39;&lt;/code&gt;，悬停 50ms、聚焦或触摸时就会自动把代码和 &lt;code&gt;loader&lt;/code&gt; 数据一起拉下来。Nuxt 的 &lt;code&gt;&amp;lt;NuxtLink&amp;gt;&lt;/code&gt; 也支持改成 &lt;code&gt;prefetch-on=&amp;quot;interaction&amp;quot;&lt;/code&gt;，避免列表页一滚进视口就发一堆无用请求。&lt;/p&gt;
+&lt;h2 id=&quot;用伪元素扩大点击热区&quot;&gt;用伪元素扩大点击热区&lt;/h2&gt;
+&lt;p&gt;弹窗右上角的关闭按钮 &lt;code&gt;×&lt;/code&gt;、卡片角落的收藏或删除图标，设计稿上看着大多只有 16px 到 20px。桌面端鼠标一快就容易点偏，换到手机上更是经常戳半天点不中。苹果 HIG 建议触控热区至少做到 44×44pt，WCAG 2.2 的最低底线也有 24×24px，但为了好点直接把图标画大肯定会被 UI 和测试吐槽而且也不美观。&lt;/p&gt;
+&lt;p&gt;最容易想到的做法是给按钮加一圈 &lt;code&gt;padding&lt;/code&gt;，可 &lt;code&gt;padding&lt;/code&gt; 会撑大元素本身的盒模型占位，原来跟文字对齐的图标会错位，还得用负 &lt;code&gt;margin&lt;/code&gt; 把布局拉回来。如果按钮带背景色或 &lt;code&gt;hover&lt;/code&gt; 灰底，加了 &lt;code&gt;padding&lt;/code&gt; 连外观也会跟着变。&lt;/p&gt;
+&lt;p&gt;更好的办法是用伪元素 &lt;code&gt;::after&lt;/code&gt; 扩大透明热区。伪元素属于按钮本身的一部分，点上去一样会触发按钮的 &lt;code&gt;click&lt;/code&gt; 和 &lt;code&gt;:hover&lt;/code&gt;，而绝对定位完全脱离文档流，既不挤旁边的元素，也不改变按钮原本的视觉大小。&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-css&quot;&gt;.icon-btn {
+  position: relative;
+}
+
+.icon-btn::after {
+  content: &amp;#39;&amp;#39;;
+  position: absolute;
+  inset: -10px;
+}
+
+/* 触屏设备可以顺手再扩一圈 */
+@media (pointer: coarse) {
+  .icon-btn::after {
+    inset: -14px;
+  }
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;但是这也不是完美的，要注意下面&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;伪元素必须挂在 &lt;code&gt;&amp;lt;button&amp;gt;&lt;/code&gt; 或 &lt;code&gt;&amp;lt;a&amp;gt;&lt;/code&gt; 这类容器上，直接写给 &lt;code&gt;&amp;lt;img&amp;gt;&lt;/code&gt; 或 &lt;code&gt;&amp;lt;svg&amp;gt;&lt;/code&gt; 不会生效。&lt;/li&gt;&lt;li&gt;父容器如果开了 &lt;code&gt;overflow: hidden&lt;/code&gt;，超出边界的热区会被直接截取。&lt;/li&gt;&lt;li&gt;如果一排图标本身挨得很紧，往外扩太多还会互相重叠，后面 DOM 顺序的按钮会盖住前面按钮的边缘，按实际间距收一点，或者写成 &lt;code&gt;inset: -10px -4px&lt;/code&gt; 只往有空位的方向扩就行。&lt;/li&gt;&lt;/ol&gt;</content:encoded><category>Coding</category></item><item><title>App (热)更新系统设计指南</title><link>https://monchilin.github.io/posts/app-ota-update-system-design-guide/</link><guid isPermaLink="false">429d8046-837b-8183-a397-ed403ff9f6dd</guid><description>整理移动端 App 全量包与热更新协同控制的设计思路，重点拆解版本号体系、升级策略限制及三类典型更新场景的判断逻辑。</description><pubDate>Thu, 03 Nov 2022 16:00:00 GMT</pubDate><content:encoded>&lt;h2 id=&quot;简介&quot;&gt;简介&lt;/h2&gt;
+&lt;p&gt;本文记录了笔者在设计控制 App (热)更新系统时的一些心得, 同时也自认为整个流程足够完善, 所以带有&lt;code&gt;指南&lt;/code&gt;的标识, 如果读者在阅读完后有疑问或更好的见解情在评论区留言讨论.&lt;br&gt;注1:  阅读之前读者应该了解&lt;code&gt;Semver&lt;/code&gt; &lt;a href=&quot;https://semver.org/&quot;&gt;https://semver.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;注2:  出于一些现实原因, 本文版本号设计并不严格遵守语义化版本号(Semver), 读者也应根据现实原因自行设计版本号系统.&lt;/p&gt;
+&lt;p&gt;本文相关的代码: &lt;a href=&quot;https://github.com/MonchiLin/App-Update-Guide&quot;&gt;https://github.com/MonchiLin/App-Update-Guide&lt;/a&gt;&lt;br&gt;demo App 由 React Native + Expo 驱动(这意味着如果想要运行 demo 需要有两者的一些经验), 如果读者仅想测试效果可以使用 nextjs 编写的网页版测试.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-8121-a376-f6a5462dc79d.iU0Xq-UU.webp&quot; alt=&quot;&quot; width=&quot;1278&quot; height=&quot;866&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h3 id=&quot;常用名词&quot;&gt;常用名词&lt;/h3&gt;
+&lt;p&gt;Version: 一个可读的版本号, 由三个数字组成, 例如 &lt;code&gt;1.1.0&lt;/code&gt;, &lt;code&gt;1.2.9&lt;/code&gt;, &lt;code&gt;78.20.0&lt;/code&gt;&lt;br&gt;别名: 可读版本号, VersionName&lt;/p&gt;
+&lt;p&gt;BuildNumber: 一个在每次构建时增加的版本号, 用于标识小修改更新.&lt;br&gt;别名: 构建版本号, VersionCode&lt;/p&gt;
+&lt;p&gt;hotfixes: 热更新版本号&lt;/p&gt;
+&lt;p&gt;基座版本: 与 &lt;code&gt;Version&lt;/code&gt;语义兼容, 因为在 App 热更新相关的逻辑中, 代码分为两个部分, 逻辑代码和原生代码, 以 &lt;code&gt;React Native&lt;/code&gt;为例, js 代码设计到业务逻辑是经常变动的, 但是使用的一些原生库不会经常变动, 同时原生库也不能通过热更新更新, 必须要安装 app 才能更新, 这里笔者将原生代码部分称为基座, js 代码部分称为逻辑.&lt;/p&gt;
+&lt;p&gt;阅读本文大概需要 30 分钟 :) Have a nice time.&lt;/p&gt;
+&lt;h2 id=&quot;版本号设计&quot;&gt;版本号设计&lt;/h2&gt;
+&lt;h3 id=&quot;版本号意味着什么-为什么我们需要版本号&quot;&gt;版本号意味着什么? 为什么我们需要版本号?&lt;/h3&gt;
+&lt;p&gt;在笔者看来在产品开发中, 版本号不仅是一种标识, 也是一种营销策略和品牌, 以 &lt;code&gt;鸿蒙OS&lt;/code&gt;为例, &lt;code&gt;鸿蒙OS 2&lt;/code&gt; 意味着一个新品牌发布, 隐含了其第一次面向消费者推送,  以及整个生态的构建等含义, 所以像 &lt;code&gt;鸿蒙OS 2&lt;/code&gt; &lt;code&gt;鸿蒙OS 3&lt;/code&gt;都是可读版本号, 也都不会轻易的改变自己的版本号的任何一位, 而是在重大变更时才会改变.&lt;/p&gt;
+&lt;h3 id=&quot;视角&quot;&gt;视角&lt;/h3&gt;
+&lt;p&gt;结合以上观点版本号的用途最少分以下三个视角:&lt;/p&gt;
+&lt;h4 id=&quot;库开发人员&quot;&gt;库开发人员&lt;/h4&gt;
+&lt;p&gt;通过版本号确定功能调整, 即开发者使用版本号来记录内容修改的意图, 更改 &lt;code&gt;minor&lt;/code&gt;表示增加新功能, 更改&lt;code&gt;patch&lt;/code&gt;表示修复 &lt;code&gt;bug&lt;/code&gt;, 更改 &lt;code&gt;major&lt;/code&gt;表示发布大版本更新.&lt;/p&gt;
+&lt;h4 id=&quot;程序开发者&quot;&gt;程序开发者&lt;/h4&gt;
+&lt;p&gt;版本号至少有两个, &amp;lt;可读版本号&amp;gt; &amp;lt;构建版本号&amp;gt;, 以我们都爱的万物起源 &lt;code&gt;鸿蒙OS&lt;/code&gt;为例, 可以看到他的版本号为 &lt;code&gt;3.0.0.116&lt;/code&gt;, 这里 &lt;code&gt;3.0.0&lt;/code&gt;就是可读版本号, &lt;code&gt;116&lt;/code&gt;就是构建版本号, 使用&lt;code&gt;可读版本号+构建版本号&lt;/code&gt;开发者可以以较低的成本更新版本号, 用户也可以通过这种简单可读性高的版本号进行反馈.&lt;/p&gt;
+&lt;h4 id=&quot;程序使用者用户&quot;&gt;程序使用者(用户)&lt;/h4&gt;
+&lt;p&gt;版本号只有一个, 即下图中的 &lt;code&gt;3.0.0.116&lt;/code&gt;, 用户可以针对此版本进行问题反馈, 了解功能变化.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://monchilin.github.io/_astro/429d8046-837b-81e3-8ddf-d9c1445bf613.aayeG8oQ.jpg&quot; alt=&quot;&quot; width=&quot;1080&quot; height=&quot;2340&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;程序开发者如何更新版本号&quot;&gt;程序开发者如何更新版本号&lt;/h2&gt;
+&lt;p&gt;上文提到, 程序最少要有两个版本号 &amp;lt;可读版本号(Version)&amp;gt; &amp;lt;构建版本号(BuildNumber)&amp;gt;, 这里给不熟悉 App 开发的小伙伴解释一下, &lt;code&gt;Android&lt;/code&gt;和 &lt;code&gt;iOS&lt;/code&gt;都是在打包时也都是要提供这两个版本号的.&lt;br&gt;Android 版本号管理文档: &lt;a href=&quot;https://developer.android.com/studio/publish/versioning&quot;&gt;https://developer.android.com/studio/publish/versioning&lt;/a&gt;&lt;br&gt;iOS 版本号参考文档: &lt;a href=&quot;https://help.apple.com/app-store-connect/#/dev82a6a9d79&quot;&gt;https://help.apple.com/app-store-connect/#/dev82a6a9d79&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;限制&quot;&gt;限制&lt;/h3&gt;
+&lt;p&gt;到目前为止, 已经有了很多限制:&lt;/p&gt;
+&lt;ol&gt;&lt;li&gt;可读版本号做为品牌的一部分不可以轻易修改&lt;/li&gt;&lt;li&gt;每次版本更新要可以表现出来&lt;/li&gt;&lt;li&gt;构建版本号最好可以对应到 Androd 的 &lt;code&gt;VersionCode&lt;/code&gt;以及 iOS 的 &lt;code&gt;BuildNumber&lt;/code&gt;, 这样开发者就不用额外维护 Android 和 iOS 的构建版本号了.&lt;/li&gt;&lt;/ol&gt;
+&lt;p&gt;限制1和限制2的解决办法:&lt;br&gt;通过修改构建版本号来体现版本变化&lt;br&gt;例如:&lt;br&gt;1.1.0+1 --修改BUG--&amp;gt; 1.1.0+2&lt;br&gt;1.2.0+0 --修改BUG--&amp;gt; 1.2.0+1&lt;br&gt;限制3的解决办法&lt;br&gt;例如 &lt;code&gt;1.1.0+1&lt;/code&gt; 构建版本号为 &lt;code&gt;1&lt;/code&gt;这时候我们直接拿去给 &lt;code&gt;iOS&lt;/code&gt;用是可以的, 但是对 &lt;code&gt;Android&lt;/code&gt;来说却不行, 因为 &lt;code&gt;Android&lt;/code&gt;的构建版本号会随着 cpu 不同, &lt;a href=&quot;https://developer.android.com/studio/build/configure-apk-splits&quot;&gt;千位自动改变&lt;/a&gt;, 这会导致我们的 App 安装在用户手机上后构建版本号变成了 &lt;code&gt;(x86)2001&lt;/code&gt; &lt;code&gt;(x86_64)3002&lt;/code&gt;从而导致版本对比机制失效.&lt;br&gt;为了解决这个问题, 笔者在网上检索后发现了一个办法, 即给 &lt;code&gt;major minor patch&lt;/code&gt;递增, 使其主动变大, 这样就可以规避到 cpu 不同导致版本对比机制失效的问题. 下文会给出使用 JS 获取递增构建版本号的实现方法.&lt;br&gt;现在再来整理一下笔者的实现思路:&lt;br&gt;通过&lt;code&gt;可读版本号&lt;/code&gt;计算出新的&lt;code&gt;构建版本号&lt;/code&gt;, 这样就无需维护构建版本号.&lt;br&gt;那么新的问题就出现了, 为了给构建版本号递增, 我们还需要维护一个真正的构建版本号, 上文中我们提到的构建版本号实际上是通过可读版本号自动计算出来的, 例如&lt;code&gt;可读版本号为 &amp;quot;1.1.0&amp;quot;&lt;/code&gt;时&lt;code&gt;构建版本号为 1010000&lt;/code&gt;,&lt;code&gt;可读版本号为 &amp;quot;2.1.0&amp;quot;&lt;/code&gt;时&lt;code&gt;构建版本号为 2010000&lt;/code&gt;, 真正的热更新版本号则用&lt;code&gt;hotfixes&lt;/code&gt;表示, 最终&lt;br&gt;构建版本号 = 通过可读版本号计算出来的构建版本号 + 热更新版本号&lt;br&gt;JS 实现.&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;/**
+* 在该实现中, minor/patch/hotfixes 最多 99 位, 应该足够覆盖大多数场景
+*/
+function getBuildNumber(version, hotfixes) {
+  let [majorStr, minorStr, patchStr] = version.split(&amp;quot;.&amp;quot;);
+  const major = Number(majorStr);
+  const minor = Number(minorStr);
+  const patch = Number(patchStr);
+
+  return (major * 1000000) + (minor * 10000) + (patch * 100 + hotfixes);
+}
+
+// 1.1.0 可读版本号, 0 热更新版本号
+getBuildNumber(&amp;quot;1.1.0&amp;quot;, 0)
+// 1010000&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;案例归纳&quot;&gt;案例归纳&lt;/h2&gt;
+&lt;h3 id=&quot;我的-app-无需热更新-只判断是否有更新&quot;&gt;我的 App 无需热更新, 只判断是否有更新&lt;/h3&gt;
+&lt;p&gt;api 返回&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;最新可读版本&amp;quot;: &amp;quot;2.1.0&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;通过后台 api 获取数据, 并且与本地对比即可&lt;/p&gt;
+&lt;h3 id=&quot;我的-app-需要热更新-在有热更新时热更新-在有可读版本更新时更新全量包&quot;&gt;我的 App 需要热更新, 在有热更新时热更新, 在有可读版本更新时更新全量包&lt;/h3&gt;
+&lt;p&gt;api 返回&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;最新可读版本&amp;quot;: &amp;quot;2.1.0&amp;quot;,
+  &amp;quot;最新热更新&amp;quot;: &amp;quot;2010010&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;通过后台 api 获取数据, 判断本地可读版本是否为最新,如果不是最新则优先更新可读版本, 如果可读版本是最新的, 则判断热更新版本是否需要更新.&lt;/p&gt;
+&lt;h3 id=&quot;我的-app-需要热更新-在有热更新时优先热更新-在有可读版本更新时更新全量包&quot;&gt;我的 App 需要热更新, 在有热更新时优先热更新, 在有可读版本更新时更新全量包&lt;/h3&gt;
+&lt;p&gt;api 请求&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+  &amp;quot;客户端可读版本&amp;quot;: &amp;quot;2.2.0&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;api 返回&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;{
+	&amp;quot;最新可读版本&amp;quot;: &amp;quot;2.1.0&amp;quot;,
+  &amp;quot;最新热更新&amp;quot;: &amp;quot;2010010&amp;quot;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;如上一个情况不同的是, 这种情况会优先热更新, 没有热更新了才会判断可读版本是否有更新, 否则才会尝试更新可读版本, 为了判断是否有热更新, 客户端必须告诉服务器 &lt;code&gt;客户端的可读版本&lt;/code&gt;不同可读版本对应的热更新是不可以混用的.&lt;/p&gt;
+&lt;p&gt;可以看到, 一,二种情况客户端都不需要告知服务器客户端的基座版本, 这意味着后台的数据库表也可以很简单, 表以平台作为主键, 记录最新版本即可, 如下表&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;平台&lt;/th&gt;&lt;th&gt;最新版本&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Android&lt;/td&gt;&lt;td&gt;1.2.0+1020000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;iOS&lt;/td&gt;&lt;td&gt;1.2.0+1020000&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;而第三种情况则较为复杂, 除去最新版本, 数据库还需要记录基座版本对应的热更新版本, 于是表就变成了, 因为我们需要&lt;code&gt;基座版本&lt;/code&gt;和&lt;code&gt;基座热更新版本&lt;/code&gt;来确认客户端是否可以热更新&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;平台&lt;/th&gt;&lt;th&gt;最新版本&lt;/th&gt;&lt;th&gt;基座版本&lt;/th&gt;&lt;th&gt;基座最新热更新版本&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Android&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;1.2.0&lt;/td&gt;&lt;td&gt;1020010&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Android&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;2.0.0&lt;/td&gt;&lt;td&gt;2000000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;iOS&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;1.2.0&lt;/td&gt;&lt;td&gt;1020010&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;iOS&lt;/td&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;2.0.0&lt;/td&gt;&lt;td&gt;2000000&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;以上面四条数据为基础, 下面列一下客户端更新情况&lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;客户端版本&lt;/th&gt;&lt;th&gt;基座更新&lt;/th&gt;&lt;th&gt;热更新更新&lt;/th&gt;&lt;th&gt;备注&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1.1.0+1010000&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;更新到 2.0.0+2000000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1.2.0+1020000&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;先进行热更新, 更新到 1.2.0+1020010&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1.2.0+1020010&lt;/td&gt;&lt;td&gt;是&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;更新到 2.0.0+2000000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2.0.0+2000000&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;否&lt;/td&gt;&lt;td&gt;为检测到更新&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</content:encoded><category>Coding</category></item><item><title>开发基于 Expo 的 App 并搭建私有热更新服务</title><link>https://monchilin.github.io/posts/expo-private-ota-updates-server/</link><guid isPermaLink="false">429d8046-837b-8114-a43f-ee1d5600c72f</guid><description>记录脱离 Expo 官方服务器自建私有热更新服务的完整步骤，涵盖 bare 模式配置 updates.url 与 runtimeVersion、Express 服务端部署、发包流程及局域网调试坑点。</description><pubDate>Thu, 03 Nov 2022 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;本文主要参考 expo 官方教程, 并且加入笔者遇到的一些坑, 这意味着这篇文章具有时效性.&lt;br&gt;&lt;a href=&quot;https://github.com/expo/custom-expo-updates-server&quot;&gt;https://github.com/expo/custom-expo-updates-server&lt;/a&gt;&lt;br&gt;本文是笔者另一篇文章的姐妹篇, 如果你想要了解热更新服务如何在生产环境中管理, 可以参阅&lt;br&gt;&lt;a href=&quot;https://www.yuque.com/muxi2015/vu8hg7/mz6es1&quot;&gt;https://www.yuque.com/muxi2015/vu8hg7/mz6es1&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;简易流程&quot;&gt;简易流程&lt;/h2&gt;
+&lt;p&gt;首先要明确一点, 使用私有热更新服务意味着你要放弃 &lt;code&gt;expo(eas)&lt;/code&gt;的官方服务器的热更新服务, 并且要使用 &lt;a href=&quot;https://docs.expo.dev/development/getting-started/&quot;&gt;expo-dev-client&lt;/a&gt; 模式.&lt;/p&gt;
+&lt;p&gt;简易流程如下:&lt;br&gt;一. 参考本文 &lt;code&gt;bare&lt;/code&gt;你的代码, &lt;a href=&quot;https://docs.expo.dev/development/getting-started/&quot;&gt;https://docs.expo.dev/development/getting-started/&lt;/a&gt;&lt;br&gt;二. 在 app.config.json(app.config.js/app.config.ts) 中, 为 &lt;code&gt;updates.url&lt;/code&gt;设置正确的 url(下文会讲), 为 &lt;code&gt;runtimeVersion&lt;/code&gt;设置正确的值(下文会讲)&lt;br&gt;三. 打包 App&lt;br&gt;四. 部署热更新服务端&lt;br&gt;五. 发布热更新&lt;/p&gt;
+&lt;h2 id=&quot;详细流程&quot;&gt;详细流程&lt;/h2&gt;
+&lt;h3 id=&quot;一-bare-代码&quot;&gt;一. bare 代码&lt;/h3&gt;
+&lt;p&gt;在 expo 中, 代码管理模式有两种 &lt;code&gt;managed&lt;/code&gt;和 &lt;code&gt;bare&lt;/code&gt;, &lt;code&gt;managed&lt;/code&gt;表示由 expo 帮助你管理原生代码, &lt;code&gt;bare&lt;/code&gt;表示自行管理原生代码. 通俗点讲就是执行 &lt;code&gt;expo prebuild&lt;/code&gt;, 当然, 现在别着急, 等配置完第二步在执行&lt;/p&gt;
+&lt;h3 id=&quot;二-配置热更新服务-url&quot;&gt;二. 配置热更新服务 url&lt;/h3&gt;
+&lt;p&gt;如果使用 &lt;code&gt;managed&lt;/code&gt;模式, 将会使用 &lt;code&gt;expo&lt;/code&gt;的热更新服务器, 但是既然我们要搭建自己的热更新服务器, 就要配置我们自己的热更新服务 url, 而配置的字段就是 &lt;code&gt;updates.url&lt;/code&gt;, 这个字段就是你部署的热更新服务的地址, 例如 &lt;a href=&quot;http://192.168.31.35:3000/api/manifest&quot;&gt;http://192.168.31.35:3000/api/manifest&lt;/a&gt;&lt;br&gt;同时还需要配置一个 &lt;code&gt;runtimeVersion&lt;/code&gt;字段, 笔者也不清楚为什么 expo 开发者会起这个名字, 它们会被一起使用, 在检测热更新时&lt;code&gt;expo&lt;/code&gt;会请求类似的 &lt;code&gt;updates.url?runtimeVersion=runtimeVersion&amp;amp;platform=android&lt;/code&gt;的 api 来检查是否有更新, 例如 &lt;a href=&quot;http://192.168.31.35:3000/api/manifest?runtime-version=app&amp;amp;platform=android&quot;&gt;http://192.168.31.35:3000/api/manifest?runtime-version=app&amp;amp;platform=android&lt;/a&gt;, 如果没有特殊需求, 笔者建议配置为 &lt;code&gt;app&lt;/code&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;三-打包-app&quot;&gt;三. 打包 App&lt;/h3&gt;
+&lt;p&gt;可以自行通过 &lt;code&gt;expo prebuild&lt;/code&gt;产生的 &lt;code&gt;android&lt;/code&gt;和 &lt;code&gt;ios&lt;/code&gt;文件夹打包, 也可以使用 &lt;code&gt;expo&lt;/code&gt;的 &lt;a href=&quot;https://docs.expo.dev/build/introduction/&quot;&gt;eas 服务&lt;/a&gt;, 笔者一般使用 &lt;code&gt;eas build --profile preview --platform android --local&lt;/code&gt;进行本地打包.&lt;/p&gt;
+&lt;h3 id=&quot;四-部署热更新服务&quot;&gt;四. 部署热更新服务&lt;/h3&gt;
+&lt;p&gt;官方已经提供了 nextjs 版本的, 这里笔者参考(拷贝)其代码, 开发一个 express 版本的, 笔者公司也是使用该版本, 需要可以自取, 支持 docker 部署.&lt;br&gt;&lt;a href=&quot;https://github.com/MonchiLin/expo-ota-test&quot;&gt;https://github.com/MonchiLin/expo-ota-test&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;五-发布热更新&quot;&gt;五. 发布热更新&lt;/h3&gt;
+&lt;p&gt;在 app 项目目录下执行 &lt;code&gt;expo export --experimental-bundle&lt;/code&gt;, 会得到 &lt;code&gt;dist&lt;/code&gt;文件夹.&lt;br&gt;如果你使用笔者的热更新服务版本,  只需要将 &lt;code&gt;dist&lt;/code&gt;文件夹放置于 &lt;code&gt;热更新服务/public/updates/{runtimeVersion}&lt;/code&gt;, 例如你在 &lt;code&gt;app.config.json&lt;/code&gt;中将 &lt;code&gt;runtimeVersion&lt;/code&gt;设置为了 &lt;code&gt;app&lt;/code&gt;, 那么路径就为 &lt;code&gt;热更新服务/public/updates/app&lt;/code&gt;&lt;br&gt;默认情况下 app 检测到热更新会自动更新, 并且在更新完成之后下次打开生效.&lt;/p&gt;
+&lt;p&gt;官方 demo 仓库和笔者的另一篇文章中都有完整的 demo, 有兴趣可以 clone 代码自行研究.&lt;/p&gt;
+&lt;h3 id=&quot;坑持续更新中&quot;&gt;坑(持续更新中)&lt;/h3&gt;
+&lt;p&gt;android 不能通过 &lt;code&gt;localhost&lt;/code&gt;访问局域网, 所以你在测试热更新中, 应该将 &lt;code&gt;app.config.json&lt;/code&gt;的 &lt;code&gt;updates.url&lt;/code&gt;字段设置为 &lt;code&gt;192.168.x.x&lt;/code&gt;或者 &lt;code&gt;10.0.2.2&lt;/code&gt;&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>// Use arguments instead of rest-arguments</title><link>https://monchilin.github.io/posts/use-arguments-instead-of-rest-arguments/</link><guid isPermaLink="false">425d8046-837b-802e-85f5-e46400eb19e5</guid><description>从 bem-react 源码里的一行性能注释出发，结合 TS 的 ES5 编译产物、相隔六小时的两个 PR 以及 V8 引擎演进，拆解用 arguments 替代剩余参数的来龙去脉。</description><pubDate>Fri, 19 Aug 2022 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;前几天翻 &lt;code&gt;bem-react&lt;/code&gt; 源码，在 &lt;a href=&quot;https://github.com/bem/bem-react/blob/master/packages/di/di.tsx#L14&quot;&gt;&lt;code&gt;packages/di/di.tsx&lt;/code&gt;&lt;/a&gt; 看到一行注释：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-typescript&quot;&gt;export function withRegistry(...registries: Registry[]): &amp;lt;P&amp;gt;(Component: ComponentType&amp;lt;P&amp;gt;) =&amp;gt; FC&amp;lt;P&amp;gt;
+export function withRegistry() {
+  // Use arguments instead of rest-arguments to get faster and more compact code.
+  const registries: Registry[] = [].slice.call(arguments)&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;ES2015 发布都七年了，平时写代码 ESLint 的 &lt;code&gt;prefer-rest-params&lt;/code&gt; 天天提示避免 &lt;code&gt;arguments&lt;/code&gt;，改用 rest 参数。Yandex 维护的组件库怎么反着来，还专门留注释说用 &lt;code&gt;arguments&lt;/code&gt; 更快、更紧凑？&lt;/p&gt;
+&lt;p&gt;根据 &lt;code&gt;git blame&lt;/code&gt;结果判断这行注释是两年前（2020 年 3 月 5 日）加进去的。当时 &lt;code&gt;@bem-react/di&lt;/code&gt; 还在 &lt;code&gt;2.2.2&lt;/code&gt;，依赖的 React 是 &lt;code&gt;^16.8.0&lt;/code&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;为什么不用-registries&quot;&gt;为什么不用 &lt;code&gt;...registries&lt;/code&gt;？&lt;/h2&gt;
+&lt;p&gt;上面这两行用了 TypeScript 的函数重载。第一行保留 &lt;code&gt;...registries: Registry[]&lt;/code&gt; 给调用方做类型检查，真正运行的函数直接不声明参数，直接读内置的 &lt;code&gt;arguments&lt;/code&gt;。这么绕一圈，根源在仓库根目录的 &lt;code&gt;tsconfig.json&lt;/code&gt; 把编译目标设成了 &lt;code&gt;&amp;quot;target&amp;quot;: &amp;quot;es5&amp;quot;&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;2020 年初还是需要考虑 IE11 的。当时 Webpack 4 默认配置 &lt;code&gt;exclude: /node_modules/&lt;/code&gt;，不会转译第三方依赖，连 &lt;code&gt;package.json&lt;/code&gt; 的 &lt;code&gt;module&lt;/code&gt; 字段一般也只放「ES Module 语法 + ES5 代码」。Yandex 做搜索引擎出身，对浏览器兼容要做的更完善，发 npm 包把 &lt;code&gt;target&lt;/code&gt; 定在 &lt;code&gt;es5&lt;/code&gt; 很正常。&lt;/p&gt;
+&lt;p&gt;可一旦编译目标是 ES5，函数实现里写 &lt;code&gt;...registries&lt;/code&gt; 就没法原样输出，TypeScript 只能把它降级成一段手写 &lt;code&gt;for&lt;/code&gt; 循环：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;function withRegistry() {
+  var registries = [];
+  for (var _i = 0; _i &amp;lt; arguments.length; _i++) {
+    registries[_i] = arguments[_i];
+  }
+  // ...
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;用 Terser 压缩一遍，三种写法的产物区别就出来了：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;TS 降级的 &lt;code&gt;...registries&lt;/code&gt;：&lt;code&gt;for(var r=[],t=0;t&amp;lt;arguments.length;t++)r[t]=arguments[t]&lt;/code&gt;，约 58 字节&lt;/li&gt;&lt;li&gt;&lt;code&gt;[].slice.call(arguments)&lt;/code&gt;：&lt;code&gt;var r=[].slice.call(arguments)&lt;/code&gt;，约 30 字节&lt;/li&gt;&lt;li&gt;直接用 &lt;code&gt;arguments&lt;/code&gt;：&lt;code&gt;var r=arguments&lt;/code&gt;，约 15 字节&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://codesandbox.io/embed/m7ylvf?view=preview&amp;amp;hidenavigation=1&amp;amp;hidedevtools=1&amp;amp;theme=light&quot;&gt;https://codesandbox.io/embed/m7ylvf?view=preview&amp;amp;hidenavigation=1&amp;amp;hidedevtools=1&amp;amp;theme=light&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;每个用到 rest 参数的函数，编完都得多带一段 58 字节的循环，注释里说的「more compact code」省的就是这几十字节。这个文件 &lt;a href=&quot;https://github.com/bem/bem-react/commit/5a045b42&quot;&gt;&lt;code&gt;packages/core/core.ts&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/commit/5a045b42&quot;&gt; 里的 &lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/commit/5a045b42&quot;&gt;&lt;code&gt;compose()&lt;/code&gt;&lt;/a&gt; 时，也把使用了同样的处理方式。&lt;/p&gt;
+&lt;p&gt;顺着&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx&quot;&gt;&lt;code&gt;di.tsx&lt;/code&gt;&lt;/a&gt; 往下看，整个文件有大量减少体积的逻辑。中间 &lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt;专门关掉了 &lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt;&lt;code&gt;tslint&lt;/code&gt;&lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt; 的 &lt;/a&gt;&lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L29&quot;&gt;&lt;code&gt;prefer-for-of&lt;/code&gt;&lt;/a&gt;，手写成普通下标循环。渲染那里为了避开 &lt;code&gt;tslib&lt;/code&gt; 的 &lt;code&gt;__assign&lt;/code&gt; 辅助函数，连 JSX 属性展开都放弃了，直接调 &lt;a href=&quot;https://github.com/bem/bem-react/blob/510002b8/packages/di/di.tsx#L44-L45&quot;&gt;&lt;code&gt;createElement(Component, props)&lt;/code&gt;&lt;/a&gt;。那两年社区写基础库确实很抠这几十字节，像 Preact，还有同样出自俄语区开发者之手的 &lt;code&gt;size-limit&lt;/code&gt; 和 &lt;code&gt;nanoid&lt;/code&gt; 都是这个路子，代码评审时为了省点体积改写法一点不稀奇。&lt;/p&gt;
+&lt;h2 id=&quot;faster-&quot;&gt;Faster ?&lt;/h2&gt;
+&lt;p&gt;体积这块好理解，可注释里还提到了 faster 真的更快了吗 ?&lt;/p&gt;
+&lt;p&gt;当天上午，作者 &lt;code&gt;yarastqt&lt;/code&gt; 提了 &lt;a href=&quot;https://github.com/bem/bem-react/pull/535&quot;&gt;PR #535&lt;/a&gt;，目的是为了把 &lt;code&gt;registries.forEach&lt;/code&gt; 换成 &lt;code&gt;for-of&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;评审人 &lt;code&gt;victor-homyakov&lt;/code&gt; 丢过来一个 &lt;code&gt;target=ES5&lt;/code&gt; 的 TypeScript Playground 链接，指出 &lt;code&gt;...registries&lt;/code&gt; 配 &lt;code&gt;for-of&lt;/code&gt; 编成 ES5 会吐出两个挨着的 &lt;code&gt;for&lt;/code&gt; 循环，第一个把 &lt;code&gt;arguments&lt;/code&gt; 拷进新数组，第二个再遍历一遍。他还附带了 TypeScript Wiki 的 Non-goals，说 TS 编译器本来就不负责激进优化运行性能。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;yarastqt&lt;/code&gt; 接着提议改成 &lt;code&gt;const registries = [].slice.call(arguments)&lt;/code&gt;，当场被 &lt;code&gt;victor-homyakov&lt;/code&gt; 否掉了：&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&amp;quot;Тоже нежелательно - создание массива, копирование из Arguments в Array - это лишняя работа. Надо итерироваться сразу по arguments.&amp;quot;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;大意是新建数组、把 &lt;code&gt;Arguments&lt;/code&gt; 拷进 &lt;code&gt;Array&lt;/code&gt; 都是白干活，直接遍历 &lt;code&gt;arguments&lt;/code&gt; 就行。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;yarastqt&lt;/code&gt; 听劝了，合并进去的代码写成了 &lt;code&gt;const registries = arguments&lt;/code&gt;，后面接下标循环，还加上了 &lt;code&gt;victor-homyakov&lt;/code&gt; 顺手帮忙改过拼写的那句注释。到这，代码和注释完全对得上，生产 Bundle 里确实节省了数组分配和一轮循环。&lt;/p&gt;
+&lt;p&gt;不过六个半小时后，他又提了 &lt;a href=&quot;https://github.com/bem/bem-react/pull/536&quot;&gt;PR #536&lt;/a&gt;。问题出在 &lt;code&gt;registries&lt;/code&gt; 这时候只是个类数组对象，底下 &lt;code&gt;__DEV__&lt;/code&gt; 分支拼 &lt;code&gt;displayName&lt;/code&gt; 时还是得临时写 &lt;code&gt;[].slice.call(registries).map()&lt;/code&gt;，隔天改 &lt;code&gt;core.ts&lt;/code&gt; 的 &lt;code&gt;compose()&lt;/code&gt; 也要调 &lt;code&gt;.reduce()&lt;/code&gt;。想省事直接拿真数组，他在下午把转换提到了函数开头，改回了上午刚被否掉的 &lt;code&gt;const registries = [].slice.call(arguments)&lt;/code&gt;。原来只在开发模式下跑的数组拷贝就这样进了生产代码，上午那句劝人别拷数组的注释却没人动，一直留到了现在。&lt;/p&gt;
+&lt;h2 id=&quot;slicecallarguments-真的更快吗&quot;&gt;&lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 真的更快吗？&lt;/h2&gt;
+&lt;p&gt;既然 &lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 编出来的字节短一半，当初 TypeScript 和 Babel 把 &lt;code&gt;...rest&lt;/code&gt; 降级到 ES5 时，为什么宁可生成一长串 &lt;code&gt;for&lt;/code&gt; 循环也不用它？&lt;/p&gt;
+&lt;p&gt;2017 年之前，Node 6 和 Chrome 58 还在用 V8 的 Crankshaft 编译器。在 Crankshaft 里，只要把 &lt;code&gt;arguments&lt;/code&gt; 当参数传给别的函数，哪怕传的是内置的 &lt;code&gt;slice.call(arguments)&lt;/code&gt;，都会导致 &lt;code&gt;arguments&lt;/code&gt; 逃逸，让整个函数放弃 JIT 优化。那会儿公认的稳妥写法就是手写 &lt;code&gt;for&lt;/code&gt; 循环按 &lt;code&gt;arguments[_i]&lt;/code&gt; 逐项拷贝，TypeScript 和 Babel 这么生成代码就是为了绕开这个坑。&lt;/p&gt;
+&lt;p&gt;后来 V8 换成了 Ignition 解释器加 TurboFan 编译器，&lt;code&gt;arguments&lt;/code&gt; 逃逸拖垮整个函数的问题解决了，引擎也给 &lt;code&gt;Array.prototype.slice&lt;/code&gt; 处理 &lt;code&gt;arguments&lt;/code&gt; 补了内部快速通道。按 PR #535 上午那版直接写 &lt;code&gt;const registries = arguments&lt;/code&gt; 按下标读，在 ES5 产物里确实少一次数组分配，创建起来会快一点。&lt;/p&gt;
+&lt;p&gt;换成下午的 &lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 就不一样了。每次调用都得先建个空数组 &lt;code&gt;[]&lt;/code&gt;，顺着原型链找到 &lt;code&gt;slice&lt;/code&gt;，再通过 &lt;code&gt;Function.prototype.call&lt;/code&gt; 把参数拷进新数组。在 V8 里把这四种写法跑一遍，工厂函数创建闭包时 &lt;code&gt;[].slice.call(arguments)&lt;/code&gt; 反倒是最慢的，耗时比 TS 降级的 &lt;code&gt;for&lt;/code&gt; 循环多出两成以上，比原生 &lt;code&gt;...registries&lt;/code&gt; 和直接读 &lt;code&gt;arguments&lt;/code&gt; 多出近四成。体积确实省了约 28 字节，注释里说的「faster」却站不住了。&lt;/p&gt;
+&lt;p&gt;况且 &lt;code&gt;withRegistry&lt;/code&gt; 本身只是个高阶组件工厂，模块加载定义组件时才调一次，组件建好之后每次渲染，四种写法的遍历耗时没差别。3 月 5 日改代码那天，内层 &lt;code&gt;RegistryResolver&lt;/code&gt; 的渲染回调确实每次都在重新遍历 &lt;code&gt;registries&lt;/code&gt;，不过不到一个月，仓库就在 2020 年 4 月 1 日的 &lt;a href=&quot;https://github.com/bem/bem-react/commit/c4491a44&quot;&gt;commit c4491a44&lt;/a&gt; 里用 &lt;code&gt;useRef&lt;/code&gt; 把合并结果缓存住了，连内层循环也变成组件挂载时只跑一次。&lt;/p&gt;
+&lt;p&gt;从 2019 年的 V8 7.4 跳过无副作用调用的参数适配，到 2021 年初 V8 8.9 彻底拆掉 &lt;code&gt;arguments adaptor frame&lt;/code&gt;，按照 &lt;a href=&quot;https://v8.dev/blog/adaptor-frame&quot;&gt;V8 官方博客&lt;/a&gt;的微基准，实参个数不匹配的调用在 TurboFan 下最高提速了 40%，原生剩余参数早就没什么额外开销。&lt;/p&gt;
+&lt;p&gt;今年六月 IE11 也正式退役了，主流构建工具和浏览器不再逼着库作者去迁就 ES5 产物。&lt;code&gt;@bem-react/di&lt;/code&gt; 已经升到 &lt;code&gt;3.x&lt;/code&gt; 支持了 React 17，只是仓库根目录的 &lt;code&gt;tsconfig.json&lt;/code&gt; 还留着 2018 年建仓时的 &lt;code&gt;&amp;quot;target&amp;quot;: &amp;quot;es5&amp;quot;&lt;/code&gt;，&lt;code&gt;di.tsx&lt;/code&gt; 里那行注释也一直没动。真把编译目标提到 &lt;code&gt;es2015&lt;/code&gt; 以上，直接写 &lt;code&gt;function withRegistry(...registries)&lt;/code&gt; 压缩完只有 &lt;code&gt;(...e)&lt;/code&gt;，比 &lt;code&gt;var e=[].slice.call(arguments)&lt;/code&gt; 短一半，跑起来也更快。&lt;/p&gt;</content:encoded><category>Coding</category></item><item><title>React Native 源码阅读笔记 - Appearance 与内置 Hooks</title><link>https://monchilin.github.io/posts/react-native-source-notes-appearance-and-hooks/</link><guid isPermaLink="false">436d8046-837b-818f-96cd-d249c6aa2077</guid><description>阅读 React Native 0.69 中 Appearance.js、useColorScheme.js 与 useWindowDimensions.js 源码的笔记，对比内置 Hooks 在订阅原生状态时的两种实现方式。</description><pubDate>Mon, 11 Jul 2022 16:00:00 GMT</pubDate><content:encoded>&lt;p&gt;源码位置：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;code&gt;Libraries\Utilities\Appearance.js&lt;/code&gt;（&lt;a href=&quot;https://github.com/facebook/react-native/blob/v0.69.0/Libraries/Utilities/Appearance.js&quot;&gt;GitHub v0.69.0&lt;/a&gt;）&lt;/li&gt;&lt;li&gt;&lt;code&gt;Libraries\Utilities\useColorScheme.js&lt;/code&gt;（&lt;a href=&quot;https://github.com/facebook/react-native/blob/v0.69.0/Libraries/Utilities/useColorScheme.js&quot;&gt;GitHub v0.69.0&lt;/a&gt;）&lt;/li&gt;&lt;li&gt;&lt;code&gt;Libraries\Utilities\useWindowDimensions.js&lt;/code&gt;（&lt;a href=&quot;https://github.com/facebook/react-native/blob/v0.69.0/Libraries/Utilities/useWindowDimensions.js&quot;&gt;GitHub v0.69.0&lt;/a&gt;）&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;官方文档：&lt;a href=&quot;https://reactnative.dev/docs/appearance&quot;&gt;Appearance&lt;/a&gt; / &lt;a href=&quot;https://reactnative.dev/docs/usecolorscheme&quot;&gt;useColorScheme&lt;/a&gt; / &lt;a href=&quot;https://reactnative.dev/docs/usewindowdimensions&quot;&gt;useWindowDimensions&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;功能介绍&quot;&gt;功能介绍&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;Appearance&lt;/code&gt; 用来读取和监听系统的配色主题（&lt;code&gt;light&lt;/code&gt; 或 &lt;code&gt;dark&lt;/code&gt;），&lt;code&gt;useColorScheme&lt;/code&gt; 和 &lt;code&gt;useWindowDimensions&lt;/code&gt; 则是 RN 内置的两个 Hooks，分别封装了 &lt;code&gt;Appearance&lt;/code&gt; 和前面看过的 &lt;code&gt;Dimensions&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;Appearance&lt;/code&gt; 在 RN 0.69 里只有两个方法：&lt;code&gt;getColorScheme()&lt;/code&gt; &lt;code&gt;addChangeListener()&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;组件里通常直接用 Hooks：&lt;/p&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const colorScheme = useColorScheme();
+const {width, height} = useWindowDimensions();&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;h2 id=&quot;appearance&quot;&gt;Appearance&lt;/h2&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;if (NativeAppearance) {
+  const nativeEventEmitter =
+    new NativeEventEmitter&amp;lt;NativeAppearanceEventDefinitions&amp;gt;(
+      // T88715063: NativeEventEmitter only used this parameter on iOS. Now it uses it on all platforms, so this code was modified automatically to preserve its behavior
+      // If you want to use the native module on other platforms, please remove this condition and test its behavior
+      Platform.OS !== &amp;#39;ios&amp;#39; ? null : NativeAppearance,
+    );
+  nativeEventEmitter.addListener(
+    &amp;#39;appearanceChanged&amp;#39;,
+    (newAppearance: AppearancePreferences) =&amp;gt; {
+      const {colorScheme} = newAppearance;
+      invariant(
+        colorScheme === &amp;#39;dark&amp;#39; ||
+          colorScheme === &amp;#39;light&amp;#39; ||
+          colorScheme == null,
+        &amp;quot;Unrecognized color scheme. Did you mean &amp;#39;dark&amp;#39; or &amp;#39;light&amp;#39;?&amp;quot;,
+      );
+      eventEmitter.emit(&amp;#39;change&amp;#39;, {colorScheme});
+    },
+  );
+}
+
+module.exports = {
+  /**
+   * Note: Although color scheme is available immediately, it may change at any
+   * time. Any rendering logic or styles that depend on this should try to call
+   * this function on every render, rather than caching the value (for example,
+   * using inline styles rather than setting a value in a `StyleSheet`).
+   *
+   * Example: `const colorScheme = Appearance.getColorScheme();`
+   *
+   * @returns {?ColorSchemeName} Value for the color scheme preference.
+   */
+  getColorScheme(): ?ColorSchemeName {
+    if (__DEV__) {
+      if (isAsyncDebugging) {
+        // Hard code light theme when using the async debugger as
+        // sync calls aren&amp;#39;t supported
+        return &amp;#39;light&amp;#39;;
+      }
+    }
+
+    // TODO: (hramos) T52919652 Use ?ColorSchemeName once codegen supports union
+    const nativeColorScheme: ?string =
+      NativeAppearance == null
+        ? null
+        : NativeAppearance.getColorScheme() || null;
+    invariant(
+      nativeColorScheme === &amp;#39;dark&amp;#39; ||
+        nativeColorScheme === &amp;#39;light&amp;#39; ||
+        nativeColorScheme == null,
+      &amp;quot;Unrecognized color scheme. Did you mean &amp;#39;dark&amp;#39; or &amp;#39;light&amp;#39;?&amp;quot;,
+    );
+    return nativeColorScheme;
+  },
+
+  /**
+   * Add an event handler that is fired when appearance preferences change.
+   */
+  addChangeListener(listener: AppearanceListener): EventSubscription {
+    return eventEmitter.addListener(&amp;#39;change&amp;#39;, listener);
+  },
+};&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;整体结构和 &lt;code&gt;AppState&lt;/code&gt; 差不多：模块加载时监听原生发出的 &lt;code&gt;appearanceChanged&lt;/code&gt;，校验值合法后转发给内部 &lt;code&gt;eventEmitter&lt;/code&gt; 的 &lt;code&gt;change&lt;/code&gt; 事件。双端原生实现位置：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Android：&lt;a href=&quot;https://github.com/facebook/react-native/blob/v0.69.0/ReactAndroid/src/main/java/com/facebook/react/modules/appearance/AppearanceModule.java&quot;&gt;&lt;code&gt;ReactAndroid\src\main\java\com\facebook\react\modules\appearance\AppearanceModule.java&lt;/code&gt;&lt;/a&gt;，读取 &lt;code&gt;Configuration.UI_MODE_NIGHT_MASK&lt;/code&gt;，在 &lt;code&gt;onConfigurationChanged&lt;/code&gt; 时派发事件。&lt;/li&gt;&lt;li&gt;iOS：&lt;a href=&quot;https://github.com/facebook/react-native/blob/v0.69.0/React/CoreModules/RCTAppearance.mm&quot;&gt;&lt;code&gt;React\CoreModules\RCTAppearance.mm&lt;/code&gt;&lt;/a&gt;，在 iOS 13+ 监听 &lt;code&gt;RCTUserInterfaceStyleDidChangeNotification&lt;/code&gt;，并通过 &lt;code&gt;RCT_EXPORT_SYNCHRONOUS_TYPED_METHOD&lt;/code&gt; 同步导出 &lt;code&gt;getColorScheme&lt;/code&gt;。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;code&gt;getColorScheme()&lt;/code&gt; 里藏着一个开发时容易踩的坑：如果开了 Chrome 远程调试，&lt;code&gt;DebugEnvironment.js&lt;/code&gt; 检测到缺少 &lt;code&gt;global.nativeCallSyncHook&lt;/code&gt; 这类同步桥接接口，会把 &lt;code&gt;isAsyncDebugging&lt;/code&gt; 标为 &lt;code&gt;true&lt;/code&gt;。因为远程调试不支持同步原生调用，源码直接硬编码返回 &lt;code&gt;&amp;#39;light&amp;#39;&lt;/code&gt;，所以开着 Chrome 调试测暗黑模式时拿到的一直会是浅色。&lt;/p&gt;
+&lt;h2 id=&quot;usecolorscheme&quot;&gt;useColorScheme()&lt;/h2&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import {useSyncExternalStore} from &amp;#39;use-sync-external-store/shim&amp;#39;;
+import Appearance from &amp;#39;./Appearance&amp;#39;;
+import type {ColorSchemeName} from &amp;#39;./NativeAppearance&amp;#39;;
+
+export default function useColorScheme(): ?ColorSchemeName {
+  return useSyncExternalStore(
+    callback =&amp;gt; {
+      const appearanceSubscription = Appearance.addChangeListener(callback);
+      return () =&amp;gt; appearanceSubscription.remove();
+    },
+    () =&amp;gt; Appearance.getColorScheme(),
+  );
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;RN 0.69 升级到了 React 18，&lt;code&gt;useColorScheme&lt;/code&gt; 也顺势从之前用的 &lt;code&gt;use-subscription&lt;/code&gt; 换成了 React 18 的 &lt;code&gt;useSyncExternalStore&lt;/code&gt;（通过 &lt;code&gt;use-sync-external-store/shim&lt;/code&gt; 引入）。&lt;/p&gt;
+&lt;p&gt;两个参数很直白：第一个负责订阅 &lt;code&gt;Appearance.addChangeListener&lt;/code&gt; 并返回 &lt;code&gt;remove()&lt;/code&gt; 清理函数，第二个提供读取当前值的 &lt;code&gt;getSnapshot&lt;/code&gt;，让 React 在并发渲染时能拿到一致的外部状态。&lt;/p&gt;
+&lt;h2 id=&quot;usewindowdimensions&quot;&gt;useWindowDimensions()&lt;/h2&gt;
+&lt;figure&gt;&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;import Dimensions from &amp;#39;./Dimensions&amp;#39;;
+import {
+  type DisplayMetrics,
+  type DisplayMetricsAndroid,
+} from &amp;#39;./NativeDeviceInfo&amp;#39;;
+import {useEffect, useState} from &amp;#39;react&amp;#39;;
+
+export default function useWindowDimensions():
+  | DisplayMetrics
+  | DisplayMetricsAndroid {
+  const [dimensions, setDimensions] = useState(() =&amp;gt; Dimensions.get(&amp;#39;window&amp;#39;));
+  useEffect(() =&amp;gt; {
+    function handleChange({
+      window,
+    }:
+      | $FlowFixMe
+      | $TEMPORARY$object&amp;lt;{window: DisplayMetrics | DisplayMetricsAndroid}&amp;gt;) {
+      if (
+        dimensions.width !== window.width ||
+        dimensions.height !== window.height ||
+        dimensions.scale !== window.scale ||
+        dimensions.fontScale !== window.fontScale
+      ) {
+        setDimensions(window);
+      }
+    }
+    const subscription = Dimensions.addEventListener(&amp;#39;change&amp;#39;, handleChange);
+    // We might have missed an update between calling `get` in render and
+    // `addEventListener` in this handler, so we set it here. If there was
+    // no change, React will filter out this update as a no-op.
+    handleChange({window: Dimensions.get(&amp;#39;window&amp;#39;)});
+    return () =&amp;gt; {
+      subscription.remove();
+    };
+  }, [dimensions]);
+  return dimensions;
+}&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;同样是订阅原生状态，RN 0.69 里的 &lt;code&gt;useWindowDimensions&lt;/code&gt; 还没切到 &lt;code&gt;useSyncExternalStore&lt;/code&gt;，还是手写的 &lt;code&gt;useState&lt;/code&gt; + &lt;code&gt;useEffect&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;对照着看有两个细节挺有意思：&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;注册完 &lt;code&gt;Dimensions.addEventListener&lt;/code&gt; 之后立刻又手动调了一次 &lt;code&gt;handleChange({window: Dimensions.get(&amp;#39;window&amp;#39;)})&lt;/code&gt;，用来补齐首次 render 读取初始值和 &lt;code&gt;useEffect&lt;/code&gt; 正式订阅之间可能漏掉的窗口变化。&lt;/li&gt;&lt;li&gt;因为 &lt;code&gt;handleChange&lt;/code&gt; 闭包里拿 &lt;code&gt;dimensions&lt;/code&gt; 做了四个字段的比较，&lt;code&gt;useEffect&lt;/code&gt; 的依赖数组传了 &lt;code&gt;[dimensions]&lt;/code&gt;，每次窗口尺寸变化都会先移除再重新订阅一次监听。&lt;/li&gt;&lt;/ul&gt;</content:encoded><category>Coding</category></item></channel></rss>
