@@ -1,0 +1,1 @@
+import{t as e}from"./smooth-scroll.BH4zjXMy.js";e();
